@@ -1,0 +1,123 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "clamav"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.5.5,1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "clamav-lts"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.4.7,1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://blog.clamav.net/2026/11/clamav-155-147-security-patch-release.html"
+        ],
+        "discovery": "2026-11-18T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-76422",
+                "CVE-2026-76411",
+                "CVE-2026-76415",
+                "CVE-2026-76414",
+                "CVE-2026-76416",
+                "CVE-2026-76417",
+                "CVE-2026-76421",
+                "CVE-2026-76430",
+                "CVE-2026-76516",
+                "CVE-2026-76515"
+            ]
+        },
+        "vid": "a66ea137-7d48-4991-953d-73cfdaf1da76"
+    },
+    "details": "The ClamAV project reports:\n\n> - CVE-2026-76422: Rust-to-C logging passed rendered messages as C\n>   format strings, so crafted input could cause a crash, disclose\n>   process memory, or corrupt memory.\n> - CVE-2026-76411: URL canonicalization length accounting could write\n>   beyond a stack buffer while scanning a crafted email with full-hash\n>   phishing database entries loaded.\n> - CVE-2026-76415: yC executable unpacker offset validation could\n>   underflow and read beyond a heap buffer.\n> - CVE-2026-76414: cyclic CHM directory data could cause an infinite\n>   scan loop and denial of service.\n> - CVE-2026-76416: malformed InstallShield archives could pin a scan\n>   worker.\n> - CVE-2026-76417: deeply nested OLE2 property traversal could exhaust\n>   the process stack.\n> - CVE-2026-76421: unvalidated LZX match offsets in a malformed CHM\n>   archive could cause an out-of-bounds heap write.\n> - CVE-2026-76430: UPX decompression and PE rebuilding of malformed\n>   packed executables could cause out-of-bounds heap writes.\n> - CVE-2026-76516: crafted XAR archives could exhaust temporary storage\n>   because file-count and scan-size limits were not enforced before\n>   extraction.\n> - CVE-2026-76515: crafted OLE2 documents could cause excessive CPU use\n>   through unbounded directory-chain traversal.\n",
+    "id": "FreeBSD-2026-0666",
+    "modified": "2026-11-20T00:00:00Z",
+    "published": "2026-11-20T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://blog.clamav.net/2026/11/clamav-155-147-security-patch-release.html"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-76422"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-76411"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-76415"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-76414"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-76416"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-76417"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-76421"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-76430"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-76516"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-76515"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/Cisco-Talos/clamav/releases/tag/clamav-1.5.5"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/Cisco-Talos/clamav/releases/tag/clamav-1.4.7"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "clamav -- Multiple vulnerabilities"
+}

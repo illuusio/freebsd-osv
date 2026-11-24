@@ -1,0 +1,42 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "newsboat"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.45.1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/newsboat/newsboat/releases/tag/r2.45.1"
+        ],
+        "discovery": "2026-11-05T00:00:00Z",
+        "vid": "9b39eca8-dd1a-11f1-867b-3c7c3fba4204"
+    },
+    "details": "Newsboat Team reports:\n\n> GHSA-78q5-mpjq-5q34: This is a more specific version of\n> GHSA-4m8m-vj3m-hfxx which was fixed in the previous release 2.45. The\n> vulnerability is the same, but the attack vector is a bit more\n> complex. When importing an OPML document, Newsboat doesn\\'t sanitise\n> newlines in the data it reads. This data is then written into a\n> plain-text file (the urls file) which is then read back line-by-line.\n> Specially crafted OPML documents could utilise this to add more lines\n> to the urls file and inject \\'exec:\\' and \\'filter:\\' special URLs\n> that contain shell commands to be executed when such URL is reloaded.\n> In order to resolve this, URLs are sanitized by percent-encoding them,\n> while newlines in tags are replaced by underscore character.\n",
+    "id": "FreeBSD-2026-0614",
+    "modified": "2026-11-10T00:00:00Z",
+    "published": "2026-11-10T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/newsboat/newsboat/releases/tag/r2.45.1"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "Newsboat -- Remote code execution via manual OPML import"
+}

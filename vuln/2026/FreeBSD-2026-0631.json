@@ -1,0 +1,42 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "traefik"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "3.7.18"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/traefik/traefik/releases/tag/v3.7.18"
+        ],
+        "discovery": "2026-11-10T00:00:00Z",
+        "vid": "d6484a4c-e01c-11f1-8e2f-5404a68ad561"
+    },
+    "details": "The traefik project releases a new version addressing multiple\nvulnerabilities:\n\n> - GHSA-ccgh-9g52-6vwg (nginx client certificate authentication\n>   verification bypass)\n> - GHSA-cp28-5662-543f (path-based authorization bypass)\n> - GHSA-p956-6gvv-mxqp (ForwardAuth NTLM authentication bypass via\n>   Proxy-Authorization)\n> - GHSA-x5pf-cqh3-2gv8 (Unauthenticated memory-exhaustion DoS)\n> - GHSA-rr42-h8r2-f28g (Unbounded BasicAuth password length)\n",
+    "id": "FreeBSD-2026-0631",
+    "modified": "2026-11-14T00:00:00Z",
+    "published": "2026-11-14T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/traefik/traefik/releases/tag/v3.7.18"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "traefik -- Multiple vulnerabilities"
+}

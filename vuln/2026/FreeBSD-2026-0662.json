@@ -1,0 +1,172 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "nginx"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.30.7,3"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "nginx-full"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.30.7,3"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "nginx-lite"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.30.7,3"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "nginx-naxsi"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.30.7,3"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "nginx-devel"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.31.9"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://nginx.org/en/security_advisories.html"
+        ],
+        "discovery": "2026-11-18T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-113425",
+                "CVE-2026-118899",
+                "CVE-2026-120967",
+                "CVE-2026-120993",
+                "CVE-2026-121810",
+                "CVE-2026-123007",
+                "CVE-2026-123633",
+                "CVE-2026-123634",
+                "CVE-2026-123640",
+                "CVE-2026-125283"
+            ]
+        },
+        "vid": "890d1126-e36c-11f1-bae2-3497f65b111b"
+    },
+    "details": "The nginx developers report:\n\n> A buffer overflow might occur in a worker process when using the\n> \\\"try_files\\\" and \\\"alias\\\" directives in certain configurations\n> (CVE-2026-125283).\n>\n> A flow control window overflow in HTTP/2 might allow an attacker to\n> cause a segmentation fault in a worker process, or might have\n> potential other impact (CVE-2026-123007).\n>\n> use-after-free might occur in a worker process when using HTTP/2 if\n> worker_connections were not enough (CVE-2026-123633).\n>\n> use-after-free might occur in a worker process when using HTTP/3 if\n> worker_connections were not enough (CVE-2026-121810).\n>\n> use-after-free condition might occur if the \\\"resolver\\\" directive was\n> used and the same name was simultaneously resolved in subrequests,\n> allowing an attacker who is able to trigger name resolution to cause\n> segmentation fault in a worker process, or might have potential other\n> impact (CVE-2026-123634).\n>\n> use-after-free might occur in a worker process in the mail proxy\n> server (CVE-2026-113425).\n>\n> In the stream module, an attacker who is able to complete the SSL\n> handshake synchronously might cause client SSL certificates to be\n> verified using the configuration of the default server rather than the\n> virtual server selected by SNI (CVE-2026-120967).\n>\n> A segmentation fault might occur in a worker process when using PROXY\n> protocol version 2 with dynamic SSL certificate loading\n> (CVE-2026-120993).\n>\n> The ngx_stream_ssl_preread_module might interpret malformed\n> ClientHello messages differently than other TLS implementations, which\n> might result in bypassing security restrictions (CVE-2026-123640).\n>\n> Worker processes might get caught in an endless loop while reading the\n> request body over SSL (CVE-2026-118899).\n",
+    "id": "FreeBSD-2026-0662",
+    "modified": "2026-11-18T00:00:00Z",
+    "published": "2026-11-18T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://nginx.org/en/security_advisories.html"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-113425"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-118899"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120967"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120993"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-121810"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123007"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123633"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123634"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123640"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-125283"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "nginx -- multiple vulnerabilities"
+}

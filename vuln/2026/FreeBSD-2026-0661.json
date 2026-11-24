@@ -1,0 +1,294 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "gitlab-ce"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "19.5.0"
+                        },
+                        {
+                            "fixed": "19.5.6"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "19.4.0"
+                        },
+                        {
+                            "fixed": "19.4.8"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "7.0.0"
+                        },
+                        {
+                            "fixed": "19.3.9"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "gitlab-ee"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "19.5.0"
+                        },
+                        {
+                            "fixed": "19.5.6"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "19.4.0"
+                        },
+                        {
+                            "fixed": "19.4.8"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "7.0.0"
+                        },
+                        {
+                            "fixed": "19.3.9"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-5-6-released/?nav=19.5.6"
+        ],
+        "discovery": "2026-11-16T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-105739",
+                "CVE-2026-108153",
+                "CVE-2026-18241",
+                "CVE-2026-97187",
+                "CVE-2026-115428",
+                "CVE-2026-85778",
+                "CVE-2026-112203",
+                "CVE-2026-11768",
+                "CVE-2026-16609",
+                "CVE-2026-118961",
+                "CVE-2026-121533",
+                "CVE-2026-16545",
+                "CVE-2026-18491",
+                "CVE-2026-115736",
+                "CVE-2026-115218",
+                "CVE-2026-104902",
+                "CVE-2026-104934",
+                "CVE-2026-108150",
+                "CVE-2026-108155",
+                "CVE-2026-104717",
+                "CVE-2026-102907",
+                "CVE-2026-125920",
+                "CVE-2026-108154",
+                "CVE-2026-129253",
+                "CVE-2026-129321",
+                "CVE-2026-123142",
+                "CVE-2026-122045",
+                "CVE-2026-128849",
+                "CVE-2026-115219",
+                "CVE-2026-129252",
+                "CVE-2026-111747",
+                "CVE-2026-126141",
+                "CVE-2026-101358",
+                "CVE-2026-121948",
+                "CVE-2026-110990",
+                "CVE-2026-122226",
+                "CVE-2026-110750"
+            ]
+        },
+        "vid": "b2317a60-e358-11f1-b3a2-2cf05da270f3"
+    },
+    "details": "Gitlab reports:\n\n> Cross-site Scripting issue in wiki pages impacts GitLab CE/EE\n>\n> Cross-site Scripting issue in Error Tracking impacts GitLab CE/EE\n>\n> Incorrect Authorization issue in CI/CD pipeline jobs impacts GitLab\n> CE/EE\n>\n> Incorrect Authorization issue in workspaces impacts GitLab CE/EE\n>\n> NULL Pointer Dereference issue in GitLab agent server impacts GitLab\n> CE/EE\n>\n> Incorrect Authorization issue in scheduled pipeline execution policies\n> impacts GitLab EE\n>\n> Acceptance of Extraneous Untrusted Data With Trusted Data issue in\n> Maven virtual registry impacts GitLab EE\n>\n> Path Traversal issue in GitLab Pages impacts GitLab CE/EE\n>\n> Cross-site Scripting issue in Confluence integration impacts GitLab\n> CE/EE\n>\n> Missing Authorization issue in merge request discussions impacts\n> GitLab CE/EE\n>\n> Missing Authorization issue in job artifacts impacts GitLab CE/EE\n>\n> Incorrect Authorization issue in Package Registry impacts GitLab CE/EE\n>\n> Incorrect Authorization issue in GitLab agent for Kubernetes impacts\n> GitLab CE/EE\n>\n> Authorization Bypass Through User-Controlled Key issue in GitLab Duo\n> Agent Platform impacts GitLab EE\n>\n> Missing Authorization issue in NuGet package registry impacts GitLab\n> CE/EE\n>\n> Authorization Bypass Through User-Controlled Key issue in GitLab Duo\n> seat management impacts GitLab EE\n>\n> Missing Authorization issue in snippets impacts GitLab CE/EE\n>\n> Missing Authorization issue in CI/CD templates impacts GitLab CE/EE\n>\n> Incorrect Authorization issue in Git LFS impacts GitLab CE/EE\n>\n> Missing Authorization issue in iterations impacts GitLab EE\n>\n> Missing Authorization issue in issues impacts GitLab CE/EE\n>\n> Improper Validation of Specified Quantity in Input issue in GitLab Duo\n> usage analytics impacts GitLab EE\n>\n> Missing Authorization issue in project import impacts GitLab CE/EE\n>\n> Incorrect Authorization issue in GitLab Duo Agent Platform impacts\n> GitLab EE\n>\n> Insufficient Granularity of Access Control issue in merge request\n> scheduling impacts GitLab CE/EE\n>\n> Incorrect Authorization issue in GitLab MCP server impacts GitLab\n> CE/EE\n>\n> Missing Authorization issue in GitLab Duo group settings impacts\n> GitLab EE\n>\n> Incorrect Authorization issue in GitLab Duo Agent Platform flows\n> impacts GitLab EE\n>\n> Reliance on Untrusted Inputs in a Security Decision issue in GitLab\n> Duo with Amazon Q impacts GitLab EE\n>\n> Authentication Bypass by Spoofing issue in group import member email\n> mapping impacts GitLab CE/EE\n>\n> Use of Incorrectly-Resolved Name or Reference issue in merge request\n> diffs impacts GitLab CE/EE\n>\n> Server-Side Request Forgery issue in repository import impacts GitLab\n> CE/EE\n>\n> Incorrect Authorization issue in pipeline execution policies impacts\n> GitLab EE\n>\n> Incorrect Authorization issue in GitLab Duo Code Review impacts GitLab\n> EE\n>\n> Insertion of Sensitive Information into Log File issue in GraphQL\n> logging impacts GitLab CE/EE\n>\n> Improper Cleanup on Thrown Exception issue in GitLab Duo access rules\n> impacts GitLab EE\n>\n> Missing Authorization issue in Git LFS impacts GitLab CE/EE\n",
+    "id": "FreeBSD-2026-0661",
+    "modified": "2026-11-18T00:00:00Z",
+    "published": "2026-11-18T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-5-6-released/?nav=19.5.6"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-105739"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-108153"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-18241"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-97187"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-115428"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-85778"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-112203"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-11768"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-16609"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-118961"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-121533"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-16545"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-18491"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-115736"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-115218"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-104902"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-104934"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-108150"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-108155"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-104717"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-102907"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-125920"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-108154"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-129253"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-129321"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123142"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-122045"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-128849"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-115219"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-129252"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-111747"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-126141"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101358"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-121948"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-110990"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-122226"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-110750"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "Gitlab -- Vulnerabilities"
+}

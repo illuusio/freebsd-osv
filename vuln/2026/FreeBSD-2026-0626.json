@@ -1,0 +1,60 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "angie-module-njs"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.0.2,1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://nginx.org/en/docs/njs/changes.html#njs1.0.2"
+        ],
+        "discovery": "2026-10-14T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-101025",
+                "CVE-2026-101019"
+            ]
+        },
+        "vid": "a1ee2283-de8c-11f1-bae2-3497f65b111b"
+    },
+    "details": "The njs development team reports:\n\n> Memory leak when parsing malformed XML in the njs engine\n> (CVE-2026-101025). Repeated malformed input could exhaust worker\n> process memory. Affects 0.7.10-1.0.1.\n>\n> Incomplete XML attribute values containing entity references\n> (CVE-2026-101019). JavaScript accessors could return values different\n> from those used by XML canonicalization, affecting signed XML\n> validation. Affects 0.7.10-1.0.1.\n",
+    "id": "FreeBSD-2026-0626",
+    "modified": "2026-11-12T00:00:00Z",
+    "published": "2026-11-12T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://nginx.org/en/docs/njs/changes.html#njs1.0.2"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101025"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101019"
+        },
+        {
+            "type": "WEB",
+            "url": "https://nginx.org/en/docs/njs/security.html#advisories"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "angie-module-njs -- multiple vulnerabilities"
+}

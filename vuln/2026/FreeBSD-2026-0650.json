@@ -1,0 +1,78 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:kernel",
+                "name": "FreeBSD-kernel"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "15.1"
+                        },
+                        {
+                            "fixed": "15.1_7"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.5"
+                        },
+                        {
+                            "fixed": "14.5_4"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.4"
+                        },
+                        {
+                            "fixed": "14.4_13"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "discovery": "2026-11-17T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-101320",
+                "CVE-2026-127750"
+            ],
+            "freebsdsa": [
+                "SA-26:85.kqueue"
+            ]
+        },
+        "vid": "42294611-e312-11f1-a3e1-bc241121aa0a"
+    },
+    "details": "# Problem Description:\n\nWhen an EVFILT_TIMER event was removed, the kernel failed to wait for a\nconcurrently firing timer callback if the owning process had been\nstopped and continued by signals. The callback could then run after the\nevent\\'s memory was freed. (CVE-2026-101320)\n\nWhen copying a KQUEUE_CPONFORK kqueue during fork(2), the kernel\ntemporarily dropped the kqueue lock while iterating over its lists of\nevents. If another thread registered an event in the meantime, the array\nholding these lists could be reallocated, and the copy loop would then\nmodify the freed array. This bug does not affect FreeBSD 14.\n(CVE-2026-127750)\n\n# Impact:\n\nAn unprivileged local user can exploit the EVFILT_TIMER race to obtain\nsuperuser privileges. The KQUEUE_CPONFORK race also corrupts kernel\nmemory and may likewise be exploitable.\n",
+    "id": "FreeBSD-2026-0650",
+    "modified": "2026-11-18T00:00:00Z",
+    "published": "2026-11-18T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101320"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-127750"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://www.freebsd.org/security/advisories/FreeBSD-SA-26:85.kqueue.asc"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "FreeBSD -- Multiple vulnerabilities in kevent(2)"
+}

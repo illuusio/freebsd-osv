@@ -1,0 +1,162 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "xorg-server"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "21.1.26,1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "xephyr"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "21.1.26,1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "xorg-vfbserver"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "21.1.26,1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "xorg-nestserver"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "21.1.26,2"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "xwayland"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "24.1.15,1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://lists.x.org/archives/xorg-announce/2026-November/003759.html"
+        ],
+        "discovery": "2026-11-10T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-109091",
+                "CVE-2026-109092",
+                "CVE-2026-109093",
+                "CVE-2026-109094",
+                "CVE-2026-109095",
+                "CVE-2026-109096",
+                "CVE-2026-109903",
+                "CVE-2026-109904"
+            ]
+        },
+        "vid": "f8802557-dea7-11f1-bf46-901b0e13f1a0"
+    },
+    "details": "X.Org reports:\n\n> CVE-2026-109091: X.Org Server EDID DS_RANGES Out-Of-Bounds Write\n> CVE-2026-109092: X.Org Server XvShmPutImage Shared-Memory Bounds\n> Overflow CVE-2026-109093: X.Org Server XTestFakeInput Valuator Stack\n> Out-Of-Bounds Write CVE-2026-109094: X.Org Server XRes\n> QueryResourceBytes Swap Path Size Overflow CVE-2026-109095: X.Org\n> Server glamor Xv Image Size Integer Overflow CVE-2026-109096: X.Org\n> Server XvPutImage Negative Image Size Length Bypass CVE-2026-109903:\n> X.Org Server XvQueryImageAttributes Negative Size Reply\n> CVE-2026-109904: X.Org Server XRes QueryClientIds Request Size\n> Overflow\n",
+    "id": "FreeBSD-2026-0625",
+    "modified": "2026-11-12T00:00:00Z",
+    "published": "2026-11-12T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://lists.x.org/archives/xorg-announce/2026-November/003759.html"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109091"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109092"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109093"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109094"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109095"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109096"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109903"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109904"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "X.Org X server and Xwayland -- Multiple vulnerabilities"
+}

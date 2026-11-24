@@ -1,0 +1,42 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "matrix-conduit"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "0.10.16"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://gitlab.com/famedly/conduit/-/releases/v0.10.16"
+        ],
+        "discovery": "2026-11-10T00:00:00Z",
+        "vid": "05286f93-de01-11f1-bbb3-901b0e9408dc"
+    },
+    "details": "Conduit team reports:\n\n> Fixes a vulnerability where E2EE signing keys could be accepted from\n> servers other than the one the user belongs to. It is recommended you\n> upgrade ASAP.\n",
+    "id": "FreeBSD-2026-0623",
+    "modified": "2026-11-11T00:00:00Z",
+    "published": "2026-11-11T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://gitlab.com/famedly/conduit/-/releases/v0.10.16"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "conduit -- e2ee signing keys vulnerability"
+}

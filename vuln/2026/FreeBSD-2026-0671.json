@@ -1,0 +1,55 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "gpgme"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.3.0"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://static.dev.gnupg.org/T8557"
+        ],
+        "discovery": "2026-11-20T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-129975"
+            ]
+        },
+        "vid": "9d113e97-e6db-11f1-8ead-93299b7f89e8"
+    },
+    "details": "GnuPG reports:\n\n> By using an OpenPGP key containing a crafted very long user id it is\n> possible to trigger a double free. This double free can be used\n> exfiltrate data from applications by sending for example signed data.\n> Exploiting this bug to mount an Remote Code Execution attack (RCE)\n> can\\'t be ruled out.\n>\n> The root cause for this bug are two GPGME internal functions to read\n> the status lines and key listings from gpg. Initially a buffer of 1024\n> bytes is allocated which is reallocated if more space is required.\n> When reallocating the pointer to the new buffer, it is used by the\n> function, but it is only assigned back to the context object at the\n> end of the function. Thus if the function returns early due to a read\n> error or other events, the context is not updated and keeps the stale\n> pointer to the freed memory. Eventually, the context is released and\n> the memory is freed a second time. Due to other allocations in between\n> the common double free checks of memory allocators may not be\n> triggered.\n",
+    "id": "FreeBSD-2026-0671",
+    "modified": "2026-11-22T00:00:00Z",
+    "published": "2026-11-22T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://static.dev.gnupg.org/T8557"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-129975"
+        },
+        {
+            "type": "WEB",
+            "url": "https://lists.gnupg.org/pipermail/gnupg-announce/2026q4/000517.html"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "gpgme -- double free vulnerability"
+}

@@ -1,0 +1,56 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "freeipa-server"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "4.13.5"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://www.freeipa.org/release-notes/4-13-5.html"
+        ],
+        "discovery": "2026-11-09T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-53683",
+                "CVE-2026-86593"
+            ]
+        },
+        "vid": "4d2a90c7-df51-11f1-a655-3497f65b111b"
+    },
+    "details": "The FreeIPA project reports:\n\n> CVE-2026-53683: client-side open redirect in reset_password.html. The\n> page takes the url query parameter as a redirection target without\n> validating or allow-listing it, so an attacker can send a user to an\n> arbitrary site once the password reset completes. No authentication is\n> required, and the link appears to come from the IdM domain, which\n> makes it useful for phishing.\n>\n> CVE-2026-86593: unauthenticated denial of service in the session\n> endpoints login_password, change_password and sync_token. They do not\n> limit the size of the request body, so an attacker can tie up the WSGI\n> worker pool. That pool serves the whole /ipa application, so\n> exhausting it also denies the Kerberos authenticated paths such as the\n> web interface and the admin RPC. This is the same root cause already\n> fixed for i18n_messages and migration.py, whose fix covered only a\n> single caller.\n",
+    "id": "FreeBSD-2026-0630",
+    "modified": "2026-11-14T00:00:00Z",
+    "published": "2026-11-14T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://www.freeipa.org/release-notes/4-13-5.html"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-53683"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-86593"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "FreeIPA -- multiple vulnerabilities"
+}

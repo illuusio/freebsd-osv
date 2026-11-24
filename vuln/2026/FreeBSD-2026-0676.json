@@ -1,0 +1,50 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "openexr"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "3.4.19"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/AcademySoftwareFoundation/openexr/releases/tag/v3.4.19"
+        ],
+        "discovery": "2026-11-22T00:00:00Z",
+        "vid": "b0aa74b4-e7d8-11f1-b097-3c7c3fba4204"
+    },
+    "details": "Cary Phillips reports:\n\n> - CVE Pending (GHSA-HJW7-CQX6-RWQ5): Integer overflow in\n>   CompositeDeepScanLine pixel index causes heap out-of-bounds access.\n> - CVE Pending (GHSA-HRP4-XJP5-CQ7J): Misaligned pointer store in\n>   ht_undo_impl() (HTJ2K decode, internal_ht.cpp).\n",
+    "id": "FreeBSD-2026-0676",
+    "modified": "2026-11-24T00:00:00Z",
+    "published": "2026-11-24T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/AcademySoftwareFoundation/openexr/releases/tag/v3.4.19"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/AcademySoftwareFoundation/openexr/security/advisories/GHSA-HJW7-CQX6-RWQ5"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/AcademySoftwareFoundation/openexr/security/advisories/GHSA-HRP4-XJP5-CQ7J"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "OpenEXR -- 3.4.19 fixes two vulnerabilities"
+}

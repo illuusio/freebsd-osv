@@ -1,0 +1,180 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "mariadb123-server"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "12.3.4"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "mariadb118-server"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "11.8.10"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "mariadb114-server"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "11.4.14"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "mariadb1011-server"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "10.11.20"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://mariadb.com/docs/release-notes/community-server/12.3/12.3.4"
+        ],
+        "discovery": "2026-11-16T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-101802",
+                "CVE-2026-101796",
+                "CVE-2026-101794",
+                "CVE-2026-101775",
+                "CVE-2026-101747",
+                "CVE-2026-101725",
+                "CVE-2026-101679",
+                "CVE-2026-101619",
+                "CVE-2026-101618",
+                "CVE-2026-101617",
+                "CVE-2026-101615",
+                "CVE-2026-101614",
+                "CVE-2026-101608"
+            ]
+        },
+        "vid": "654410f6-e37f-11f1-b58b-8447094a420f"
+    },
+    "details": "MariaDB reports:\n\n> No further detail provided by MariaDB.\n",
+    "id": "FreeBSD-2026-0660",
+    "modified": "2026-11-18T00:00:00Z",
+    "published": "2026-11-18T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://mariadb.com/docs/release-notes/community-server/12.3/12.3.4"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101802"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101796"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101794"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101775"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101747"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101725"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101679"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101619"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101618"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101617"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101615"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101614"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101608"
+        },
+        {
+            "type": "WEB",
+            "url": "https://mariadb.com/docs/release-notes/community-server/11.8/11.8.10"
+        },
+        {
+            "type": "WEB",
+            "url": "https://mariadb.com/docs/release-notes/community-server/11.4/11.4.14"
+        },
+        {
+            "type": "WEB",
+            "url": "https://mariadb.com/docs/release-notes/community-server/10.11/10.11.20"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "MariaDB -- Multiple vulnerabilities"
+}

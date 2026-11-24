@@ -1,0 +1,61 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "apache24"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.4.71"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://httpd.apache.org/security/vulnerabilities_24.html"
+        ],
+        "discovery": "2026-11-11T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-119618",
+                "CVE-2026-109163",
+                "CVE-2026-106023"
+            ]
+        },
+        "vid": "f2904526-ddd3-11f1-8135-8447094a420f"
+    },
+    "details": "The Apache httpd project reports:\n\n> CVE-2026-119618 (critical): mod_http2: heap corruption and RCE in\n> assign_headers\n>\n> CVE-2026-106023 (important): mod_md NULL pointer dereference leads to\n> child process crash\n>\n> CVE-2026-109163 (low): mod_vhost_alias 1 byte stack buffer overwrite\n> (after CVE-2026-63292)\n",
+    "id": "FreeBSD-2026-0620",
+    "modified": "2026-11-11T00:00:00Z",
+    "published": "2026-11-11T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://httpd.apache.org/security/vulnerabilities_24.html"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-119618"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109163"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-106023"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "Apache httpd -- Multiple vulnerabilities"
+}

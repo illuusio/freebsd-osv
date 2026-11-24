@@ -3,7 +3,7 @@
         {
             "package": {
                 "ecosystem": "FreeBSD:ports",
-                "name": "gstreamer1-plugins-bad"
+                "name": "py311-svglib"
             },
             "ranges": [
                 {
@@ -12,7 +12,7 @@
                             "introduced": "0"
                         },
                         {
-                            "fixed": "1.28.9"
+                            "fixed": "2.3.3"
                         }
                     ],
                     "type": "ECOSYSTEM"
@@ -22,7 +22,7 @@
         {
             "package": {
                 "ecosystem": "FreeBSD:ports",
-                "name": "gstreamer1-plugins-good"
+                "name": "py312-svglib"
             },
             "ranges": [
                 {
@@ -31,7 +31,102 @@
                             "introduced": "0"
                         },
                         {
-                            "fixed": "1.28.9"
+                            "fixed": "2.3.3"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py313-svglib"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.3.3"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py313t-svglib"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.3.3"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py314-svglib"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.3.3"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py314t-svglib"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.3.3"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py315-svglib"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.3.3"
                         }
                     ],
                     "type": "ECOSYSTEM"
@@ -41,86 +136,21 @@
     ],
     "database_specific": {
         "cite": [
-            "https://gstreamer.freedesktop.org/security/"
+            "https://github.com/deeplook/svglib/security/advisories/GHSA-xpfm-fw4h-qxwv"
         ],
-        "discovery": "2026-11-06T00:00:00Z",
-        "references": {
-            "cvename": [
-                "CVE-2026-116611",
-                "CVE-2026-119610",
-                "CVE-2026-121601",
-                "CVE-2026-121611",
-                "CVE-2026-121629"
-            ]
-        },
-        "vid": "de74d92b-4f87-4334-973b-5d24a7c4528a"
+        "discovery": "2026-11-04T00:00:00Z",
+        "vid": "f96ffef6-db4c-11f1-985e-901b0edee044"
     },
-    "details": "The GStreamer project reports:\n\n> Multiple security issues were identified and fixed in the GStreamer\n> framework.\n>\n> - GStreamer-SA-2026-0093: Out-of-bounds read in MXF demuxer\n> - GStreamer-SA-2026-0094: Use of uninitialized memory in H.265\n>   bitstream parser\n> - GStreamer-SA-2026-0095: Out-of-bounds read in H.264 RTP depayloader\n> - GStreamer-SA-2026-0096: Multiple out-of-bounds reads, null pointer\n>   write and denial of service in the VMnc video decoder\n> - GStreamer-SA-2026-0097: Local file disclosure via manifest\n>   references in adaptive streaming (HLS/DASH) demuxers\n> - GStreamer-SA-2026-0098: Out-of-bounds write and infinite loop when\n>   reading responses from a Festival speech synthesis server\n> - GStreamer-SA-2026-0099: Out-of-bounds read when parsing DVB short\n>   event descriptors\n> - GStreamer-SA-2026-0100: Out-of-bounds write in the RTP raw video\n>   depayloader with crafted stream dimensions\n> - GStreamer-SA-2026-0101: Out-of-bounds write in the ASF muxer when\n>   writing metadata with certain Unicode characters\n",
+    "details": "Dinu Gherman reports:\n\n> The 2.3.1 fix for GHSA-555j-qj3j-c8jv stops \\\"renderUse()\\\" after\n> \\\"MAX_USE_EXPANSIONS\\\" (10,000) expansions. But each expansion\n> deep-copies and renders the whole referenced subtree, so the total\n> work is 10,000 \u00d7 (subtree size), and the subtree size is unbounded.\n> Nested \\<use\\> groups whose leaf group holds N rects make about 9,000\n> of the allowed expansions clone that leaf. In svglib 2.3.2, a\n> 2,254-byte SVG takes 68 s, and a 6,454-byte one (200 rects) takes 247\n> s and 2.6 GB RSS. The cost grows linearly with N. Only the SVG needs\n> to be attacker-controlled, as in GHSA-555j. main (6e79811) behaves the\n> same (50 rects: 62 s / 727 MB).\n",
     "id": "FreeBSD-2026-0607",
-    "modified": "2026-11-07T00:00:00Z",
-    "published": "2026-11-07T00:00:00Z",
+    "modified": "2026-11-08T00:00:00Z",
+    "published": "2026-11-08T00:00:00Z",
     "references": [
         {
             "type": "REPORT",
-            "url": "https://gstreamer.freedesktop.org/security/"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116611"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-119610"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-121601"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-121611"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-121629"
-        },
-        {
-            "type": "WEB",
-            "url": "https://gstreamer.freedesktop.org/security/sa-2026-0093.html"
-        },
-        {
-            "type": "WEB",
-            "url": "https://gstreamer.freedesktop.org/security/sa-2026-0094.html"
-        },
-        {
-            "type": "WEB",
-            "url": "https://gstreamer.freedesktop.org/security/sa-2026-0095.html"
-        },
-        {
-            "type": "WEB",
-            "url": "https://gstreamer.freedesktop.org/security/sa-2026-0096.html"
-        },
-        {
-            "type": "WEB",
-            "url": "https://gstreamer.freedesktop.org/security/sa-2026-0097.html"
-        },
-        {
-            "type": "WEB",
-            "url": "https://gstreamer.freedesktop.org/security/sa-2026-0098.html"
-        },
-        {
-            "type": "WEB",
-            "url": "https://gstreamer.freedesktop.org/security/sa-2026-0099.html"
-        },
-        {
-            "type": "WEB",
-            "url": "https://gstreamer.freedesktop.org/security/sa-2026-0100.html"
-        },
-        {
-            "type": "WEB",
-            "url": "https://gstreamer.freedesktop.org/security/sa-2026-0101.html"
+            "url": "https://github.com/deeplook/svglib/security/advisories/GHSA-xpfm-fw4h-qxwv"
         }
     ],
     "schema_version": "1.7.0",
-    "summary": "gstreamer1 -- multiple vulnerabilities"
+    "summary": "py-svglib -- 2.3.3 remediates a incomplete fix in 2.3.1"
 }

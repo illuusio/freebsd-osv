@@ -1,0 +1,78 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:kernel",
+                "name": "FreeBSD-kernel"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "15.1"
+                        },
+                        {
+                            "fixed": "15.1_7"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.5"
+                        },
+                        {
+                            "fixed": "14.5_4"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.4"
+                        },
+                        {
+                            "fixed": "14.4_13"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "discovery": "2026-11-17T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-127742",
+                "CVE-2026-127743"
+            ],
+            "freebsdsa": [
+                "SA-26:89.bsnmp"
+            ]
+        },
+        "vid": "ecd494c5-e312-11f1-a3e1-bc241121aa0a"
+    },
+    "details": "# Problem Description:\n\nbsnmpd(1) skips USM authentication and VACM checks for SNMPv3 discovery\nrequests, which should elicit only a Report. However, it executed any\nvariable bindings carried by a discovery request, so GET and SET\nrequests could be processed without authentication or access control.\nThis was possible even when the USM and VACM modules were not loaded, as\nin the default configuration. Related flaws allowed a client to mark an\nordinary request as a discovery request, or to use a discovery request\nto read the agent\\'s USM and VACM configuration. (CVE-2026-127742)\n\nThe VACM module did not reject vacmViewTreeFamilyMask values longer than\n16 bytes, resulting in a heap buffer overflow. (CVE-2026-127743)\n\n# Impact:\n\nAn unauthenticated remote attacker able to send SNMPv3 messages to\nbsnmpd(1) can read and modify any object managed by the agent, including\nobjects which reconfigure the agent itself. Where the VACM module is\nloaded, the attacker can also trigger the heap overflow in bsnmpd(1),\nwhich runs as root, potentially leading to remote code execution.\n",
+    "id": "FreeBSD-2026-0654",
+    "modified": "2026-11-18T00:00:00Z",
+    "published": "2026-11-18T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-127742"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-127743"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://www.freebsd.org/security/advisories/FreeBSD-SA-26:89.bsnmp.asc"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "FreeBSD -- Multiple vulnerabilities in bsnmpd(1)"
+}

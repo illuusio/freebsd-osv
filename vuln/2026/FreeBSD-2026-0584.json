@@ -3,7 +3,7 @@
         {
             "package": {
                 "ecosystem": "FreeBSD:ports",
-                "name": "uriparser"
+                "name": "phpmyfaq-php83"
             },
             "ranges": [
                 {
@@ -12,7 +12,45 @@
                             "introduced": "0"
                         },
                         {
-                            "fixed": "1.0.3"
+                            "fixed": "4.1.11"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "phpmyfaq-php84"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "4.1.11"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "phpmyfaq-php85"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "4.1.11"
                         }
                     ],
                     "type": "ECOSYSTEM"
@@ -22,34 +60,21 @@
     ],
     "database_specific": {
         "cite": [
-            "https://github.com/uriparser/uriparser/pull/313"
+            "https://www.phpmyfaq.de/security/advisory-2026-10-21/"
         ],
-        "discovery": "2026-05-20T00:00:00Z",
-        "references": {
-            "cvename": [
-                "CVE-2026-48841"
-            ]
-        },
-        "vid": "d6aba3d5-d549-11f1-95a4-3c7c3fba4204"
+        "discovery": "2026-10-21T00:00:00Z",
+        "vid": "5cd347f3-d573-11f1-a2bb-50ebf6bdf8e9"
     },
-    "details": "The URIparser project reports:\n\n> - CVE-2026-48841: Protect \\'ComposeQueryEngine\\' from integer\n>   overflow.\n",
+    "details": "phpMyFAQ team reports:\n\n> The WebAuthn prepare-login endpoint returns stable credential IDs for\n> existing accounts with registered passkeys and rotating credential IDs\n> for unknown accounts, so an unauthenticated attacker can enumerate\n> user accounts and passkeys.\n>\n> Insufficient authorization checks allow a delegated group\n> administrator to delete groups with higher privileges than their own.\n",
     "id": "FreeBSD-2026-0584",
     "modified": "2026-10-31T00:00:00Z",
     "published": "2026-10-31T00:00:00Z",
     "references": [
         {
             "type": "REPORT",
-            "url": "https://github.com/uriparser/uriparser/pull/313"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-48841"
-        },
-        {
-            "type": "WEB",
-            "url": "https://github.com/uriparser/uriparser/blob/uriparser-1.0.3/ChangeLog"
+            "url": "https://www.phpmyfaq.de/security/advisory-2026-10-21/"
         }
     ],
     "schema_version": "1.7.0",
-    "summary": "uriparser -- Integer overflow vulnerability"
+    "summary": "phpmyfaq -- multiple vulnerabilities"
 }

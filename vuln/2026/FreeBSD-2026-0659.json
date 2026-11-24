@@ -1,0 +1,73 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:kernel",
+                "name": "FreeBSD-kernel"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "15.1"
+                        },
+                        {
+                            "fixed": "15.1_7"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.5"
+                        },
+                        {
+                            "fixed": "14.5_4"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.4"
+                        },
+                        {
+                            "fixed": "14.4_13"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "discovery": "2026-11-17T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-127749"
+            ],
+            "freebsdsa": [
+                "SA-26:94.tmpfs"
+            ]
+        },
+        "vid": "c0ecba9d-e313-11f1-a3e1-bc241121aa0a"
+    },
+    "details": "# Problem Description:\n\ntmpfs(4) did not clear the set-group-ID bit when a file was created by a\nuser who was not a member of the file\\'s group.\n\n# Impact:\n\nAn unprivileged local user with write access to a tmpfs(4) directory\nowned by a group they do not belong to can create a set-group-ID\nexecutable for that group, and so gain that group\\'s privileges. For\nexample, where /tmp is a tmpfs(4) mount, any local user can obtain the\nprivileges of the wheel group, which owns /tmp.\n",
+    "id": "FreeBSD-2026-0659",
+    "modified": "2026-11-18T00:00:00Z",
+    "published": "2026-11-18T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-127749"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://www.freebsd.org/security/advisories/FreeBSD-SA-26:94.tmpfs.asc"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "FreeBSD -- tmpfs(4) fails to clear set-group-ID bit on new files"
+}

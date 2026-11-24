@@ -1,0 +1,73 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:kernel",
+                "name": "FreeBSD-kernel"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "15.1"
+                        },
+                        {
+                            "fixed": "15.1_7"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.5"
+                        },
+                        {
+                            "fixed": "14.5_4"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.4"
+                        },
+                        {
+                            "fixed": "14.4_13"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "discovery": "2026-11-17T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-127741"
+            ],
+            "freebsdsa": [
+                "SA-26:88.sound"
+            ]
+        },
+        "vid": "ac524394-e312-11f1-a3e1-bc241121aa0a"
+    },
+    "details": "# Problem Description:\n\nWhen reading from or writing to an audio channel, the sound(4) driver\ndropped the channel lock while copying data between the channel\\'s\nsoftware buffer and userspace. The buffer resize path did not account\nfor this, so a concurrent resize could free the buffer while the copy\nwas in progress.\n\n# Impact:\n\nAn unprivileged local user with access to a /dev/dsp\\* sound device can\nexploit this race to trigger a use-after-free in the kernel and escalate\nprivileges.\n",
+    "id": "FreeBSD-2026-0653",
+    "modified": "2026-11-18T00:00:00Z",
+    "published": "2026-11-18T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-127741"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://www.freebsd.org/security/advisories/FreeBSD-SA-26:88.sound.asc"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "FreeBSD -- Privilege escalation via sound software buffer resizing"
+}

@@ -1,0 +1,98 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "mongodb70"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "7.0.48"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "mongodb80"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "8.0.37"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "mongodb90"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "9.0.7"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://www.mongodb.com/community/forums/t/important-mongodb-security-update-available-action-required-november-10-2026/344843",
+            "https://jira.mongodb.org/browse/SERVER-138119"
+        ],
+        "discovery": "2026-11-10T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-118383"
+            ]
+        },
+        "vid": "e8416dd1-df3e-11f1-8608-589cfc0f9aca"
+    },
+    "details": "MongoDB reports:\n\n> MongoDB identified and fixed an important vulnerability\n> (CVE-2026-118383, CVSS 9.5) that could allow unauthorized access to\n> the MongoDB Server. We found it internally through our proactive\n> security program, and we are not aware of any attempts to take\n> advantage of this vulnerability.\n\nhttps://jira.mongodb.org/browse/SERVER-138119 reports:\n\n> A use-after-free in the replication component of MongoDB Server can\n> occur when a newly elected replica set primary completes catch-up. The\n> condition can be caused by requests that do not require\n> authentication, and may result in the server terminating unexpectedly\n> or, under certain conditions, arbitrary code execution in the context\n> of the server process. Replica set members are affected, including the\n> shard and config server replica set members of sharded clusters;\n> standalone mongod instances are not.\n",
+    "id": "FreeBSD-2026-0629",
+    "modified": "2026-11-13T00:00:00Z",
+    "published": "2026-11-13T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://www.mongodb.com/community/forums/t/important-mongodb-security-update-available-action-required-november-10-2026/344843"
+        },
+        {
+            "type": "REPORT",
+            "url": "https://jira.mongodb.org/browse/SERVER-138119"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-118383"
+        },
+        {
+            "type": "WEB",
+            "url": "https://jira.mongodb.org/browse/SERVER-138175"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "MongoDB Server -- Pre-authentication use-after-free in replica set primary catch-up"
+}

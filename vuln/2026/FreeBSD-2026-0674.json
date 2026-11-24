@@ -1,0 +1,104 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "ruby33"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "3.3.13,1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "ruby34"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "3.4.12,1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "ruby40"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "4.0.9,1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://www.ruby-lang.org/en/news/2026/10/23/regexp-fixes-for-gitlab-cves/"
+        ],
+        "discovery": "2026-10-23T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-89078",
+                "CVE-2026-93577",
+                "CVE-2026-97229",
+                "CVE-2026-110264"
+            ]
+        },
+        "vid": "f3974045-b3af-403d-b169-b3c830a93fc4"
+    },
+    "details": "k0kubun reports:\n\n> - CVE-2026-89078: Double Free issue in Regular Expression Parser\n> - CVE-2026-93577: Integer Overflow issue in Regular Expression\n>   Compiler\n> - CVE-2026-97229: Integer Overflow issue in CI/CD Regular Expression\n>   Compiler\n> - CVE-2026-110264: Integer Overflow issue in Regular Expression\n>   Compiler\n",
+    "id": "FreeBSD-2026-0674",
+    "modified": "2026-11-23T00:00:00Z",
+    "published": "2026-11-23T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://www.ruby-lang.org/en/news/2026/10/23/regexp-fixes-for-gitlab-cves/"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-89078"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-93577"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-97229"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-110264"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "ruby -- multiple vulnerabilities"
+}

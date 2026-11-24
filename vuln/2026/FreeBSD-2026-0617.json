@@ -1,0 +1,184 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "krb5"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.22.3"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "krb5-122"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.22.3"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "krb5-devel"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2026-11-05"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt"
+        ],
+        "discovery": "2026-11-09T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-71199",
+                "CVE-2026-107884",
+                "CVE-2026-111423",
+                "CVE-2026-40355",
+                "CVE-2026-40356",
+                "CVE-2026-71200",
+                "CVE-2026-107364",
+                "CVE-2026-107708",
+                "CVE-2026-107778",
+                "CVE-2026-112314",
+                "CVE-2026-112315",
+                "CVE-2026-112316",
+                "CVE-2026-112317",
+                "CVE-2026-112318",
+                "CVE-2026-112319",
+                "CVE-2026-112320",
+                "CVE-2026-112321",
+                "CVE-2026-112322",
+                "CVE-2026-112323",
+                "CVE-2026-119079"
+            ]
+        },
+        "vid": "8dc02503-dd51-11f1-a654-f8b46a88f42c"
+    },
+    "details": "The MIT KRB5 Project reports:\n\n> An authenticated attacker can bypass authentication indicator\n> enforcement by requesting a service ticket with fake CAMMAC\n> authorization data. Updating to the 1.22.3 release on the KDC is\n> sufficient to prevent this attack.\n>\n> An authenticated attacker can bypass an application server\\'s PAC\n> authorization data checks by requesting a service ticket with a fake\n> PAC. Updating to the 1.22.3 release on either the KDC or the affected\n> application server will prevent this attack.\n>\n> An authenticated attacker with administrative privileges can bypass\n> the lockdown_keys attribute by using the password change protocol\n> instead of the kadmin protocol to modify a principal\\'s keys.\n>\n> The KDC, kadmind, and GSS-API application servers are all vulnerable\n> to denial of service attacks by unauthenticated attackers.\n",
+    "id": "FreeBSD-2026-0617",
+    "modified": "2026-11-10T00:00:00Z",
+    "published": "2026-11-10T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-71199"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-107884"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-111423"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-40355"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-40356"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-71200"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-107364"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-107708"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-107778"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-112314"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-112315"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-112316"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-112317"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-112318"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-112319"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-112320"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-112321"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-112322"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-112323"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-119079"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "krb5 -- MIT krb5 Security Advisory 2026-001"
+}

@@ -1,0 +1,787 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql14-server"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "14.25"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql14-client"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "14.25"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql14-contrib"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "14.25"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql14-plperl"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "14.25"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql14-pltcl"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "14.25"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql15-server"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "15.20"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql15-client"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "15.20"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql15-contrib"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "15.20"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql15-plperl"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "15.20"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql15-pltcl"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "15.20"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql16-server"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "16.16"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql16-client"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "16.16"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql16-contrib"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "16.16"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql16-plperl"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "16.16"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql16-pltcl"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "16.16"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql17-server"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "17.12"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql17-client"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "17.12"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql17-contrib"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "17.12"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql17-plperl"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "17.12"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql17-pltcl"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "17.12"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql18-server"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "18.7"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql18-client"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "18.7"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql18-contrib"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "18.7"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql18-plperl"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "18.7"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "postgresql18-pltcl"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "18.7"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/"
+        ],
+        "discovery": "2026-11-12T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-6460",
+                "CVE-2026-6464",
+                "CVE-2026-6467",
+                "CVE-2026-14661",
+                "CVE-2026-16237",
+                "CVE-2026-16240",
+                "CVE-2026-18447",
+                "CVE-2026-116303",
+                "CVE-2026-116304",
+                "CVE-2026-116306",
+                "CVE-2026-116307",
+                "CVE-2026-116308",
+                "CVE-2026-116309",
+                "CVE-2026-116310",
+                "CVE-2026-116311",
+                "CVE-2026-116312",
+                "CVE-2026-116313",
+                "CVE-2026-116314",
+                "CVE-2026-116315",
+                "CVE-2026-116316",
+                "CVE-2026-116317",
+                "CVE-2026-116318",
+                "CVE-2026-116319",
+                "CVE-2026-116320",
+                "CVE-2026-116321",
+                "CVE-2026-116322",
+                "CVE-2026-116323",
+                "CVE-2026-116325",
+                "CVE-2026-116326",
+                "CVE-2026-116327",
+                "CVE-2026-116328",
+                "CVE-2026-116329",
+                "CVE-2026-116330",
+                "CVE-2026-116331",
+                "CVE-2026-116332",
+                "CVE-2026-116333",
+                "CVE-2026-116335",
+                "CVE-2026-116336",
+                "CVE-2026-120139",
+                "CVE-2026-120141",
+                "CVE-2026-120142",
+                "CVE-2026-120143",
+                "CVE-2026-120144",
+                "CVE-2026-120145",
+                "CVE-2026-120146",
+                "CVE-2026-120147",
+                "CVE-2026-120148",
+                "CVE-2026-120149",
+                "CVE-2026-120150",
+                "CVE-2026-120151",
+                "CVE-2026-120152",
+                "CVE-2026-120153",
+                "CVE-2026-120154"
+            ]
+        },
+        "vid": "1a672925-de93-11f1-9824-6cc21735f730"
+    },
+    "details": "The PostgreSQL project reports:\n\n> - CVE-2026-6460: Add defenses against problems caused by altering\n>   composite types concurrently with operations on data of those types\n> - CVE-2026-6464: Ensure that psql counts all the COPY FROM STDIN\n>   commands appearing in a multi-query command string\n> - CVE-2026-6467: Prevent corrupting a newly-installed extension by\n>   renaming its target schema during CREATE EXTENSION or by installing\n>   it into a temporary schema\n> - CVE-2026-14661: Validate all connection options in replication\n>   subscriptions and contrib/dblink\n> - CVE-2026-16237: Enforce view row visibility in INSERT \\... ON\n>   CONFLICT\n> - CVE-2026-16240: Fix use of externally-controlled format string in\n>   pg_basebackup\n> - CVE-2026-18447: Disallow declaring SQL functions as returning type\n>   \\\"any\\\"\n> - CVE-2026-116303: Check EXECUTE privilege before calling cast\n>   functions within to_json() and other conversion-to-JSON code; Check\n>   EXECUTE privilege before calling cast functions within foreign key\n>   enforcement checks\n> - CVE-2026-116304: Fix race condition leading to use-after-free in\n>   shared tupledesc management\n> - CVE-2026-116306: Cope with concurrent rowtype changes in\n>   ExecEvalFieldStore\\[De\\]Form()\n> - CVE-2026-116307: In PL/Perl, fix use-after-free triggered by\n>   releasing a prepared query that is being executed\n> - CVE-2026-116308: In contrib/dict_int, return NULL for zero-length\n>   tokens\n> - CVE-2026-116309: Fix type confusion in PL/Perl\\'s\n>   get_perl_array_ref()\n> - CVE-2026-116310: Fix use-after-free in COPY FROM ON_ERROR reporting\n>   (PostgreSQL 17, 18 only)\n> - CVE-2026-116311: Prevent DROP OWNED BY from changing row-level\n>   security policies on tables that the current user does not own\n> - CVE-2026-116312: Avoid inserting the wrong tuple into a trigger\n>   transition table in a MERGE that does an INSERT followed by an\n>   UPDATE (PostgreSQL 15, 16, 17, 18 only)\n> - CVE-2026-116313: Use fully-qualified operator names in vacuumdb\n>   (PostgreSQL 18 only)\n> - CVE-2026-116314: Harden pg_restore against corrupt archive files\n> - CVE-2026-116315: Fix buffer overrun in tsvector_delete()\n> - CVE-2026-116316: Disallow security-restricted operations from\n>   creating types in temporary schemas\n> - CVE-2026-116317: Fix buffer overrun in ts_rank_cd()\n> - CVE-2026-116318: Ensure that pg_dump quotes the names of NOT NULL\n>   constraints (PostgreSQL 18 only)\n> - CVE-2026-116319: Fix use-after-free in plperl_return_next_internal()\n> - CVE-2026-116320: Fix use-after-free in scans of Perl arrays and\n>   hashes\n> - CVE-2026-116321: Prevent construction of invalid name values via\n>   element assignment\n> - CVE-2026-116322: Delay processing of cancel request packets until\n>   it\\'s safe to handle them (PostgreSQL 18 only)\n> - CVE-2026-116323: Fix use-after-free hazards in re-entrant use of\n>   PL/Tcl\n> - CVE-2026-116325: Ensure that reindexdb correctly quotes index names\n>   it is dealing with (PostgreSQL 17, 18 only)\n> - CVE-2026-116326: Support tied Perl objects in PL/Perl and associated\n>   contrib modules; Fix PL/Perl to cope with errors thrown from tied\n>   objects\n> - CVE-2026-116327: Treat application of a leaky function to a\n>   CaseTestExpr or internal Param node as leaky\n> - CVE-2026-116328: Prevent memory corruption after a large allocation\n>   in a generation memory context is freed (PostgreSQL 15, 16, 17, 18\n>   only)\n> - CVE-2026-116329: Guard against malicious alteration of a table while\n>   a statistics import function is running on it (PostgreSQL 18 only)\n> - CVE-2026-116330: Make the \\\\\\[un\\]restrict commands functional in\n>   pg_dump\\'s tar-format output\n> - CVE-2026-116331: Don\\'t generate an index-based plan for an\n>   aggregate whose input and output types don\\'t match\n> - CVE-2026-116332: Disallow closing a portal that is still being set\n>   up\n> - CVE-2026-116333: Avoid out-of-bounds reads in parallel btree scans\n>   with array keys (PostgreSQL 17, 18 only)\n> - CVE-2026-116335: Check that commutator and negator operator pairs\n>   return the same data type\n> - CVE-2026-116336: Prevent functions in index predicates and\n>   expressions from breaking REINDEX CONCURRENTLY by manipulating the\n>   indexes\n> - CVE-2026-120139: Harden more memory-size calculations against\n>   integer overflow\n> - CVE-2026-120141: Fix type confusion in set-returning functions that\n>   return RECORD, when materialized in a query\\'s target list\n> - CVE-2026-120142: Handle dropped columns safely while comparing row\n>   types (PostgreSQL 17, 18 only)\n> - CVE-2026-120143: Forcibly close portals associated with transition\n>   tables at the end of the trigger function\n> - CVE-2026-120144: Replace the type cache\\'s in_progress_list\n>   mechanism with something simpler and safer (PostgreSQL 18 only)\n> - CVE-2026-120145: Reject system catalogs as logical replication\n>   targets\n> - CVE-2026-120146: Align REASSIGN OWNED\\'s caller-privilege checks\n>   with ALTER \\... OWNER TO\\'s checks\n> - CVE-2026-120147: Reject re-entrant use of contrib/dblink\n> - CVE-2026-120148: Refuse to create extended statistics on expressions\n>   of transient types\n> - CVE-2026-120149: Avoid out-of-bounds accesses in FDW batch inserts\n> - CVE-2026-120150: Fix use-after-free in expanded-record domain\n>   constraint checking\n> - CVE-2026-120151: Cope with concurrent rowtype changes in PL/pgSQL\n>   record field assignment\n> - CVE-2026-120152: Fix use-after-free in pg_show_all_settings()\n>   (PostgreSQL 16, 17, 18 only)\n> - CVE-2026-120153: Reject more unsafe names in extension script\n>   substitutions\n> - CVE-2026-120154: Check ON CONFLICT target row against RLS policies\n>   before applying user quals\n",
+    "id": "FreeBSD-2026-0624",
+    "modified": "2026-11-12T00:00:00Z",
+    "published": "2026-11-12T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-6460"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-6464"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-6467"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-14661"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-16237"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-16240"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-18447"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116303"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116304"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116306"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116307"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116308"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116309"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116310"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116311"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116312"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116313"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116314"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116315"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116316"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116317"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116318"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116319"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116320"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116321"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116322"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116323"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116325"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116326"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116327"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116328"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116329"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116330"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116331"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116332"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116333"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116335"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116336"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120139"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120141"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120142"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120143"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120144"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120145"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120146"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120147"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120148"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120149"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120150"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120151"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120152"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120153"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120154"
+        },
+        {
+            "type": "WEB",
+            "url": "https://www.postgresql.org/docs/release/18.7/"
+        },
+        {
+            "type": "WEB",
+            "url": "https://www.postgresql.org/docs/release/17.12/"
+        },
+        {
+            "type": "WEB",
+            "url": "https://www.postgresql.org/docs/release/16.16/"
+        },
+        {
+            "type": "WEB",
+            "url": "https://www.postgresql.org/docs/release/15.20/"
+        },
+        {
+            "type": "WEB",
+            "url": "https://www.postgresql.org/docs/release/14.25/"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "PostgreSQL -- multiple vulnerabilities"
+}

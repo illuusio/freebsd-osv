@@ -1,0 +1,86 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "angie"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.12.5"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://en.angie.software/angie/docs/oss_changes/#angie-1-12-5"
+        ],
+        "discovery": "2026-11-18T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-125283",
+                "CVE-2026-123007",
+                "CVE-2026-123633",
+                "CVE-2026-121810",
+                "CVE-2026-123634",
+                "CVE-2026-113425",
+                "CVE-2026-120967",
+                "CVE-2026-123640"
+            ]
+        },
+        "vid": "a8f3c2d4-e5a1-11f1-bae2-3497f65b111b"
+    },
+    "details": "The Angie Software Team reports:\n\n> When the try_files directive with values containing variables was used\n> in a location with the alias directive, a buffer overflow might occur\n> in certain configurations, allowing an attacker to corrupt the worker\n> process memory or cause its crash (CVE-2026-125283).\n>\n> When HTTP/2 was used, processing of specially crafted messages from a\n> client while a response was being sent to it might result in worker\n> process memory corruption or a worker process crash, or might have\n> potential other impact (CVE-2026-123007).\n>\n> When HTTP/2 was used, if processing a request required an outgoing\n> connection and free connections were not enough, an HTTP/2 connection\n> could be mistakenly closed while a request was still being processed\n> in it; as a result, worker process memory corruption or a worker\n> process crash could occur (CVE-2026-123633).\n>\n> When HTTP/3 was used, if processing a request required an outgoing\n> connection and free connections were not enough, a QUIC connection\n> could be mistakenly closed while a request was still being processed\n> in it; as a result, worker process memory corruption or a worker\n> process crash could occur (CVE-2026-121810).\n>\n> When the resolver directive was used to resolve proxied server names\n> while processing a request, and the same name was simultaneously\n> resolved in a subrequest, an attacker able to trigger name resolution\n> might corrupt worker process memory or cause a worker process crash;\n> the issue might also have potential other impact (CVE-2026-123634).\n>\n> In the mail proxy module, closing the connection or writing data by a\n> client while the server was connecting to a proxied server, resolving\n> a client name, or waiting for a response from the authentication\n> server could lead to worker process memory corruption or a worker\n> process crash (CVE-2026-113425).\n>\n> In the stream module, if virtual servers were selected by SNI and\n> client SSL certificate verification was configured more strictly in\n> the server selected by SNI than in the default server, the\n> verification could be performed using the configuration of the default\n> server, allowing an attacker to bypass it (CVE-2026-120967).\n>\n> When the ssl_preread directive was used, malformed ClientHello\n> messages might be interpreted differently than in other TLS\n> implementations, which might result in bypassing security restrictions\n> based on the \\$ssl_preread_server_name and\n> \\$ssl_preread_alpn_protocols variables (CVE-2026-123640).\n",
+    "id": "FreeBSD-2026-0668",
+    "modified": "2026-11-21T00:00:00Z",
+    "published": "2026-11-21T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://en.angie.software/angie/docs/oss_changes/#angie-1-12-5"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-125283"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123007"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123633"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-121810"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123634"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-113425"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120967"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123640"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "angie -- multiple vulnerabilities"
+}

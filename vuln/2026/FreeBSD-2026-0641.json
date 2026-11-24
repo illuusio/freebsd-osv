@@ -1,0 +1,83 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:kernel",
+                "name": "FreeBSD-kernel"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "15.1"
+                        },
+                        {
+                            "fixed": "15.1_7"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.5"
+                        },
+                        {
+                            "fixed": "14.5_4"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.4"
+                        },
+                        {
+                            "fixed": "14.4_13"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "discovery": "2026-11-17T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-127752",
+                "CVE-2026-127753",
+                "CVE-2026-127754"
+            ],
+            "freebsdsa": [
+                "SA-26:76.ocs_fc"
+            ]
+        },
+        "vid": "6a6aaf64-e310-11f1-a3e1-bc241121aa0a"
+    },
+    "details": "# Problem Description:\n\nSeveral vulnerabilities were found in the ocs_fc(4) driver.\n\nThe driver\\'s ioctl(2) interface, which members of the operator group\ncan access, did not require superuser privileges and did not adequately\nvalidate requests. Among other problems, it failed to bound\nuser-supplied buffer sizes and PCI configuration space offsets, and\ncould issue adapter commands referencing freed memory. (CVE-2026-127752)\n\nThe driver did not adequately validate the length of FCP command frames\nreceived from initiators, and did not range check exchange identifiers\nreported by the adapter, potentially leading to out-of-bounds memory\naccesses. (CVE-2026-127753)\n\nWhen rejecting a Process Login (PRLI) request with an unsupported FC-4\ntype, the driver sent a second response for the same exchange, resulting\nin a use-after-free. Any port which had completed a Port Login (PLOGI)\ncould trigger this with a single PRLI. Additionally, formatting the\nadapter\\'s active profile ID could overflow a stack buffer.\n(CVE-2026-127754)\n\n# Impact:\n\nA local user in the operator group can use the ioctl(2) interface to\ncorrupt kernel memory or reprogram the adapter, potentially gaining full\ncontrol of the system. A remote port on the same Fibre Channel fabric\ncan trigger a use-after-free or out-of-bounds memory access in the\nkernel, resulting in a Denial of Service (DoS) or potentially arbitrary\ncode execution in the kernel.\n",
+    "id": "FreeBSD-2026-0641",
+    "modified": "2026-11-18T00:00:00Z",
+    "published": "2026-11-18T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-127752"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-127753"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-127754"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://www.freebsd.org/security/advisories/FreeBSD-SA-26:76.ocs_fc.asc"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "FreeBSD -- Multiple vulnerabilities in the ocs_fc(4) driver"
+}

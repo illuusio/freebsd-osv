@@ -1,0 +1,129 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "chromium"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "157.0.8103.50"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "ungoogled-chromium"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "157.0.8103.50"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "linux-chrome"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "157.0.8103.50"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_018223192.html"
+        ],
+        "discovery": "2026-11-09T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-125345",
+                "CVE-2026-125347",
+                "CVE-2026-125343",
+                "CVE-2026-125348",
+                "CVE-2026-125344",
+                "CVE-2026-125346",
+                "CVE-2026-125350",
+                "CVE-2026-125349",
+                "CVE-2026-125342"
+            ]
+        },
+        "vid": "a18ffa98-dd42-11f1-8816-a0369f7f7be0"
+    },
+    "details": "Chrome Releases reports:\n\n> This update includes 9 security fixes:\n>\n> - High CVE-2026-125345: Uninitialized resource in WebGL.\n> - High CVE-2026-125347: Incorrect authorization in FileSystem.\n> - High CVE-2026-125343: Buffer overflow in Compositing.\n> - High CVE-2026-125348: Out of bounds write in GPU.\n> - High CVE-2026-125344: Type confusion in V8.\n> - High CVE-2026-125346: Use after free in XML.\n> - High CVE-2026-125350: Use after free in XML.\n> - Medium CVE-2026-125349: Uninitialized resource in GPU.\n> - Medium CVE-2026-125342: Uninitialized resource in GPU.\n",
+    "id": "FreeBSD-2026-0616",
+    "modified": "2026-11-10T00:00:00Z",
+    "published": "2026-11-10T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_018223192.html"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-125345"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-125347"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-125343"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-125348"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-125344"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-125346"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-125350"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-125349"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-125342"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "chromium -- security fixes"
+}

@@ -3,7 +3,7 @@
         {
             "package": {
                 "ecosystem": "FreeBSD:ports",
-                "name": "ImageMagick7"
+                "name": "py311-svglib"
             },
             "ranges": [
                 {
@@ -12,7 +12,7 @@
                             "introduced": "0"
                         },
                         {
-                            "fixed": "7.1.2.34"
+                            "fixed": "2.3.2"
                         }
                     ],
                     "type": "ECOSYSTEM"
@@ -22,7 +22,7 @@
         {
             "package": {
                 "ecosystem": "FreeBSD:ports",
-                "name": "ImageMagick7-nox11"
+                "name": "py312-svglib"
             },
             "ranges": [
                 {
@@ -31,7 +31,102 @@
                             "introduced": "0"
                         },
                         {
-                            "fixed": "7.1.2.34"
+                            "fixed": "2.3.2"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py313-svglib"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.3.2"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py313t-svglib"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.3.2"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py314-svglib"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.3.2"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py314t-svglib"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.3.2"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py315-svglib"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.3.2"
                         }
                     ],
                     "type": "ECOSYSTEM"
@@ -40,598 +135,32 @@
         }
     ],
     "database_specific": {
-        "discovery": "2026-07-01T00:00:00Z",
-        "references": {
-            "cvename": [
-                "CVE-2025-55154",
-                "CVE-2026-34238",
-                "CVE-2026-49219",
-                "CVE-2026-53466",
-                "CVE-2026-53467",
-                "CVE-2026-55510",
-                "CVE-2026-55577",
-                "CVE-2026-55594",
-                "CVE-2026-55595",
-                "CVE-2026-55597",
-                "CVE-2026-55628",
-                "CVE-2026-61464",
-                "CVE-2026-61465",
-                "CVE-2026-61857",
-                "CVE-2026-61858",
-                "CVE-2026-61859",
-                "CVE-2026-61860",
-                "CVE-2026-61861",
-                "CVE-2026-61862",
-                "CVE-2026-61863",
-                "CVE-2026-61864",
-                "CVE-2026-61865",
-                "CVE-2026-61866",
-                "CVE-2026-61867",
-                "CVE-2026-61868",
-                "CVE-2026-61869",
-                "CVE-2026-61870",
-                "CVE-2026-61871",
-                "CVE-2026-61872",
-                "CVE-2026-62343",
-                "CVE-2026-62363",
-                "CVE-2026-62946",
-                "CVE-2026-64685",
-                "CVE-2026-66011",
-                "CVE-2026-86420",
-                "CVE-2026-86421",
-                "CVE-2026-86422",
-                "CVE-2026-86423",
-                "CVE-2026-86424",
-                "CVE-2026-86425",
-                "CVE-2026-93586",
-                "CVE-2026-93587",
-                "CVE-2026-93588",
-                "CVE-2026-93589",
-                "CVE-2026-93590",
-                "CVE-2026-102635",
-                "CVE-2026-105081",
-                "CVE-2026-105083",
-                "CVE-2026-106564",
-                "CVE-2026-106565",
-                "CVE-2026-106566",
-                "CVE-2026-106567",
-                "CVE-2026-106568",
-                "CVE-2026-106569",
-                "CVE-2026-106570",
-                "CVE-2026-106571",
-                "CVE-2026-106572",
-                "CVE-2026-106573",
-                "CVE-2026-106574",
-                "CVE-2026-106575",
-                "CVE-2026-106576",
-                "CVE-2026-106577",
-                "CVE-2026-106578",
-                "CVE-2026-106579",
-                "CVE-2026-106580",
-                "CVE-2026-107208",
-                "CVE-2026-107209",
-                "CVE-2026-107210",
-                "CVE-2026-109258",
-                "CVE-2026-109259",
-                "CVE-2026-109260",
-                "CVE-2026-109261",
-                "CVE-2026-109262",
-                "CVE-2026-109263",
-                "CVE-2026-109264",
-                "CVE-2026-109265",
-                "CVE-2026-109266",
-                "CVE-2026-109267",
-                "CVE-2026-109268",
-                "CVE-2026-109269",
-                "CVE-2026-109270",
-                "CVE-2026-109271",
-                "CVE-2026-109272",
-                "CVE-2026-109273",
-                "CVE-2026-109274",
-                "CVE-2026-109275",
-                "CVE-2026-109276",
-                "CVE-2026-109277",
-                "CVE-2026-109278",
-                "CVE-2026-109279",
-                "CVE-2026-109280",
-                "CVE-2026-109281",
-                "CVE-2026-109282",
-                "CVE-2026-109964",
-                "CVE-2026-116140",
-                "CVE-2026-116141",
-                "CVE-2026-116142",
-                "CVE-2026-116143",
-                "CVE-2026-116144",
-                "CVE-2026-116145",
-                "CVE-2026-116146",
-                "CVE-2026-116147",
-                "CVE-2026-116148",
-                "CVE-2026-116149",
-                "CVE-2026-116150",
-                "CVE-2026-116151",
-                "CVE-2026-116152",
-                "CVE-2026-116153",
-                "CVE-2026-116154",
-                "CVE-2026-116155",
-                "CVE-2026-116156",
-                "CVE-2026-116157",
-                "CVE-2026-116158",
-                "CVE-2026-116159",
-                "CVE-2026-116160"
-            ]
-        },
-        "vid": "fc4d0a5b-d0c6-11f1-bae2-3497f65b111b"
+        "cite": [
+            "https://github.com/deeplook/svglib/security/advisories/GHSA-249c-7rgc-f52h",
+            "https://github.com/deeplook/svglib/security/advisories/GHSA-555j-qj3j-c8jv",
+            "https://github.com/deeplook/svglib/security/advisories/GHSA-2p5c-8vcc-4rcw"
+        ],
+        "discovery": "2026-10-22T00:00:00Z",
+        "vid": "bdac753c-d1d5-11f1-985e-901b0edee044"
     },
-    "details": "The ImageMagick project published security advisories for issues fixed\nin releases 7.1.2-26 through 7.1.2-34. They include heap buffer\noverflows, use-after-free, out-of-bounds reads, integer overflows,\ndivision by zero, memory leaks and security policy bypasses in various\ncoders and in the command-line interface. A crafted image file can crash\nthe process, disclose memory contents or circumvent the configured\nsecurity policy.\n",
+    "details": "Dinu Gherman reports:\n\n> The SVG \\<path\\> elliptical-arc parser in\n> \\\"svglib.utils.split_arc_values()\\\" builds a regex with multiple\n> empty-matchable float groups and two mandatory flag groups, then runs\n> it under \\\"re.finditer()\\\". An arc argument that is a long run of\n> digits (containing no 0/1 where a flag is expected) triggers\n> catastrophic backtracking whose cost grows exponentially (\\~2x per \\~4\n> extra digits). Reachable from any untrusted SVG via svg2rlg / svg2pdf.\n\n> \\\"svg2rlg()\\\" expands \\<use\\> references without any limit on the\n> total number of expansions. Only direct cycles are rejected\n> (CircularRefError). A group containing N \\<use\\> elements that point\n> to another such group multiplies the work by N per nesting level, so\n> an SVG of about 1.4 KB makes svglib clone and render over 100,000\n> nodes, taking tens of seconds of CPU time and hundreds of MiB of\n> memory. Each additional level adds about 245 bytes to the document and\n> multiplies time by \\~10. This is the SVG \\<use\\> variant of the XML\n> \\\"billion laughs\\\" attack (the same class as librsvg CVE-2019-20446).\n\n> svglib converts SVG into ReportLab drawings / PDF / PNG (svg2rlg).\n> When it renders an or element, SvgRenderer.xlink_href_target()\n> resolves the element\\'s xlink:href / href to a local file path and\n> embeds that file into the output. The resolution joins the\n> attacker-controlled reference onto the SVG\\'s own directory with\n> \\\"os.path.join()\\\" and performs no containment check. Because\n> \\\"os.path.join(base, iri)\\\" discards base the moment iri is absolute,\n> and .. segments collapse above base, a crafted SVG can name any file\n> the rendering process can read. If that file decodes as a raster image\n> (any extension) its bytes are copied verbatim into the output; if it\n> is an XML-parseable .svg its rendered content, text included, is\n> inlined. The result is arbitrary local file read against a service\n> that converts untrusted SVGs from a file path. This is a different\n> class and a different code path from the 2020 XXE (CVE-2020-10799,\n> fixed in 0.9.4).\n",
     "id": "FreeBSD-2026-0553",
-    "modified": "2026-10-26T00:00:00Z",
-    "published": "2026-10-26T00:00:00Z",
+    "modified": "2026-10-27T00:00:00Z",
+    "published": "2026-10-27T00:00:00Z",
     "references": [
         {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2025-55154"
+            "type": "REPORT",
+            "url": "https://github.com/deeplook/svglib/security/advisories/GHSA-249c-7rgc-f52h"
         },
         {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-34238"
+            "type": "REPORT",
+            "url": "https://github.com/deeplook/svglib/security/advisories/GHSA-555j-qj3j-c8jv"
         },
         {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-49219"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-53466"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-53467"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-55510"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-55577"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-55594"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-55595"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-55597"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-55628"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-61464"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-61465"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-61857"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-61858"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-61859"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-61860"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-61861"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-61862"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-61863"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-61864"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-61865"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-61866"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-61867"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-61868"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-61869"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-61870"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-61871"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-61872"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-62343"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-62363"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-62946"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-64685"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-66011"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-86420"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-86421"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-86422"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-86423"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-86424"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-86425"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-93586"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-93587"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-93588"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-93589"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-93590"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-102635"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-105081"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-105083"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-106564"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-106565"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-106566"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-106567"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-106568"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-106569"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-106570"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-106571"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-106572"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-106573"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-106574"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-106575"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-106576"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-106577"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-106578"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-106579"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-106580"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-107208"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-107209"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-107210"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109258"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109259"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109260"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109261"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109262"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109263"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109264"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109265"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109266"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109267"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109268"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109269"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109270"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109271"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109272"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109273"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109274"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109275"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109276"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109277"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109278"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109279"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109280"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109281"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109282"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109964"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116140"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116141"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116142"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116143"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116144"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116145"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116146"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116147"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116148"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116149"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116150"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116151"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116152"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116153"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116154"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116155"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116156"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116157"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116158"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116159"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116160"
-        },
-        {
-            "type": "WEB",
-            "url": "https://github.com/ImageMagick/ImageMagick/security/advisories"
+            "type": "REPORT",
+            "url": "https://github.com/deeplook/svglib/security/advisories/GHSA-2p5c-8vcc-4rcw"
         }
     ],
     "schema_version": "1.7.0",
-    "summary": "ImageMagick7 -- multiple vulnerabilities"
+    "summary": "py-svglib -- Multiple vulnerabilities"
 }

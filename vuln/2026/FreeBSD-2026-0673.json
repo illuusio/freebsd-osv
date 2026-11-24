@@ -1,0 +1,74 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "rubygem-activestorage81"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "8.1"
+                        },
+                        {
+                            "fixed": "8.1.4.1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "rubygem-activestorage80"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "8.0.5.2"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/rails/rails/security/advisories/GHSA-f3w6-w445-fwh9"
+        ],
+        "discovery": "2026-11-03T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-122006"
+            ]
+        },
+        "vid": "16776118-a5b5-4295-807e-17b62c83bcc5"
+    },
+    "details": "flavorjones reports:\n\n> A Rails application that processes attachments with ImageMagick may\n> allow an unauthenticated attacker to write arbitrary files on the\n> server and, when attachments are stored with the Disk service, to read\n> arbitrary files readable by the application process. Those files\n> typically include secret_key_base and credentials for external\n> systems, which may in turn allow escalation to remote code execution\n> or lateral movement to those systems.\n",
+    "id": "FreeBSD-2026-0673",
+    "modified": "2026-11-23T00:00:00Z",
+    "published": "2026-11-23T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/rails/rails/security/advisories/GHSA-f3w6-w445-fwh9"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-122006"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122006"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "rubygem-activestorage -- arbitrary file write and read"
+}

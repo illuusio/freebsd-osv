@@ -3,13 +3,16 @@
         {
             "package": {
                 "ecosystem": "FreeBSD:ports",
-                "name": "mysql267-client"
+                "name": "mysql-shell"
             },
             "ranges": [
                 {
                     "events": [
                         {
-                            "introduced": "26.7.0"
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "9.7.1_1"
                         }
                     ],
                     "type": "ECOSYSTEM"
@@ -19,13 +22,35 @@
         {
             "package": {
                 "ecosystem": "FreeBSD:ports",
-                "name": "mysql267-server"
+                "name": "mysql97-client"
             },
             "ranges": [
                 {
                     "events": [
                         {
-                            "introduced": "26.7.0"
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "9.7.4"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "mysql97-server"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "9.7.4"
                         }
                     ],
                     "type": "ECOSYSTEM"
@@ -53,18 +78,15 @@
                 "CVE-2026-101617",
                 "CVE-2026-101618",
                 "CVE-2026-101619",
+                "CVE-2026-101620",
                 "CVE-2026-101621",
                 "CVE-2026-101622",
                 "CVE-2026-101623",
                 "CVE-2026-101624",
                 "CVE-2026-101627",
                 "CVE-2026-101629",
-                "CVE-2026-101631",
-                "CVE-2026-101632",
-                "CVE-2026-101633",
                 "CVE-2026-101637",
                 "CVE-2026-101679",
-                "CVE-2026-101720",
                 "CVE-2026-101721",
                 "CVE-2026-101722",
                 "CVE-2026-101724",
@@ -77,16 +99,13 @@
                 "CVE-2026-101731",
                 "CVE-2026-101732",
                 "CVE-2026-101733",
-                "CVE-2026-101743",
                 "CVE-2026-101747",
                 "CVE-2026-101748",
-                "CVE-2026-101749",
                 "CVE-2026-101750",
                 "CVE-2026-101751",
                 "CVE-2026-101752",
                 "CVE-2026-101753",
                 "CVE-2026-101754",
-                "CVE-2026-101755",
                 "CVE-2026-101756",
                 "CVE-2026-101760",
                 "CVE-2026-101761",
@@ -104,10 +123,8 @@
                 "CVE-2026-101779",
                 "CVE-2026-101780",
                 "CVE-2026-101781",
-                "CVE-2026-101783",
                 "CVE-2026-101784",
                 "CVE-2026-101785",
-                "CVE-2026-101786",
                 "CVE-2026-101787",
                 "CVE-2026-101788",
                 "CVE-2026-101789",
@@ -120,13 +137,12 @@
                 "CVE-2026-101800",
                 "CVE-2026-101801",
                 "CVE-2026-101802",
-                "CVE-2026-101803",
-                "CVE-2026-101810"
+                "CVE-2026-101803"
             ]
         },
-        "vid": "24aaad94-d452-11f1-bae2-3497f65b111b"
+        "vid": "24aa87c0-d452-11f1-bae2-3497f65b111b"
     },
-    "details": "Oracle reports:\n\n> The October 2026 Critical Patch Update contains 98 new security\n> patches for Oracle MySQL, 29 of which may be remotely exploitable\n> without authentication.\n>\n> MySQL 26.7 is an Innovation release. It reached its end of life on\n> 2026-10-20, when MySQL 26.10 was released, and Oracle ships no patched\n> 26.7 release. Users have to move to MySQL 26.10 or to one of the LTS\n> series, 8.4 or 9.7.\n>\n> The list below includes the MySQL Router issues, because the router\n> binaries are shipped by mysql267-server.\n>\n> Two further issues listed by Oracle, in the bundled curl and OpenSSL\n> copies, do not apply to these ports: they build against the curl and\n> OpenSSL of the system.\n",
+    "details": "Oracle reports:\n\n> The October 2026 Critical Patch Update contains 98 new security\n> patches for Oracle MySQL, 29 of which may be remotely exploitable\n> without authentication.\n>\n> The patches for MySQL Server 9.7 are contained in release 9.7.4. MySQL\n> Shell is affected through the MySQL sources it bundles and links\n> statically.\n>\n> Two further issues listed by Oracle, in the bundled curl and OpenSSL\n> copies, do not apply to these ports: they build against the curl and\n> OpenSSL of the system.\n",
     "id": "FreeBSD-2026-0567",
     "modified": "2026-10-30T00:00:00Z",
     "published": "2026-10-30T00:00:00Z",
@@ -189,6 +205,10 @@
         },
         {
             "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101620"
+        },
+        {
+            "type": "ADVISORY",
             "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101621"
         },
         {
@@ -213,27 +233,11 @@
         },
         {
             "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101631"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101632"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101633"
-        },
-        {
-            "type": "ADVISORY",
             "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101637"
         },
         {
             "type": "ADVISORY",
             "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101679"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101720"
         },
         {
             "type": "ADVISORY",
@@ -285,19 +289,11 @@
         },
         {
             "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101743"
-        },
-        {
-            "type": "ADVISORY",
             "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101747"
         },
         {
             "type": "ADVISORY",
             "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101748"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101749"
         },
         {
             "type": "ADVISORY",
@@ -318,10 +314,6 @@
         {
             "type": "ADVISORY",
             "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101754"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101755"
         },
         {
             "type": "ADVISORY",
@@ -393,19 +385,11 @@
         },
         {
             "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101783"
-        },
-        {
-            "type": "ADVISORY",
             "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101784"
         },
         {
             "type": "ADVISORY",
             "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101785"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101786"
         },
         {
             "type": "ADVISORY",
@@ -458,12 +442,8 @@
         {
             "type": "ADVISORY",
             "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101803"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101810"
         }
     ],
     "schema_version": "1.7.0",
-    "summary": "MySQL 26.7 -- Multiple vulnerabilities, no fix available"
+    "summary": "MySQL 9.7 -- Multiple vulnerabilities"
 }

@@ -1,0 +1,73 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:kernel",
+                "name": "FreeBSD-kernel"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "15.1"
+                        },
+                        {
+                            "fixed": "15.1_7"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.5"
+                        },
+                        {
+                            "fixed": "14.5_4"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.4"
+                        },
+                        {
+                            "fixed": "14.4_13"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "discovery": "2026-11-17T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-101314"
+            ],
+            "freebsdsa": [
+                "SA-26:75.linux"
+            ]
+        },
+        "vid": "41f92d57-e310-11f1-a3e1-bc241121aa0a"
+    },
+    "details": "# Problem Description:\n\nThe Linuxulator\\'s listxattr() implementation sized its kernel buffer\nusing min(), which truncates its arguments to 32 bits. A 64-bit Linux\nprocess could pass a size which yielded a small buffer while later\nbounds checks used the full size. The code parsing the attribute list\nthen read past the end of the buffer and copied adjacent kernel memory\nto userspace.\n\n# Impact:\n\nAn unprivileged local user can read kernel memory, which may contain\nsensitive information, or trigger a kernel panic, resulting in a Denial\nof Service (DoS).\n",
+    "id": "FreeBSD-2026-0640",
+    "modified": "2026-11-18T00:00:00Z",
+    "published": "2026-11-18T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101314"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://www.freebsd.org/security/advisories/FreeBSD-SA-26:75.linux.asc"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "FreeBSD -- Kernel memory disclosure via Linuxulator extattr syscalls"
+}

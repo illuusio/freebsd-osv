@@ -3,16 +3,13 @@
         {
             "package": {
                 "ecosystem": "FreeBSD:ports",
-                "name": "py311-djangorestframework"
+                "name": "phpMyAdmin"
             },
             "ranges": [
                 {
                     "events": [
                         {
                             "introduced": "0"
-                        },
-                        {
-                            "fixed": "3.18.2,1"
                         }
                     ],
                     "type": "ECOSYSTEM"
@@ -22,16 +19,13 @@
         {
             "package": {
                 "ecosystem": "FreeBSD:ports",
-                "name": "py312-djangorestframework"
+                "name": "phpMyAdmin-php82"
             },
             "ranges": [
                 {
                     "events": [
                         {
                             "introduced": "0"
-                        },
-                        {
-                            "fixed": "3.18.2,1"
                         }
                     ],
                     "type": "ECOSYSTEM"
@@ -41,16 +35,13 @@
         {
             "package": {
                 "ecosystem": "FreeBSD:ports",
-                "name": "py313-djangorestframework"
+                "name": "phpMyAdmin-php83"
             },
             "ranges": [
                 {
                     "events": [
                         {
                             "introduced": "0"
-                        },
-                        {
-                            "fixed": "3.18.2,1"
                         }
                     ],
                     "type": "ECOSYSTEM"
@@ -60,16 +51,13 @@
         {
             "package": {
                 "ecosystem": "FreeBSD:ports",
-                "name": "py313t-djangorestframework"
+                "name": "phpMyAdmin-php84"
             },
             "ranges": [
                 {
                     "events": [
                         {
                             "introduced": "0"
-                        },
-                        {
-                            "fixed": "3.18.2,1"
                         }
                     ],
                     "type": "ECOSYSTEM"
@@ -79,16 +67,13 @@
         {
             "package": {
                 "ecosystem": "FreeBSD:ports",
-                "name": "py314-djangorestframework"
+                "name": "phpMyAdmin-php85"
             },
             "ranges": [
                 {
                     "events": [
                         {
                             "introduced": "0"
-                        },
-                        {
-                            "fixed": "3.18.2,1"
                         }
                     ],
                     "type": "ECOSYSTEM"
@@ -98,16 +83,13 @@
         {
             "package": {
                 "ecosystem": "FreeBSD:ports",
-                "name": "py314t-djangorestframework"
+                "name": "phpMyAdmin-php86"
             },
             "ranges": [
                 {
                     "events": [
                         {
                             "introduced": "0"
-                        },
-                        {
-                            "fixed": "3.18.2,1"
                         }
                     ],
                     "type": "ECOSYSTEM"
@@ -117,16 +99,13 @@
         {
             "package": {
                 "ecosystem": "FreeBSD:ports",
-                "name": "py315-djangorestframework"
+                "name": "phpMyAdmin5"
             },
             "ranges": [
                 {
                     "events": [
                         {
                             "introduced": "0"
-                        },
-                        {
-                            "fixed": "3.18.2,1"
                         }
                     ],
                     "type": "ECOSYSTEM"
@@ -136,16 +115,13 @@
         {
             "package": {
                 "ecosystem": "FreeBSD:ports",
-                "name": "py312-dj60-djangorestframework"
+                "name": "phpMyAdmin5-php82"
             },
             "ranges": [
                 {
                     "events": [
                         {
                             "introduced": "0"
-                        },
-                        {
-                            "fixed": "3.18.2"
                         }
                     ],
                     "type": "ECOSYSTEM"
@@ -155,16 +131,13 @@
         {
             "package": {
                 "ecosystem": "FreeBSD:ports",
-                "name": "py313-dj60-djangorestframework"
+                "name": "phpMyAdmin5-php83"
             },
             "ranges": [
                 {
                     "events": [
                         {
                             "introduced": "0"
-                        },
-                        {
-                            "fixed": "3.18.2"
                         }
                     ],
                     "type": "ECOSYSTEM"
@@ -174,16 +147,13 @@
         {
             "package": {
                 "ecosystem": "FreeBSD:ports",
-                "name": "py313t-dj60-djangorestframework"
+                "name": "phpMyAdmin5-php84"
             },
             "ranges": [
                 {
                     "events": [
                         {
                             "introduced": "0"
-                        },
-                        {
-                            "fixed": "3.18.2"
                         }
                     ],
                     "type": "ECOSYSTEM"
@@ -193,16 +163,13 @@
         {
             "package": {
                 "ecosystem": "FreeBSD:ports",
-                "name": "py314-dj60-djangorestframework"
+                "name": "phpMyAdmin5-php85"
             },
             "ranges": [
                 {
                     "events": [
                         {
                             "introduced": "0"
-                        },
-                        {
-                            "fixed": "3.18.2"
                         }
                     ],
                     "type": "ECOSYSTEM"
@@ -212,168 +179,13 @@
         {
             "package": {
                 "ecosystem": "FreeBSD:ports",
-                "name": "py314t-dj60-djangorestframework"
+                "name": "phpMyAdmin5-php86"
             },
             "ranges": [
                 {
                     "events": [
                         {
                             "introduced": "0"
-                        },
-                        {
-                            "fixed": "3.18.2"
-                        }
-                    ],
-                    "type": "ECOSYSTEM"
-                }
-            ]
-        },
-        {
-            "package": {
-                "ecosystem": "FreeBSD:ports",
-                "name": "py315-dj60-djangorestframework"
-            },
-            "ranges": [
-                {
-                    "events": [
-                        {
-                            "introduced": "0"
-                        },
-                        {
-                            "fixed": "3.18.2"
-                        }
-                    ],
-                    "type": "ECOSYSTEM"
-                }
-            ]
-        },
-        {
-            "package": {
-                "ecosystem": "FreeBSD:ports",
-                "name": "py311-dj61-djangorestframework"
-            },
-            "ranges": [
-                {
-                    "events": [
-                        {
-                            "introduced": "0"
-                        },
-                        {
-                            "fixed": "3.18.2"
-                        }
-                    ],
-                    "type": "ECOSYSTEM"
-                }
-            ]
-        },
-        {
-            "package": {
-                "ecosystem": "FreeBSD:ports",
-                "name": "py312-dj61-djangorestframework"
-            },
-            "ranges": [
-                {
-                    "events": [
-                        {
-                            "introduced": "0"
-                        },
-                        {
-                            "fixed": "3.18.2"
-                        }
-                    ],
-                    "type": "ECOSYSTEM"
-                }
-            ]
-        },
-        {
-            "package": {
-                "ecosystem": "FreeBSD:ports",
-                "name": "py313-dj61-djangorestframework"
-            },
-            "ranges": [
-                {
-                    "events": [
-                        {
-                            "introduced": "0"
-                        },
-                        {
-                            "fixed": "3.18.2"
-                        }
-                    ],
-                    "type": "ECOSYSTEM"
-                }
-            ]
-        },
-        {
-            "package": {
-                "ecosystem": "FreeBSD:ports",
-                "name": "py313t-dj61-djangorestframework"
-            },
-            "ranges": [
-                {
-                    "events": [
-                        {
-                            "introduced": "0"
-                        },
-                        {
-                            "fixed": "3.18.2"
-                        }
-                    ],
-                    "type": "ECOSYSTEM"
-                }
-            ]
-        },
-        {
-            "package": {
-                "ecosystem": "FreeBSD:ports",
-                "name": "py314-dj61-djangorestframework"
-            },
-            "ranges": [
-                {
-                    "events": [
-                        {
-                            "introduced": "0"
-                        },
-                        {
-                            "fixed": "3.18.2"
-                        }
-                    ],
-                    "type": "ECOSYSTEM"
-                }
-            ]
-        },
-        {
-            "package": {
-                "ecosystem": "FreeBSD:ports",
-                "name": "py314t-dj61-djangorestframework"
-            },
-            "ranges": [
-                {
-                    "events": [
-                        {
-                            "introduced": "0"
-                        },
-                        {
-                            "fixed": "3.18.2"
-                        }
-                    ],
-                    "type": "ECOSYSTEM"
-                }
-            ]
-        },
-        {
-            "package": {
-                "ecosystem": "FreeBSD:ports",
-                "name": "py315-dj61-djangorestframework"
-            },
-            "ranges": [
-                {
-                    "events": [
-                        {
-                            "introduced": "0"
-                        },
-                        {
-                            "fixed": "3.18.2"
                         }
                     ],
                     "type": "ECOSYSTEM"
@@ -383,50 +195,64 @@
     ],
     "database_specific": {
         "cite": [
-            "https://github.com/encode/django-rest-framework/security/advisories/GHSA-3547-9m27-7rxg",
-            "https://github.com/encode/django-rest-framework/security/advisories/GHSA-xw6w-gcfp-cf8m",
-            "https://github.com/encode/django-rest-framework/security/advisories/GHSA-33wh-fxxf-88vv"
+            "https://www.vulncheck.com/advisories/phpmyadmin-through-5.2.3-webauthn-two-factor-authentication-bypass-via-customserver"
         ],
-        "discovery": "2026-10-06T00:00:00Z",
+        "discovery": "2026-10-30T00:00:00Z",
         "references": {
             "cvename": [
-                "CVE-2026-114136",
-                "CVE-2026-114137",
-                "CVE-2026-114138"
+                "CVE-2026-119426",
+                "CVE-2026-119427",
+                "CVE-2026-119428",
+                "CVE-2026-119429",
+                "CVE-2026-119561",
+                "CVE-2026-119562",
+                "CVE-2026-119563"
             ]
         },
-        "vid": "b0395fb0-d45c-11f1-985e-901b0edee044"
+        "vid": "e6b90d23-d49d-11f1-bae2-3497f65b111b"
     },
-    "details": "Bruno Alla reports:\n\n> An unauthenticated attacker can defeat Django\\'s\n> \\\"DATA_UPLOAD_MAX_MEMORY_SIZE\\\" limit and force a worker process to\n> allocate arbitrary memory, by naming a compression codec in the\n> Content-Type charset parameter. A 108-byte request body produces a\n> 50,331,648-character value inside the view, an amplification factor of\n> 466,033, and grows process peak RSS by about 97 MiB. No application\n> configuration is required beyond DRF\\'s default parser set; the\n> endpoint only has to accept a JSON body.\n\n> Deleting an authentication token through \\\"TokenProxy\\\" silently\n> deletes nothing. The call raises no exception and reports success, the\n> database row survives, and the token keeps authenticating. Any\n> application, admin integration or operational script that revokes\n> credentials by calling \\\".delete()\\\" on a \\\"TokenProxy\\\" instance\n> believes it has revoked a token that is still live.\n\n> DRF\\'s content negotiation parses each Accept token several times per\n> request and never limits the number of tokens or their total size.\n> Each parse ends up in Django\\'s parse_header_parameters, which takes\n> quadratic time when a quoted parameter value is packed with\n> semicolons. On my machine a single GET with a 780KB Accept header made\n> of 96 such tokens kept one gunicorn worker busy for 18.87 seconds\n> (Django 6.1, djangorestframework 3.18.0, gunicorn 26.0.0, Python 3.13,\n> Docker on macOS). The header is syntactically valid, fits inside\n> gunicorn\\'s default header limits, and needs no authentication. Two\n> concurrent requests, which is one per sync worker, made a default two\n> worker deployment stop answering for my whole 40 second test window.\n> It recovered half a second after I stopped sending.\n",
+    "details": "VulnCheck reports:\n\n> Seven vulnerabilities in phpMyAdmin up to and including 5.2.3 were\n> published on 2026-10-30. The most severe of them, an authentication\n> bypass, is in the WebAuthn second factor: assertion signatures are\n> never verified against the stored public keys, so an attacker who\n> already has the MySQL credentials of a victim can skip the second\n> factor.\n>\n> The others are a server-side request forgery in setup/validate.php,\n> which needs no authentication at all and can be used to probe internal\n> hosts and ports; the removal of two- factor authentication without\n> re-authentication; SQL injection in Central Columns and in the\n> Designer, both running with controluser privileges; stored cross-site\n> scripting in the Designer history; and a missing cross-site request\n> forgery token.\n>\n> There is no fixed release. The phpMyAdmin project has published\n> neither a security announcement nor a new version, and only the\n> request forgery has a fix in the development branch so far.\n",
     "id": "FreeBSD-2026-0571",
     "modified": "2026-10-30T00:00:00Z",
     "published": "2026-10-30T00:00:00Z",
     "references": [
         {
             "type": "REPORT",
-            "url": "https://github.com/encode/django-rest-framework/security/advisories/GHSA-3547-9m27-7rxg"
-        },
-        {
-            "type": "REPORT",
-            "url": "https://github.com/encode/django-rest-framework/security/advisories/GHSA-xw6w-gcfp-cf8m"
-        },
-        {
-            "type": "REPORT",
-            "url": "https://github.com/encode/django-rest-framework/security/advisories/GHSA-33wh-fxxf-88vv"
+            "url": "https://www.vulncheck.com/advisories/phpmyadmin-through-5.2.3-webauthn-two-factor-authentication-bypass-via-customserver"
         },
         {
             "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-114136"
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-119426"
         },
         {
             "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-114137"
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-119427"
         },
         {
             "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-114138"
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-119428"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-119429"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-119561"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-119562"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-119563"
+        },
+        {
+            "type": "WEB",
+            "url": "https://abraxaslabs.tech/research/phpmyadmin-webauthn"
         }
     ],
     "schema_version": "1.7.0",
-    "summary": "py-djangorestframework -- Multiple vulnerabilities"
+    "summary": "phpMyAdmin -- Multiple vulnerabilities, no fix available"
 }

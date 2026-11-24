@@ -1,0 +1,51 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:kernel",
+                "name": "FreeBSD-kernel"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "15.1"
+                        },
+                        {
+                            "fixed": "15.1_7"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "discovery": "2026-11-17T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-101312"
+            ],
+            "freebsdsa": [
+                "SA-26:81.vfs"
+            ]
+        },
+        "vid": "b1803084-e311-11f1-a3e1-bc241121aa0a"
+    },
+    "details": "# Problem Description:\n\nTo resolve \\\"..\\\" from the root of a mounted file system, the kernel\nfirst steps to the directory on which that file system is mounted, then\nlooks up \\\"..\\\" there. The check for leaving the starting directory\ncompared against the mount point rather than the root of the mounted\nfile system. If the starting directory was itself the root of a mounted\nfile system, the check never matched, and the lookup escaped to the\nparent of the mount point.\n\n# Impact:\n\nA sandboxed process, or a program relying on O_RESOLVE_BENEATH or\nAT_RESOLVE_BENEATH, whose starting directory is the root of a mounted\nfile system can access any file under its root directory. The\ndescriptor\\'s rights and normal file system permissions still apply.\nLookups that start in any other directory are not affected.\n",
+    "id": "FreeBSD-2026-0646",
+    "modified": "2026-11-18T00:00:00Z",
+    "published": "2026-11-18T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101312"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://www.freebsd.org/security/advisories/FreeBSD-SA-26:81.vfs.asc"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "FreeBSD -- Capsicum and O_RESOLVE_BENEATH bypass at mount roots"
+}

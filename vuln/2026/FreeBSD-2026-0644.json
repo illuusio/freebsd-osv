@@ -1,0 +1,73 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:kernel",
+                "name": "FreeBSD-kernel"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "15.1"
+                        },
+                        {
+                            "fixed": "15.1_7"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.5"
+                        },
+                        {
+                            "fixed": "14.5_4"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.4"
+                        },
+                        {
+                            "fixed": "14.4_13"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "discovery": "2026-11-17T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-101317"
+            ],
+            "freebsdsa": [
+                "SA-26:79.nfs"
+            ]
+        },
+        "vid": "07d484a7-e311-11f1-a3e1-bc241121aa0a"
+    },
+    "details": "# Problem Description:\n\nWhen processing a DELEGRETURN operation, the NFSv4 server did not verify\nthat the supplied stateid referred to a delegation. A client could\nsupply an open or lock stateid instead, causing the server to free that\nstate while it was still referenced, resulting in a use-after-free.\n\n# Impact:\n\nA remote NFSv4 client which is able to open a file on an exported file\nsystem can corrupt kernel memory on the server, causing a kernel panic\nor potentially executing arbitrary code in the kernel.\n",
+    "id": "FreeBSD-2026-0644",
+    "modified": "2026-11-18T00:00:00Z",
+    "published": "2026-11-18T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101317"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://www.freebsd.org/security/advisories/FreeBSD-SA-26:79.nfs.asc"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "FreeBSD -- NFSv4 server remote code execution via stateid type confusion"
+}

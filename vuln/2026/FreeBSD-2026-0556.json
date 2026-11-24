@@ -3,7 +3,7 @@
         {
             "package": {
                 "ecosystem": "FreeBSD:ports",
-                "name": "p5-GD"
+                "name": "p5-MIME-Tools"
             },
             "ranges": [
                 {
@@ -12,7 +12,7 @@
                             "introduced": "0"
                         },
                         {
-                            "fixed": "2.86"
+                            "fixed": "5.522,2"
                         }
                     ],
                     "type": "ECOSYSTEM"
@@ -22,34 +22,115 @@
     ],
     "database_specific": {
         "cite": [
-            "https://metacpan.org/release/RURBAN/GD-2.86/changes"
+            "https://metacpan.org/dist/MIME-tools/changes"
         ],
-        "discovery": "2026-09-17T00:00:00Z",
+        "discovery": "2026-10-27T00:00:00Z",
         "references": {
             "cvename": [
-                "CVE-2026-11526"
+                "CVE-2026-116264",
+                "CVE-2026-116265",
+                "CVE-2026-116266",
+                "CVE-2026-116267",
+                "CVE-2026-116268",
+                "CVE-2026-116269",
+                "CVE-2026-116270",
+                "CVE-2026-116271",
+                "CVE-2026-116272",
+                "CVE-2026-116273"
             ]
         },
-        "vid": "2b47c440-d2c0-11f1-97dc-40b034429ecf"
+        "vid": "2b2d5d3e-d2c8-11f1-97dc-40b034429ecf"
     },
-    "details": "GD project reports:\n\n> Fix CVE-2026-11526, command injection via 2-arg open() in\n> \\_make_filehandle. CWE-78, CWE-73 (Reported and fixed by Paul Johnson)\n",
+    "details": "MIME-tools project reports:\n\n> Many security issues were addressed (see the following ten CVEs)\n> Issues were brought to my attention, and patches supplied, by the\n> CPANSec security group.\n>\n> - CVE-2026-116264 invalid parameter hides boundary/filename\n> - CVE-2026-116265 RFC 2231 boundary skips ambiguity checks\n> - CVE-2026-116266 boundary changed by decoding not flagged\n> - CVE-2026-116267 indent stored per message per level\n> - CVE-2026-116268 unclosed \\\"(\\\" comments backtrack CPU exhaustion\n> - CVE-2026-116269 RFC 2231 language tag empties filename\n> - CVE-2026-116270 each bad \\\"=?\\\" copies the input into \\$@\n> - CVE-2026-116271 FileUnder reuses a pre-created directory\n> - CVE-2026-116272 comment hides a duplicate boundary\n> - CVE-2026-116273 max_parts and max_depth unlimited\n",
     "id": "FreeBSD-2026-0556",
     "modified": "2026-10-28T00:00:00Z",
     "published": "2026-10-28T00:00:00Z",
     "references": [
         {
             "type": "REPORT",
-            "url": "https://metacpan.org/release/RURBAN/GD-2.86/changes"
+            "url": "https://metacpan.org/dist/MIME-tools/changes"
         },
         {
             "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-11526"
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116264"
         },
         {
             "type": "ADVISORY",
-            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-11526"
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116265"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116266"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116267"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116268"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116269"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116270"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116271"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116272"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116273"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116264"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116265"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116266"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116267"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116268"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116269"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116270"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116271"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116272"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116273"
         }
     ],
     "schema_version": "1.7.0",
-    "summary": "p5-GD -- OS command injection"
+    "summary": "p5-MIME-Tools -- multiple vulnerabilities"
 }

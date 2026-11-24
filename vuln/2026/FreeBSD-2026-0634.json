@@ -1,0 +1,142 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "emacs"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "31.1_4,3"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "emacs-canna"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "31.1_4,3"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "emacs-nox"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "31.1_4,3"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "emacs-wayland"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "31.1_4,3"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "emacs-devel"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "32.0.50.20261115,3"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "emacs-devel-nox"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "32.0.50.20261115,3"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "discovery": "2026-11-10T00:00:00Z",
+        "vid": "05eaad8b-e202-11f1-85bb-1c697a616631"
+    },
+    "details": "# Problem Description\n\nEmacs validates the major modes named in the auto-mode-alist of a\n.dir-locals.el before calling them. Functions in entries of the form\n(REGEXP FUNCTION t) were called without this validation.\n\n# Impact\n\nVisiting a file in a directory tree containing a crafted .dir-locals.el\ncan execute arbitrary Lisp code with the privileges of the user running\nEmacs.\n",
+    "id": "FreeBSD-2026-0634",
+    "modified": "2026-11-16T00:00:00Z",
+    "published": "2026-11-16T00:00:00Z",
+    "references": [
+        {
+            "type": "WEB",
+            "url": "https://www.openwall.com/lists/oss-security/2026/11/11/7"
+        },
+        {
+            "type": "WEB",
+            "url": "https://debbugs.gnu.org/82213"
+        },
+        {
+            "type": "WEB",
+            "url": "https://git.savannah.gnu.org/cgit/emacs.git/commit/?id=205ae0b0583dbfe09e258164adbc49e130645221"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "Emacs -- Arbitrary code execution via .dir-locals.el"
+}

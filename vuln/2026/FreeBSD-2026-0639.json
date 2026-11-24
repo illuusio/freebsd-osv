@@ -1,0 +1,73 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:kernel",
+                "name": "FreeBSD-kernel"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "15.1"
+                        },
+                        {
+                            "fixed": "15.1_7"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.5"
+                        },
+                        {
+                            "fixed": "14.5_4"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.4"
+                        },
+                        {
+                            "fixed": "14.4_13"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "discovery": "2026-11-17T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-101313"
+            ],
+            "freebsdsa": [
+                "SA-26:74.ktls"
+            ]
+        },
+        "vid": "8f936426-e30f-11f1-a3e1-bc241121aa0a"
+    },
+    "details": "# Problem Description:\n\nThe code in sosend_generic() which parses TLS_SET_RECORD_TYPE control\nmessages failed to verify that the message was large enough to hold its\none-byte payload. A control message containing only a cmsghdr would pass\nthe size check, causing the kernel to read one byte past the end of the\nmessage and use it as the TLS record type.\n\n# Impact:\n\nA local user with a KTLS-enabled socket can send a crafted\nTLS_SET_RECORD_TYPE control message to cause the kernel to read one byte\nof uninitialized kernel memory and use it as the TLS record type in an\noutgoing TLS record. For TLS 1.2 connections, the record type is visible\nin the plaintext record header, constituting a kernel information\ndisclosure.\n",
+    "id": "FreeBSD-2026-0639",
+    "modified": "2026-11-18T00:00:00Z",
+    "published": "2026-11-18T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101313"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://www.freebsd.org/security/advisories/FreeBSD-SA-26:74.ktls.asc"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "FreeBSD -- Kernel memory disclosure via KTLS control messages"
+}

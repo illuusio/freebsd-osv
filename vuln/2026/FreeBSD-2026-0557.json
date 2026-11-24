@@ -3,7 +3,7 @@
         {
             "package": {
                 "ecosystem": "FreeBSD:ports",
-                "name": "p5-MIME-Tools"
+                "name": "p5-HTTP-Body"
             },
             "ranges": [
                 {
@@ -12,7 +12,7 @@
                             "introduced": "0"
                         },
                         {
-                            "fixed": "5.522,2"
+                            "fixed": "1.24"
                         }
                     ],
                     "type": "ECOSYSTEM"
@@ -22,115 +22,88 @@
     ],
     "database_specific": {
         "cite": [
-            "https://metacpan.org/dist/MIME-tools/changes"
+            "https://metacpan.org/dist/HTTP-Body/changes"
         ],
-        "discovery": "2026-10-27T00:00:00Z",
+        "discovery": "2026-10-26T00:00:00Z",
         "references": {
             "cvename": [
-                "CVE-2026-116264",
-                "CVE-2026-116265",
-                "CVE-2026-116266",
-                "CVE-2026-116267",
-                "CVE-2026-116268",
-                "CVE-2026-116269",
-                "CVE-2026-116270",
-                "CVE-2026-116271",
-                "CVE-2026-116272",
-                "CVE-2026-116273"
+                "CVE-2026-116131",
+                "CVE-2026-116132",
+                "CVE-2026-116133",
+                "CVE-2026-116134",
+                "CVE-2026-116135",
+                "CVE-2026-116285",
+                "CVE-2026-116531"
             ]
         },
-        "vid": "2b2d5d3e-d2c8-11f1-97dc-40b034429ecf"
+        "vid": "005c73c2-d2d1-11f1-97dc-40b034429ecf"
     },
-    "details": "MIME-tools project reports:\n\n> Many security issues were addressed (see the following ten CVEs)\n> Issues were brought to my attention, and patches supplied, by the\n> CPANSec security group.\n>\n> - CVE-2026-116264 invalid parameter hides boundary/filename\n> - CVE-2026-116265 RFC 2231 boundary skips ambiguity checks\n> - CVE-2026-116266 boundary changed by decoding not flagged\n> - CVE-2026-116267 indent stored per message per level\n> - CVE-2026-116268 unclosed \\\"(\\\" comments backtrack CPU exhaustion\n> - CVE-2026-116269 RFC 2231 language tag empties filename\n> - CVE-2026-116270 each bad \\\"=?\\\" copies the input into \\$@\n> - CVE-2026-116271 FileUnder reuses a pre-created directory\n> - CVE-2026-116272 comment hides a duplicate boundary\n> - CVE-2026-116273 max_parts and max_depth unlimited\n",
+    "details": "HTTP-Body oroject reports:\n\n> Multiple security issues:\n>\n> - SECURITY, CVE-2026-116131: urlencoded bodies are limited to\n>   \\$HTTP::Body::UrlEncoded::max_params fields and multipart bodies to\n>   \\$HTTP::Body::MultiPart::max_parts parts (1000 each); reported and\n>   patched by CPANSec\n> - SECURITY, CVE-2026-116132: the temporary file of an upload that is\n>   still incomplete at DESTROY-time is now always deleted; reported and\n>   patched by CPANSec (also fixes RT#84004)\n> - SECURITY, CVE-2026-116133: a multipart body without a boundary or\n>   with a malformed delimiter line no longer takes quadratic time; a\n>   malformed delimiter line now croaks, and padding or an epilogue\n>   after the close delimiter is accepted; reported and patched by\n>   CPANSec\n> - SECURITY, CVE-2026-116134: a multipart part\\'s header block is\n>   limited to \\$HTTP::Body::MultiPart::max_header_size bytes (32768)\n>   and \\$HTTP::Body::MultiPart::max_header_lines lines (100); reported\n>   and patched by CPANSec\n> - SECURITY, CVE-2026-116135: mixed-case percent escapes (e.g. %aB) in\n>   urlencoded bodies are decoded instead of being dropped; reported and\n>   patched by CPANSec\n> - SECURITY, CVE-2026-116285: the chunk size line of a chunked body is\n>   matched in linear instead of quadratic time\n> - SECURITY, CVE-2026-116531: a chunked body is now framed\n>   independently of where the reads feeding add() fall; a read that\n>   split a chunk could leave the parser never reaching \\'done\\',\n>   hanging a server that reads until done\n",
     "id": "FreeBSD-2026-0557",
     "modified": "2026-10-28T00:00:00Z",
     "published": "2026-10-28T00:00:00Z",
     "references": [
         {
             "type": "REPORT",
-            "url": "https://metacpan.org/dist/MIME-tools/changes"
+            "url": "https://metacpan.org/dist/HTTP-Body/changes"
         },
         {
             "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116264"
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116131"
         },
         {
             "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116265"
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116132"
         },
         {
             "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116266"
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116133"
         },
         {
             "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116267"
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116134"
         },
         {
             "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116268"
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116135"
         },
         {
             "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116269"
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116285"
         },
         {
             "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116270"
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116531"
         },
         {
             "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116271"
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116131"
         },
         {
             "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116272"
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116132"
         },
         {
             "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116273"
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116133"
         },
         {
             "type": "ADVISORY",
-            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116264"
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116134"
         },
         {
             "type": "ADVISORY",
-            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116265"
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116135"
         },
         {
             "type": "ADVISORY",
-            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116266"
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116285"
         },
         {
             "type": "ADVISORY",
-            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116267"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116268"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116269"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116270"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116271"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116272"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116273"
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-116531"
         }
     ],
     "schema_version": "1.7.0",
-    "summary": "p5-MIME-Tools -- multiple vulnerabilities"
+    "summary": "p5-HTTP-Body -- multiple vulnerabilities"
 }

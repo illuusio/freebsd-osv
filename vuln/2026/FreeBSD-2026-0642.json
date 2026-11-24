@@ -1,0 +1,73 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:kernel",
+                "name": "FreeBSD-kernel"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "15.1"
+                        },
+                        {
+                            "fixed": "15.1_7"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.5"
+                        },
+                        {
+                            "fixed": "14.5_4"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.4"
+                        },
+                        {
+                            "fixed": "14.4_13"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "discovery": "2026-11-17T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-127747"
+            ],
+            "freebsdsa": [
+                "SA-26:77.netlink"
+            ]
+        },
+        "vid": "baab8eb5-e310-11f1-a3e1-bc241121aa0a"
+    },
+    "details": "# Problem Description:\n\nWhen a reply message outgrew its buffer, \\_nlmsg_refill_buffer()\nallocated a larger one and copied the partially written message into it.\nThe new buffer was sized for the data being added but not for the part\nof the message already written, so the kernel could write past its end.\n\n# Impact:\n\nAn unprivileged local user, including one in a jail, can overflow a\nkernel heap buffer, potentially escalating privileges and gaining full\ncontrol of the affected system.\n",
+    "id": "FreeBSD-2026-0642",
+    "modified": "2026-11-18T00:00:00Z",
+    "published": "2026-11-18T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-127747"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://www.freebsd.org/security/advisories/FreeBSD-SA-26:77.netlink.asc"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "FreeBSD -- Local privilege escalation via netlink heap buffer overflow"
+}

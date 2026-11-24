@@ -1,0 +1,42 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "matrix-conduit"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "0.10.17"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://gitlab.com/famedly/conduit/-/tags/v0.10.17"
+        ],
+        "discovery": "2026-11-14T00:00:00Z",
+        "vid": "36f77a27-e080-11f1-bbb3-901b0e9408dc"
+    },
+    "details": "Conduit team reports:\n\n> Fixes a vulnerability where the redaction process didn\\'t check if the\n> event being redacted was from the same room as the redaction event. It\n> is recommended you upgrade ASAP.\n",
+    "id": "FreeBSD-2026-0632",
+    "modified": "2026-11-14T00:00:00Z",
+    "published": "2026-11-14T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://gitlab.com/famedly/conduit/-/tags/v0.10.17"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "conduit -- event redaction vulnerability"
+}

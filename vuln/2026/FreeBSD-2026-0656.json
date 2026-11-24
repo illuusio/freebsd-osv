@@ -1,0 +1,73 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:kernel",
+                "name": "FreeBSD-kernel"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "15.1"
+                        },
+                        {
+                            "fixed": "15.1_7"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.5"
+                        },
+                        {
+                            "fixed": "14.5_4"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.4"
+                        },
+                        {
+                            "fixed": "14.4_13"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "discovery": "2026-11-17T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-127745"
+            ],
+            "freebsdsa": [
+                "SA-26:91.fdescfs"
+            ]
+        },
+        "vid": "694ec2f0-e313-11f1-a3e1-bc241121aa0a"
+    },
+    "details": "# Problem Description:\n\nfdescfs(4) did not implement access checks for its files, and did not\nverify that a descriptor was open for writing before changing the size\nof the underlying file. As a result, truncate(2) on /dev/fd/N succeeded\neven when descriptor N was open read-only. fdescfs(4) also checked the\nwrong Capsicum rights on the descriptor when changing file attributes.\n\n# Impact:\n\nAn unprivileged local user can truncate or extend any file which they\nare able to open for reading, including system files owned by root. This\nmay allow privilege escalation or a Denial of Service (DoS).\n",
+    "id": "FreeBSD-2026-0656",
+    "modified": "2026-11-18T00:00:00Z",
+    "published": "2026-11-18T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-127745"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://www.freebsd.org/security/advisories/FreeBSD-SA-26:91.fdescfs.asc"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "FreeBSD -- Privilege escalation via missing fdescfs(4) access checks"
+}

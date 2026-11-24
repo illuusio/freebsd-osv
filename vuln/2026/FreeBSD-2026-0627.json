@@ -1,0 +1,71 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "angie"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.12.4"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://en.angie.software/angie/docs/oss_changes/#angie-1-12-4"
+        ],
+        "discovery": "2026-10-16T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-93479",
+                "CVE-2026-97629",
+                "CVE-2026-95101",
+                "CVE-2026-15176",
+                "CVE-2026-97205"
+            ]
+        },
+        "vid": "a1ede43e-de8c-11f1-bae2-3497f65b111b"
+    },
+    "details": "The Angie Software Team reports:\n\n> When variables were used in the root or alias directives, or in the\n> log file path of the access_log directive in the HTTP module or the\n> access_log directive in the stream module, worker process memory\n> corruption or a worker process crash could occur (CVE-2026-93479).\n>\n> When the ssl_session_cache directive was used with the shared\n> parameter without the ssl_session_ticket_key directive, an attacker\n> could forge a TLS session and bypass client certificate verification\n> (CVE-2026-97629).\n>\n> When requests received over HTTP/3 were proxied, a part of an unknown\n> frame might be treated as the request body, which might result in\n> bypassing the client_max_body_size limit or injecting data into the\n> proxied request (CVE-2026-95101).\n>\n> When the alias directive was used, if the request URI was changed by\n> the rewrite directive and the \\$request_filename variable was\n> evaluated afterwards, worker process memory corruption or a worker\n> process crash could occur (CVE-2026-15176).\n>\n> When asynchronous file I/O (aio) was used in certain configurations,\n> if an SSI page contained include virtual commands, worker process\n> memory corruption or a worker process crash could occur\n> (CVE-2026-97205).\n",
+    "id": "FreeBSD-2026-0627",
+    "modified": "2026-11-12T00:00:00Z",
+    "published": "2026-11-12T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://en.angie.software/angie/docs/oss_changes/#angie-1-12-4"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-93479"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-97629"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-95101"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-15176"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-97205"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "angie -- multiple vulnerabilities"
+}

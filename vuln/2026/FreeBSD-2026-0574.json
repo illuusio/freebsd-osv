@@ -3,7 +3,7 @@
         {
             "package": {
                 "ecosystem": "FreeBSD:ports",
-                "name": "routinator"
+                "name": "weechat"
             },
             "ranges": [
                 {
@@ -12,7 +12,7 @@
                             "introduced": "0"
                         },
                         {
-                            "fixed": "0.15.3"
+                            "fixed": "4.10.2"
                         }
                     ],
                     "type": "ECOSYSTEM"
@@ -22,88 +22,21 @@
     ],
     "database_specific": {
         "cite": [
-            "https://www.nlnetlabs.nl/projects/routinator/security-advisories/"
+            "https://github.com/weechat/weechat/releases/tag/v4.10.2"
         ],
-        "discovery": "2026-10-26T00:00:00Z",
-        "references": {
-            "cvename": [
-                "CVE-2026-72752",
-                "CVE-2026-72753",
-                "CVE-2026-72754",
-                "CVE-2026-72755",
-                "CVE-2026-72756",
-                "CVE-2026-72757",
-                "CVE-2026-72758"
-            ]
-        },
-        "vid": "6dc20034-d4a7-11f1-9893-3c7c3fba4204"
+        "discovery": "2026-10-31T00:00:00Z",
+        "vid": "91ea9062-d50a-11f1-8135-8447094a420f"
     },
-    "details": "Routinator Team reports:\n\n> - CVE-2026-72752: Routinator runs out of memory when the JSON output\n>   is requested many times concurrently. This condition can be\n>   triggered maliciously by an attacker by opening a large number of\n>   connections to the HTTP server. Additionally Routinator runs into a\n>   stack overflow and exits when a payload item with too much metadata\n>   is discarded at once.\n> - CVE-2026-72753: When Routinator encounters an RRDP notification file\n>   with gaps in the delta entries, it is still accepted and parsed,\n>   potentially leading to missing data. If it encounters too many delta\n>   entries it may run out of memory.\n> - CVE-2026-72754: When Routinator encounters a CRL with many entries,\n>   it may hang or run out of memory. If Routinator encounters a CRL\n>   file with the wrong encoding, it may exit.\n> - CVE-2026-72755: Routinator stores a newly-retrieved TA certificate\n>   via HTTPS in cache before validation, potentially overwriting a\n>   known good TA certificate even if validation fails.\n> - CVE-2026-72756: Routinator exits when an rsync URI for a file\n>   obtained over RRDP contains a path that cannot be stored on disk,\n>   such as too long file names, and folder names that overlap with\n>   existing file names.\n> - CVE-2026-72757: Routinator runs out of open connections on the HTTP\n>   server when many connections are opened but never closed, leaving\n>   the HTTP server unavailable. This condition can be triggered\n>   maliciously by an attacker by opening a large number of connections\n>   to the HTTP server.\n> - CVE-2026-72758: When parsing an AS range in Routinator, if the\n>   maximum value of the range is smaller than the minimum value of the\n>   range, Routinator will never reach the maximum value and run out of\n>   memory.\n",
+    "details": "The Weechat project reports:\n\n> - core: integer overflow in dynamic strings when their size exceeds 4\n>   GiB (GHSA-h394-85x4-68c7)\n> - core: heap buffer overflow in charset conversion when the converted\n>   string is more than 4 times longer than the input and contains\n>   invalid chars (GHSA-q32h-5qvq-3936)\n> - irc: limit number of prefix modes in PREFIX of message 005 to\n>   prevent memory exhaustion\n> - irc: escape \\${ in values of variables \\$nick, \\$channel and\n>   \\$server in commands /allchan, /allpv and /allserv, to prevent\n>   evaluation of untrusted values\n> - irc: escape \\${ in server options addresses, nicks, password and\n>   autojoin set from an IRC URL (irc://\\...), to prevent evaluation of\n>   untrusted values\n> - irc: escape \\${ in channel names saved in server option autojoin, to\n>   prevent evaluation of channel names received from the server (for\n>   example on channel forward)\n> - irc: heap buffer overflow in nick prefixes when the server sends an\n>   empty PREFIX in message 005 and the connection is lost before\n>   message 001 (GHSA-xj8h-x2w9-m8m6)\n> - relay: limit size of HTTP headers received from a client to prevent\n>   memory exhaustion (GHSA-h394-85x4-68c7)\n> - relay: fix heap buffer overflow in path of hdata sent to clients\n>   with \\\"weechat\\\" protocol (GHSA-8wr2-x42m-7fxv)\n",
     "id": "FreeBSD-2026-0574",
-    "modified": "2026-10-30T00:00:00Z",
-    "published": "2026-10-30T00:00:00Z",
+    "modified": "2026-10-31T00:00:00Z",
+    "published": "2026-10-31T00:00:00Z",
     "references": [
         {
             "type": "REPORT",
-            "url": "https://www.nlnetlabs.nl/projects/routinator/security-advisories/"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-72752"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-72753"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-72754"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-72755"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-72756"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-72757"
-        },
-        {
-            "type": "ADVISORY",
-            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-72758"
-        },
-        {
-            "type": "WEB",
-            "url": "https://www.nlnetlabs.nl/downloads/routinator/CVE-2026-72752.txt"
-        },
-        {
-            "type": "WEB",
-            "url": "https://www.nlnetlabs.nl/downloads/routinator/CVE-2026-72753.txt"
-        },
-        {
-            "type": "WEB",
-            "url": "https://www.nlnetlabs.nl/downloads/routinator/CVE-2026-72754.txt"
-        },
-        {
-            "type": "WEB",
-            "url": "https://www.nlnetlabs.nl/downloads/routinator/CVE-2026-72755.txt"
-        },
-        {
-            "type": "WEB",
-            "url": "https://www.nlnetlabs.nl/downloads/routinator/CVE-2026-72756.txt"
-        },
-        {
-            "type": "WEB",
-            "url": "https://www.nlnetlabs.nl/downloads/routinator/CVE-2026-72757.txt"
-        },
-        {
-            "type": "WEB",
-            "url": "https://www.nlnetlabs.nl/downloads/routinator/CVE-2026-72758.txt"
+            "url": "https://github.com/weechat/weechat/releases/tag/v4.10.2"
         }
     ],
     "schema_version": "1.7.0",
-    "summary": "Routinator -- multiple vulnerabilities"
+    "summary": "Weechat -- Multiple vulnerabilities"
 }

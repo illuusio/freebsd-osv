@@ -1,0 +1,73 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:kernel",
+                "name": "FreeBSD-kernel"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "15.1"
+                        },
+                        {
+                            "fixed": "15.1_7"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.5"
+                        },
+                        {
+                            "fixed": "14.5_4"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.4"
+                        },
+                        {
+                            "fixed": "14.4_13"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "discovery": "2026-11-17T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-101321"
+            ],
+            "freebsdsa": [
+                "SA-26:86.freebsd32"
+            ]
+        },
+        "vid": "707d112d-e312-11f1-a3e1-bc241121aa0a"
+    },
+    "details": "# Problem Description:\n\nWhen copying received control messages out to a 32-bit process, compat32\ntemporarily modified the length field of each message header in place.\nWhen a large control message was read with the MSG_PEEK flag, its\nstorage remained shared with the socket buffer, so this modification\ncould race with concurrent operations on the same socket and corrupt the\nsocket\\'s queue of messages.\n\n# Impact:\n\nAn unprivileged local user can exploit the resulting memory corruption\nto escalate privileges.\n",
+    "id": "FreeBSD-2026-0651",
+    "modified": "2026-11-18T00:00:00Z",
+    "published": "2026-11-18T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101321"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://www.freebsd.org/security/advisories/FreeBSD-SA-26:86.freebsd32.asc"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "FreeBSD -- Privilege escalation via compat32 recvmsg(2) control messages"
+}

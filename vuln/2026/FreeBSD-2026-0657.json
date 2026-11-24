@@ -1,0 +1,73 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:kernel",
+                "name": "FreeBSD-kernel"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "15.1"
+                        },
+                        {
+                            "fixed": "15.1_7"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.5"
+                        },
+                        {
+                            "fixed": "14.5_4"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.4"
+                        },
+                        {
+                            "fixed": "14.4_13"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "discovery": "2026-11-17T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-127746"
+            ],
+            "freebsdsa": [
+                "SA-26:92.vfs"
+            ]
+        },
+        "vid": "8aedf1a9-e313-11f1-a3e1-bc241121aa0a"
+    },
+    "details": "# Problem Description:\n\nopen(2) omits permission checks when it has just created the file being\nopened. When called with both O_CREAT and O_DIRECTORY on an existing\ndirectory, open(2) did not create anything, but still omitted the\nchecks. As a result, a user could open a directory for reading or\nsearching without the corresponding permission.\n\n# Impact:\n\nAn unprivileged local user can list the contents of directories they are\nnot permitted to read, and access files within directories they are not\npermitted to search, subject to the permissions of those files and of\nthe directory\\'s ancestors.\n",
+    "id": "FreeBSD-2026-0657",
+    "modified": "2026-11-18T00:00:00Z",
+    "published": "2026-11-18T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-127746"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://www.freebsd.org/security/advisories/FreeBSD-SA-26:92.vfs.asc"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "FreeBSD -- Directory permission bypass via open(2)"
+}

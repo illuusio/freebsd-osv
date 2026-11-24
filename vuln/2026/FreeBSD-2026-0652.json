@@ -1,0 +1,73 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:kernel",
+                "name": "FreeBSD-kernel"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "15.1"
+                        },
+                        {
+                            "fixed": "15.1_7"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.5"
+                        },
+                        {
+                            "fixed": "14.5_4"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.4"
+                        },
+                        {
+                            "fixed": "14.4_13"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "discovery": "2026-11-17T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-127740"
+            ],
+            "freebsdsa": [
+                "SA-26:87.socket"
+            ]
+        },
+        "vid": "8ff9bae6-e312-11f1-a3e1-bc241121aa0a"
+    },
+    "details": "# Problem Description:\n\nWhen a splice\\'s idle timeout expired, the kernel unspliced the source\nsocket without verifying that the socket still belonged to that splice.\nIf another thread had meanwhile unspliced the socket and spliced it\nagain, the timeout handler could tear down the new splice instead,\nresulting in a use-after-free. Concurrent teardowns of a splice after an\nerror were similarly unserialized.\n\n# Impact:\n\nAn unprivileged local user may be able to exploit the use-after-free to\nescalate privileges.\n",
+    "id": "FreeBSD-2026-0652",
+    "modified": "2026-11-18T00:00:00Z",
+    "published": "2026-11-18T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-127740"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://www.freebsd.org/security/advisories/FreeBSD-SA-26:87.socket.asc"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "FreeBSD -- Privilege escalation via socket unsplice timeout"
+}

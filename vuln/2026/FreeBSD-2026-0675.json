@@ -1,0 +1,86 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "ruby33"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "3.3,1"
+                        },
+                        {
+                            "fixed": "3.3.14,1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "ruby34"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "3.4.0,1"
+                        },
+                        {
+                            "fixed": "3.4.13,1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "ruby40"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "4.0.0,1"
+                        },
+                        {
+                            "fixed": "4.0.10,1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "discovery": "2026-11-19T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-132825"
+            ]
+        },
+        "vid": "cb0b8278-b308-4b8d-82b3-4e8235a7aaa2"
+    },
+    "details": "CVE-2026-132825: Ruby before 3.3.14, 3.4.13, and 4.0.10 has a heap-\nbased buffer overflow during case conversion. One byte can be written\noutside a buffer for, for example, ISO-8859-1 or Windows-1252.\n",
+    "id": "FreeBSD-2026-0675",
+    "modified": "2026-11-23T00:00:00Z",
+    "published": "2026-11-23T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132825"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132825"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "ruby -- heap-based buffer overflow"
+}

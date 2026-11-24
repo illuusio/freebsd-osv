@@ -1,0 +1,51 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:kernel",
+                "name": "FreeBSD-kernel"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "15.1"
+                        },
+                        {
+                            "fixed": "15.1_7"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "discovery": "2026-11-17T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-101315"
+            ],
+            "freebsdsa": [
+                "SA-26:78.gssd"
+            ]
+        },
+        "vid": "e58b4598-e310-11f1-a3e1-bc241121aa0a"
+    },
+    "details": "# Problem Description:\n\nWhen gssd(8) could not map a principal to a local user, it failed to set\nthe user ID of the resulting credentials, leaving it as zero. The NFS\nserver does not apply the exports(5) -maproot and -mapall options to\nKerberos-authenticated requests, so the principal was granted superuser\naccess.\n\n# Impact:\n\nA remote user holding valid Kerberos credentials for a principal that\ndoes not map to a local user on the NFS server can read and modify any\nfile on file systems exported with Kerberos security.\n",
+    "id": "FreeBSD-2026-0643",
+    "modified": "2026-11-18T00:00:00Z",
+    "published": "2026-11-18T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101315"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://www.freebsd.org/security/advisories/FreeBSD-SA-26:78.gssd.asc"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "FreeBSD -- gssd maps unrecognized Kerberos principals to UID 0"
+}
