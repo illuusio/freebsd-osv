@@ -1,0 +1,178 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py311-svglib"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.5.0"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py312-svglib"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.5.0"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py313-svglib"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.5.0"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py313t-svglib"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.5.0"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py314-svglib"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.5.0"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py314t-svglib"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.5.0"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py315-svglib"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.5.0"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/deeplook/svglib/releases/tag/v2.5.0",
+            "https://github.com/deeplook/svglib/releases/tag/v2.5.0",
+            "https://github.com/deeplook/svglib/releases/tag/v2.5.0"
+        ],
+        "discovery": "2026-11-27T00:00:00Z",
+        "vid": "638c03f4-eb52-11f1-aff8-901b0edee044"
+    },
+    "details": "Dinu Gherman reports:\n\n> A long transform attribute could make \\\"convertTransform()\\\" take time\n> quadratic in its length: each pair of brackets rebuilt the whole\n> string, and the result was checked only afterwards, so 2 MB of\n> brackets, which a 3 KB .svgz file holds, kept svg2rlg() busy for\n> minutes (CWE-407, GHSA-43qg-v5jj-vw5c). It is read in one pass now,\n> with the same result. Thanks to \\@lanjianchun for the report.\n\n> An \\<image\\> that refers to a fragment of the document, with\n> href=\\\"#id\\\", was rendered again without the checks that \\<use\\> has\n> had since 2.3.1: a cycle, such as an \\<svg\\> that contains an\n> \\<image\\> that refers to it, ended in RecursionError, and a few\n> \\<image\\> elements that refer to each other, each level to the one\n> before it twice, took time that doubled with every level, so that 2 KB\n> took hours (CWE-400, CWE-674, GHSA-cmj4-5g24-pp37, reported again as\n> GHSA-4fr5-v6hm-mwjg). A cycle is now skipped and an error is logged,\n> and all \\<image\\> targets count against the same budgets as \\<use\\>\n> (MAX_USE_EXPANSIONS, MAX_USE_CLONED_ELEMENTS). An \\<image\\> that\n> refers to an element that is not defined yet is skipped too, and not\n> an AttributeError. Thanks to \\@GeniusKangaroo and \\@john-lawniczak for\n> the reports.\n\n> An image embedded as a data:image/png or data:image/jpeg URI was\n> opened by Pillow with the decoder chosen from its bytes, not from its\n> label, so a PostScript file made it run Ghostscript, where that is\n> installed, when the PDF was drawn (CWE-20, CWE-94,\n> GHSA-h5r7-mh88-vjm4). Such an image is now decoded as a PNG or a JPEG\n> only (DATA_URI_IMAGE_FORMATS), and anything else is refused with the\n> UnidentifiedImageError that data that is not an image already got.\n> Thanks to \\@superbot-helper for the report.\n",
+    "id": "FreeBSD-2026-0696",
+    "modified": "2026-11-28T00:00:00Z",
+    "published": "2026-11-28T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/deeplook/svglib/releases/tag/v2.5.0"
+        },
+        {
+            "type": "REPORT",
+            "url": "https://github.com/deeplook/svglib/releases/tag/v2.5.0"
+        },
+        {
+            "type": "REPORT",
+            "url": "https://github.com/deeplook/svglib/releases/tag/v2.5.0"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/deeplook/svglib/security/advisories/GHSA-43qg-v5jj-vw5c"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/deeplook/svglib/security/advisories/GHSA-cmj4-5g24-pp37"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/deeplook/svglib/security/advisories/GHSA-h5r7-mh88-vjm4"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "py-svglib -- Multiple security issues"
+}

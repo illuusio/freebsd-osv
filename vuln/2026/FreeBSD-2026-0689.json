@@ -1,0 +1,195 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "mysql2610-client"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "26.10.0.1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "mysql2610-server"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "26.10.0.1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "mysql84-client"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "8.4.13.1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "mysql84-server"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "8.4.13.1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "mysql97-client"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "9.7.4.1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "mysql97-server"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "9.7.4.1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "mysql-shell"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "26.10.0.1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://www.oracle.com/security-alerts/cspunov2026.html"
+        ],
+        "discovery": "2026-11-24T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-114949",
+                "CVE-2026-114950",
+                "CVE-2026-114951",
+                "CVE-2026-114952",
+                "CVE-2026-114953",
+                "CVE-2026-115557",
+                "CVE-2026-127428"
+            ]
+        },
+        "vid": "a454f42d-e904-11f1-9b74-3497f65b111b"
+    },
+    "details": "Oracle reports:\n\n> This Critical Security Patch Update contains 655 new security patches\n> across the product families listed below.\n>\n> MySQL Server, versions 8.4.0-8.4.13, 9.7.0-9.7.4, 26.10; MySQL Shell,\n> version 26.10.0.\n\nSix of the server issues apply to these ports, in the client programs,\nthe optimizer, the logging code, the GIS code and replication. The most\nsevere, in the client programs, scores 9.1 and can be exploited over a\nnetwork without authentication. The shell issue, in the Python core\nclient, scores 9.8 and is likewise remotely exploitable without\nauthentication; the 9.7 shell series has been discontinued upstream and\nreceives no fix, so the port moves to the current series.\n\nA seventh server issue in the advisory concerns the curl library bundled\nin the Oracle tarball. These ports build against the system curl and are\nnot affected by it.\n",
+    "id": "FreeBSD-2026-0689",
+    "modified": "2026-11-25T00:00:00Z",
+    "published": "2026-11-25T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://www.oracle.com/security-alerts/cspunov2026.html"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-114949"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-114950"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-114951"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-114952"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-114953"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-115557"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-127428"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "MySQL -- multiple vulnerabilities"
+}

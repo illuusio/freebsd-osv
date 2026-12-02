@@ -1,0 +1,42 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "prosody"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "13.0.8"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://prosody.im/security/advisory_2026_8112eaa9/"
+        ],
+        "discovery": "2026-11-25T00:00:00Z",
+        "vid": "d6298f47-e90c-11f1-90f4-589cfc0dc9a2"
+    },
+    "details": "The Prosody team reports:\n\n> - Cross-host confusion in stanza processing.\n> - Stream reset did not discard all pending data.\n> - Invitation reuse.\n> - Invitation username restrictions not enforced.\n> - Password-protected MUC exposure.\n> - Non-moderators may modify state and cause occupants to be kicked\n>   from MUCs.\n> - Insufficient filtering of muc-user namespace in MUC.\n> - Mixed-case HTTPS scheme results in unencrypted HTTP request.\n> - mod_http_file_share header injection\n> - Doubled responses to certain HTTP requests.\n> - Insufficient validation of archive query limits.\n> - Server-to-Server Policy Bypass.\n> - mod_auth_ldap does not reject empty password.\n> - OAuth role not applied via SASL authentication.\n> - Potential storage policy bypass.\n> - PEP broadcasts include explicit subscriptions after roster removal.\n> - MUC mediated invites and declines relay arbitrary message children.\n> - Memory Exhaustion via Aborted HTTP Requests.\n> - mod_http_file_share unrestricted upload size.\n> - Stanza child elements limit bypass.\n> - Completed stanzas bypass byte-size limit when they fit in a single\n>   feed.\n> - mod_bosh and mod_component don't apply child element limit.\n",
+    "id": "FreeBSD-2026-0687",
+    "modified": "2026-11-25T00:00:00Z",
+    "published": "2026-11-25T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://prosody.im/security/advisory_2026_8112eaa9/"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "Prosody XMPP server advisory 2026-11-25"
+}

@@ -1,0 +1,42 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "stalwart"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.2.1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/stalwartlabs/stalwart/blob/v1.2.1/CHANGELOG.md"
+        ],
+        "discovery": "2026-11-25T00:00:00Z",
+        "vid": "495b04ca-e96e-11f1-9ff2-6ab7a97fec4b"
+    },
+    "details": "Stalwart Labs reports:\n\n> - Mailbox names and other strings containing CR or LF are sent as\n>   literals, so a shared mailbox name can no longer inject response\n>   lines into another user\\'s session.\n> - `x:AppPassword/set` and `x:ApiKey/set` only update or delete\n>   credentials of their own type, so an app password or API key can no\n>   longer change the account password or remove its TOTP.\n> - S/MIME key harvesting limits the nesting of the signed content, so a\n>   crafted signed message can no longer crash the server with a stack\n>   overflow.\n> - `Mailbox/set` requires the share right for pointer patches into\n>   `shareWith`, so a sharee without `mayShare` can no longer change a\n>   mailbox\\'s permissions.\n",
+    "id": "FreeBSD-2026-0692",
+    "modified": "2026-11-26T00:00:00Z",
+    "published": "2026-11-26T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/stalwartlabs/stalwart/blob/v1.2.1/CHANGELOG.md"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "Stalwart -- multiple vulnerabilities"
+}

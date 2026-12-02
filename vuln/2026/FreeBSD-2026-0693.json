@@ -1,0 +1,55 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "librelp"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "1.2.18"
+                        },
+                        {
+                            "fixed": "1.14.0"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/rsyslog/librelp/security/advisories/GHSA-28c2-q5pf-2qm3"
+        ],
+        "discovery": "2026-11-26T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-132888"
+            ]
+        },
+        "vid": "2090e695-eb15-11f1-9e78-04421a04139e"
+    },
+    "details": "The librelp project reports:\n\n> When librelp is built with GnuTLS and a RELP connection uses TLS with\n> the authentication mode `certvalid`, the peer certificate is not\n> validated at all. Any certificate is accepted, including self-signed\n> certificates and certificates from an unrelated CA. On a RELP server\n> (e.g. rsyslog `imrelp`) any host that can reach the listener can\n> inject log messages that appear to come from a trusted sender. On a\n> RELP client (e.g. rsyslog `omrelp`) an attacker who can intercept the\n> connection can pose as the log server and receive the forwarded logs.\n>\n> Configurations using the `fingerprint` or `name` authentication modes,\n> no TLS, or the OpenSSL driver are not affected.\n",
+    "id": "FreeBSD-2026-0693",
+    "modified": "2026-11-28T00:00:00Z",
+    "published": "2026-11-28T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/rsyslog/librelp/security/advisories/GHSA-28c2-q5pf-2qm3"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132888"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/rsyslog/librelp/releases/tag/v1.14.0"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "librelp -- GnuTLS \"certvalid\" authentication mode accepts any certificate"
+}

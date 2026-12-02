@@ -1,0 +1,82 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "p5-CGI-PSGI"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "0.16"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://metacpan.org/dist/CGI-PSGI/changes"
+        ],
+        "discovery": "2026-11-04T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-120637",
+                "CVE-2026-120638",
+                "CVE-2026-120639",
+                "CVE-2026-120647"
+            ]
+        },
+        "vid": "a22c60b3-e987-11f1-97dc-40b034429ecf"
+    },
+    "details": "CGI-PSGI project reports:\n\n> Multiple vulnerabilities:\n>\n> - Never read the process\\'s \\@ARGV as request parameters\n>   (CVE-2026-120637 on CGI.pm \\< 5.02, and envs with no REQUEST_METHOD)\n> - header and redirect values are no longer HTML unescaped, which\n>   allowed header injection via (CVE-2026-120639) and open redirects\n>   via /&#47evil.example/ (CVE-2026-120638)\n> - quotes and backslashes in the -attachment filename are escaped\n>   (CVE-2026-120647)\n",
+    "id": "FreeBSD-2026-0690",
+    "modified": "2026-11-26T00:00:00Z",
+    "published": "2026-11-26T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://metacpan.org/dist/CGI-PSGI/changes"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120637"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120638"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120639"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120647"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-120637"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-120638"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-120639"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-120647"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "p5-CGI-PSGI -- multiple vulnerabilities"
+}

@@ -1,0 +1,50 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "uptime-kuma"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.5.11"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/louislam/uptime-kuma/releases/tag/2.5.11"
+        ],
+        "discovery": "2026-11-12T00:00:00Z",
+        "vid": "f43d540c-ed55-11f1-adf3-3e8a5be4839f"
+    },
+    "details": "Uptime Kuma reports:\n\n> GHSA-437w-j82f-9vjh fix: \\[Admin Only\\] RCE via an upstream package\\'s\n> regression\n\nThe affected package is jsonata, which Uptime Kuma uses to evaluate the\nJSON query expressions of monitors, for example of the HTTP JSON query,\nMQTT and MongoDB monitors. jsonata 2.2.1 and 2.2.2 allow an expression\nto reach the host Function constructor and execute arbitrary code. An\nauthenticated administrator can thus run code as the user running Uptime\nKuma. Uptime Kuma 2.5.11 pins jsonata to 2.2.0, and 2.5.12 additionally\nevaluates expressions in a separate vm context.\n",
+    "id": "FreeBSD-2026-0704",
+    "modified": "2026-12-01T00:00:00Z",
+    "published": "2026-12-01T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/louislam/uptime-kuma/releases/tag/2.5.11"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/louislam/uptime-kuma/security/advisories/GHSA-437w-j82f-9vjh"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/jsonata-js/jsonata/issues/859"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "uptime-kuma -- remote code execution via JSON query expressions"
+}

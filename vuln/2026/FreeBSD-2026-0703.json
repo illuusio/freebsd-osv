@@ -1,0 +1,157 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "openbao"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.6.6"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "2.7.0"
+                        },
+                        {
+                            "fixed": "2.7.3"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/openbao/openbao/security/advisories"
+        ],
+        "discovery": "2026-09-23T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-104090",
+                "CVE-2026-104093",
+                "CVE-2026-104092",
+                "CVE-2026-115356"
+            ]
+        },
+        "vid": "685211ce-ed43-11f1-ae54-72f6ab28b1e4"
+    },
+    "details": "OpenBao reports:\n\n> - Remote Code Execution via sys/storage/raft/snapshot-force Plugin\n>   Catalog Replacement in OpenBao (critical, GHSA-j6wc-jpvg-xfxq,\n>   CVE-2026-104090)\n> - OpenBao\\'s Transit allows import of key material at arbitrary paths\n>   (high, GHSA-5pmx-2p74-x478)\n> - ACL Bypass via Non-Canonical URL Access in OpenBao\\'s AppRole, Cert\n>   Auth, LDAP, and RADIUS plugins (high, GHSA-736f-82w7-hj22)\n> - ACL Bypass via Non-Canonical URL Access in OpenBao (high,\n>   GHSA-fg5x-7whg-6c28, CVE-2026-104093)\n> - Privilege Escalation via Case Sensitve Authentication Methods (high,\n>   GHSA-fgmw-h9wp-wc7g)\n> - OpenBao\\'s HA Request Forwarding Does Not Enforce Listener\n>   Configuration (high, GHSA-h8fh-pmch-cjww)\n> - OpenBao\\'s Policy Cache Allows Incorrect Authorization via Namespace\n>   Traversal (high, GHSA-mjch-vcw3-hhmf)\n> - OpenBao\\'s OIDC provider issues client credentials access tokens to\n>   unauthenticated callers for public clients (high,\n>   GHSA-q824-44ff-f5j5)\n> - OpenBao\\'s PKI ACME Issues Certificate With Unvalidated SANs (high,\n>   GHSA-x8fg-h69x-p28f, CVE-2026-104092)\n> - Open Redirect in OpenBao\\'s OIDC UI (medium, GHSA-2cjw-94fw-wqjx)\n> - OpenBao\\'s Request Parsing Allow Bypassing Role-Based Rate Limit\n>   Quotas (medium, GHSA-5v22-543h-wg96)\n> - OpenBao\\'s Kubernetes Auth Method Allows Renewal on Revoked Tokens\n>   (medium, GHSA-gf3j-hm38-jhh5, CVE-2026-115356)\n> - OpenBao SSH secrets engine allows wildcard \\'\\*\\' in host cert\n>   principals via identity templates (medium, GHSA-h76r-48x5-36hg)\n> - OpenBao\\'s Sanitized Configuration Discloses ACME EAB MAC Key (low,\n>   GHSA-3237-j65r-m5rp)\n> - OpenBao\\'s AppRole SecretID is Usable Past Expiration (low,\n>   GHSA-7m59-mp95-w6ph)\n> - OpenBao\\'s Agent/Proxy Allows Exiting Without Required Header (low,\n>   GHSA-8gmq-wv9h-fcwp)\n> - OpenBao Plugins May Leak Malformed TypeKVPair and TypeHeader\n>   Parameters in Audit Log (low, GHSA-8xxq-mq9m-xmhw)\n> - OpenBao\\'s Plugin Registration APIs Are Not Limited to the Root\n>   Namespace (low, GHSA-cg72-x35g-xfp8)\n> - Denied Wildcard Allows Limited ACL Bypass in OpenBao (low,\n>   GHSA-hr5j-3j78-4vh2)\n> - Improper Audit Logging of OpenBao\\'s Root Token Generation and\n>   Unauthenticated Rekey Operations (low, GHSA-q74w-hv5x-6hxf)\n",
+    "id": "FreeBSD-2026-0703",
+    "modified": "2026-12-01T00:00:00Z",
+    "published": "2026-12-01T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/openbao/openbao/security/advisories"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-104090"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-104093"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-104092"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-115356"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/openbao/openbao/security/advisories/GHSA-j6wc-jpvg-xfxq"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/openbao/openbao/security/advisories/GHSA-5pmx-2p74-x478"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/openbao/openbao/security/advisories/GHSA-736f-82w7-hj22"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/openbao/openbao/security/advisories/GHSA-fg5x-7whg-6c28"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/openbao/openbao/security/advisories/GHSA-fgmw-h9wp-wc7g"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/openbao/openbao/security/advisories/GHSA-h8fh-pmch-cjww"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/openbao/openbao/security/advisories/GHSA-mjch-vcw3-hhmf"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/openbao/openbao/security/advisories/GHSA-q824-44ff-f5j5"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/openbao/openbao/security/advisories/GHSA-x8fg-h69x-p28f"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/openbao/openbao/security/advisories/GHSA-2cjw-94fw-wqjx"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/openbao/openbao/security/advisories/GHSA-5v22-543h-wg96"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/openbao/openbao/security/advisories/GHSA-gf3j-hm38-jhh5"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/openbao/openbao/security/advisories/GHSA-h76r-48x5-36hg"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/openbao/openbao/security/advisories/GHSA-3237-j65r-m5rp"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/openbao/openbao/security/advisories/GHSA-7m59-mp95-w6ph"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/openbao/openbao/security/advisories/GHSA-8gmq-wv9h-fcwp"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/openbao/openbao/security/advisories/GHSA-8xxq-mq9m-xmhw"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/openbao/openbao/security/advisories/GHSA-cg72-x35g-xfp8"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/openbao/openbao/security/advisories/GHSA-hr5j-3j78-4vh2"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/openbao/openbao/security/advisories/GHSA-q74w-hv5x-6hxf"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "openbao -- multiple vulnerabilities"
+}

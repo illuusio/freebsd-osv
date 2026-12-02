@@ -1,0 +1,66 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "shibboleth-sp"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "3.6.1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "opensaml"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "3.3.2"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://shibboleth.net/community/advisories/secadv_20261130a.txt",
+            "https://shibboleth.net/community/advisories/secadv_20261130.txt"
+        ],
+        "discovery": "2026-11-30T00:00:00Z",
+        "vid": "04f3741d-ecbf-11f1-9824-6cc21735f730"
+    },
+    "details": "Shibboleth project reports:\n\n> SQL injection vulnerability in Service Provider ODBC plugin:\n> additional SQL injection vulnerabilities due to non-portable string\n> escaping were identified in the ODBC StorageService extension, and\n> this could be creatively exploited through specially crafted inputs to\n> exfiltrate information stored in the database used by the SP.\n\n> ECP and SOAP message processing vulnerable to request forgery: a\n> critical message processing vulnerability in the OpenSAML C++ library\n> allows an unauthenticated attacker to forge sessions containing any\n> information desired, defeating any access control measures in place.\n> The attack vector is the SAML 2 ECP endpoint, which is enabled by\n> default.\n",
+    "id": "FreeBSD-2026-0697",
+    "modified": "2026-11-30T00:00:00Z",
+    "published": "2026-11-30T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://shibboleth.net/community/advisories/secadv_20261130a.txt"
+        },
+        {
+            "type": "REPORT",
+            "url": "https://shibboleth.net/community/advisories/secadv_20261130.txt"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "Shibboleth Service Provider -- multiple vulnerabilities"
+}

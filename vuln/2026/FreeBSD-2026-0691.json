@@ -1,0 +1,42 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "weechat"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "4.10.5"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/weechat/weechat/releases/tag/v4.10.5"
+        ],
+        "discovery": "2026-11-26T00:00:00Z",
+        "vid": "f031c396-ea45-11f1-b58b-8447094a420f"
+    },
+    "details": "The WeeChat project reports:\n\n> core: fix decoding of incomplete WeeChat color codes in functions\n> string_remove_color and string_color_code_size, which could remove the\n> sender of an IRC message received with a crafted message tag\n>\n> xfer: open the socket of a passive file receive (reverse DCC) only\n> when the transfer is accepted, to prevent a remote peer from\n> exhausting file descriptors with many DCC offers\n",
+    "id": "FreeBSD-2026-0691",
+    "modified": "2026-11-27T00:00:00Z",
+    "published": "2026-11-27T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/weechat/weechat/releases/tag/v4.10.5"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "WeeChat -- Multiple vulnerabilities"
+}

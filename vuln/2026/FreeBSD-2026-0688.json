@@ -1,0 +1,174 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "gitlab-ce"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "19.6.0"
+                        },
+                        {
+                            "fixed": "19.6.2"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "19.5.0"
+                        },
+                        {
+                            "fixed": "19.5.9"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "11.7.0"
+                        },
+                        {
+                            "fixed": "19.4.11"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "gitlab-ee"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "19.6.0"
+                        },
+                        {
+                            "fixed": "19.6.2"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "19.5.0"
+                        },
+                        {
+                            "fixed": "19.5.9"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "11.7.0"
+                        },
+                        {
+                            "fixed": "19.4.11"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released/?nav=19.6.2"
+        ],
+        "discovery": "2026-11-25T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-119452",
+                "CVE-2026-132156",
+                "CVE-2026-132822",
+                "CVE-2026-81336",
+                "CVE-2026-131867",
+                "CVE-2026-135221",
+                "CVE-2026-17194",
+                "CVE-2026-132102",
+                "CVE-2026-16744",
+                "CVE-2026-107633",
+                "CVE-2026-132794",
+                "CVE-2026-129982",
+                "CVE-2026-135636"
+            ]
+        },
+        "vid": "aec2b759-e98b-11f1-b3a2-2cf05da270f3"
+    },
+    "details": "Gitlab reports:\n\n> Exposure of Sensitive Information issue in dependency proxy\n> authentication impacts GitLab CE/EE\n>\n> Improper Validation of Specified Quantity in Input issue in on-call\n> rotation length API impacts GitLab EE\n>\n> Allocation of Resources Without Limits or Throttling issue in Sentry\n> error tracking client impacts GitLab CE/EE\n>\n> Improper Neutralization of Special Elements issue in Service Desk\n> quick action redaction impacts GitLab CE/EE\n>\n> Exposure of Sensitive Information issue in Work Item REST API CI job\n> token scope validation impacts GitLab CE/EE\n>\n> Server-Side Request Forgery issue in MCP server OAuth token endpoint\n> handler impacts GitLab EE\n>\n> Use of Weak Hash issue in merge request approval reset mechanism\n> impacts GitLab CE/EE\n>\n> Inefficient Regular Expression Complexity issue in dependency proxy\n> route matching middleware impacts GitLab CE/EE\n>\n> Server-Side Request Forgery issue in cluster agent URL configuration\n> validator impacts GitLab EE\n>\n> Incorrect Authorization issue in merge request approval policy\n> enforcement impacts GitLab EE\n>\n> Incorrect Authorization issue in work items API impacts GitLab CE/EE\n>\n> Incorrect Authorization issue in batch suggestion apply API impacts\n> GitLab CE/EE\n>\n> Server-Side Request Forgery (SSRF) issue in remote Git endpoint\n> validation impacts GitLab CE/EE\n",
+    "id": "FreeBSD-2026-0688",
+    "modified": "2026-11-26T00:00:00Z",
+    "published": "2026-11-26T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released/?nav=19.6.2"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-119452"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132156"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132822"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81336"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-131867"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-135221"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-17194"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132102"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-16744"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-107633"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132794"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-129982"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-135636"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "Gitlab -- Vulnerabilities"
+}

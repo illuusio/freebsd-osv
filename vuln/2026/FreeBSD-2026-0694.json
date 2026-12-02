@@ -1,0 +1,127 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "dnsdist"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.1.4"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://dnsdist.org/security-advisories/powerdns-advisory-for-dnsdist-2026-15.html"
+        ],
+        "discovery": "2026-09-04T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-85561",
+                "CVE-2026-85562",
+                "CVE-2026-85563",
+                "CVE-2026-85564",
+                "CVE-2026-85565",
+                "CVE-2026-85566",
+                "CVE-2026-85567",
+                "CVE-2026-123755",
+                "CVE-2026-123756"
+            ]
+        },
+        "vid": "dff8fa28-e9eb-11f1-a071-a0369ff35ee6"
+    },
+    "details": "PowerDNS Security Advisory 2026-15 reports for DNSdist:\n\n> Affects: PowerDNS DNSdist up to and including 2.1.3 and 2.0.11.\\\n> Not affected: PowerDNS DNSdist 2.1.4, 2.0.12.\n>\n> - CVE-2026-85561: Wrong remote DoH client IP passed to\n>   proxy-protocol-enabled backend (Low)\n> - CVE-2026-85562: Duplicate X-Forwarded-For DNS over HTTPS headers are\n>   not properly handled (Medium)\n> - CVE-2026-85563: HTTP body should not be processed on DNS over HTTPS\n>   GET queries (Low)\n> - CVE-2026-85564: Finished QUIC streams should not linger around (Low)\n> - CVE-2026-85565: Denial of service via oversized DoH query (Low)\n> - CVE-2026-85566: EDNS option or DNS record smuggling (Medium)\n> - CVE-2026-85567: Empty API key should disable the API (Low)\n> - CVE-2026-123755: Crafted zone transfer can freeze an outgoing TCP\n>   connection (Low)\n> - CVE-2026-123756: Insufficient input validation of internal webserver\n>   (Low)\n",
+    "id": "FreeBSD-2026-0694",
+    "modified": "2026-11-28T00:00:00Z",
+    "published": "2026-11-28T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://dnsdist.org/security-advisories/powerdns-advisory-for-dnsdist-2026-15.html"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-85561"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-85562"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-85563"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-85564"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-85565"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-85566"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-85567"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123755"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123756"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-85561"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-85562"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-85563"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-85564"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-85565"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-85566"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-85567"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-123755"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-123756"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "DNSdist -- multiple vulnerabilities"
+}

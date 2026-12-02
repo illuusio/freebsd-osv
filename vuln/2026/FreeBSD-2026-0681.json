@@ -1,0 +1,48 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "zstd"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "1.5.1"
+                        },
+                        {
+                            "last_affected": "1.5.7_2"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "discovery": "2026-11-23T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-124851"
+            ]
+        },
+        "vid": "99846c9e-e81a-11f1-b58b-8447094a420f"
+    },
+    "details": "CVE-2026-124851: An information disclosure vulnerability in Zstandard\nversions 1.5.1 through 1.5.7 allows specially crafted compressed data to\nexpose the contents of an internal buffer through decompressed output.\nThe buffer is 64 KiB in the default configuration and may contain\nuninitialized memory or literals from earlier decompressions performed\nusing the same decompression context. An attacker who can submit\ncompressed data and observe the resulting output can recover the\nbuffer\\'s contents.\n",
+    "id": "FreeBSD-2026-0681",
+    "modified": "2026-11-24T00:00:00Z",
+    "published": "2026-11-24T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-124851"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124851"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "zstd -- Information disclosure vulnerability"
+}

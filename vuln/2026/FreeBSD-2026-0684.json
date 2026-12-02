@@ -1,0 +1,100 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "openresty"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.31.9.1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://openresty.org/en/changelog-1031009.html"
+        ],
+        "discovery": "2026-11-23T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-113425",
+                "CVE-2026-118899",
+                "CVE-2026-120967",
+                "CVE-2026-120993",
+                "CVE-2026-121810",
+                "CVE-2026-123007",
+                "CVE-2026-123633",
+                "CVE-2026-123634",
+                "CVE-2026-123640",
+                "CVE-2026-125283"
+            ]
+        },
+        "vid": "573460ab-e8a5-11f1-9b74-3497f65b111b"
+    },
+    "details": "The OpenResty developers report:\n\n> The nginx core was upgraded from nginx 1.31.8 to 1.31.9, which\n> incorporates 10 CVE fixes: a buffer overflow involving try_files and\n> alias (CVE-2026-125283), a flow control window overflow and a\n> use-after-free when using HTTP/2 (CVE-2026-123007, CVE-2026-123633), a\n> use-after-free when using HTTP/3 (CVE-2026-121810), a use-after-free\n> in the resolver (CVE-2026-123634), a use-after-free in the mail proxy\n> server (CVE-2026-113425), client SSL certificate verification\n> performed using the configuration of the default server in the stream\n> module (CVE-2026-120967), a segmentation fault with PROXY protocol\n> version 2 and dynamic SSL certificate loading (CVE-2026-120993),\n> malformed ClientHello messages interpreted differently by the\n> ngx_stream_ssl_preread_module (CVE-2026-123640), and an endless loop\n> while reading the request body over SSL (CVE-2026-118899).\n",
+    "id": "FreeBSD-2026-0684",
+    "modified": "2026-11-25T00:00:00Z",
+    "published": "2026-11-25T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://openresty.org/en/changelog-1031009.html"
+        },
+        {
+            "type": "WEB",
+            "url": "https://nginx.org/en/security_advisories.html"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-113425"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-118899"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120967"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120993"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-121810"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123007"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123633"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123634"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123640"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-125283"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "OpenResty -- multiple vulnerabilities in the bundled nginx core"
+}

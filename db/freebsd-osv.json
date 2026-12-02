@@ -4,6 +4,3147 @@
             {
                 "package": {
                     "ecosystem": "FreeBSD:ports",
+                    "name": "openssl"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "3.5.10,1"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "openss40"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "4.0.4"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "openss41"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "4.1.1"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://openssl-library.org/news/secadv/20261201.txt"
+            ],
+            "discovery": "2026-12-01T00:00:00Z",
+            "references": {
+                "cvename": [
+                    "CVE-2026-120666"
+                ]
+            },
+            "vid": "f9001c71-ee2a-11f1-b58b-8447094a420f"
+        },
+        "details": "The OpenSSL project reports:\n\n> AES-SIV Silently Ignores Additional Authenticated Data Supplied After\n> Plaintext\n",
+        "id": "FreeBSD-2026-0706",
+        "modified": "2026-12-02T00:00:00Z",
+        "published": "2026-12-02T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://openssl-library.org/news/secadv/20261201.txt"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120666"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "OpenSSL -- AES-SIV vulnerability"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "openss40"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "4.0.4"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "openss41"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "4.1.1"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://openssl-library.org/news/secadv/20261201.txt"
+            ],
+            "discovery": "2026-12-01T00:00:00Z",
+            "references": {
+                "cvename": [
+                    "CVE-2026-120665",
+                    "CVE-2026-120667",
+                    "CVE-2026-123780"
+                ]
+            },
+            "vid": "7792f523-ee2a-11f1-b58b-8447094a420f"
+        },
+        "details": "The OpenSSL project reports:\n\n> ECH Server Name Verification Bypass after HelloRetryRequest (Moderate)\n>\n> Heap Buffer Overflow When Re-Encoding Cached ASN.1 Items Above INT_MAX\n> (Moderate)\n>\n> Unbounded Memory Growth in ECH Transcript Buffer From Repeated\n> ClientHellos\n",
+        "id": "FreeBSD-2026-0705",
+        "modified": "2026-12-02T00:00:00Z",
+        "published": "2026-12-02T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://openssl-library.org/news/secadv/20261201.txt"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120665"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120667"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123780"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "OpenSSL 4.x -- Multiple vulnerabilities"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "uptime-kuma"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "2.5.11"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://github.com/louislam/uptime-kuma/releases/tag/2.5.11"
+            ],
+            "discovery": "2026-11-12T00:00:00Z",
+            "vid": "f43d540c-ed55-11f1-adf3-3e8a5be4839f"
+        },
+        "details": "Uptime Kuma reports:\n\n> GHSA-437w-j82f-9vjh fix: \\[Admin Only\\] RCE via an upstream package\\'s\n> regression\n\nThe affected package is jsonata, which Uptime Kuma uses to evaluate the\nJSON query expressions of monitors, for example of the HTTP JSON query,\nMQTT and MongoDB monitors. jsonata 2.2.1 and 2.2.2 allow an expression\nto reach the host Function constructor and execute arbitrary code. An\nauthenticated administrator can thus run code as the user running Uptime\nKuma. Uptime Kuma 2.5.11 pins jsonata to 2.2.0, and 2.5.12 additionally\nevaluates expressions in a separate vm context.\n",
+        "id": "FreeBSD-2026-0704",
+        "modified": "2026-12-01T00:00:00Z",
+        "published": "2026-12-01T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://github.com/louislam/uptime-kuma/releases/tag/2.5.11"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/louislam/uptime-kuma/security/advisories/GHSA-437w-j82f-9vjh"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/jsonata-js/jsonata/issues/859"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "uptime-kuma -- remote code execution via JSON query expressions"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "openbao"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "2.6.6"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    },
+                    {
+                        "events": [
+                            {
+                                "introduced": "2.7.0"
+                            },
+                            {
+                                "fixed": "2.7.3"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://github.com/openbao/openbao/security/advisories"
+            ],
+            "discovery": "2026-09-23T00:00:00Z",
+            "references": {
+                "cvename": [
+                    "CVE-2026-104090",
+                    "CVE-2026-104093",
+                    "CVE-2026-104092",
+                    "CVE-2026-115356"
+                ]
+            },
+            "vid": "685211ce-ed43-11f1-ae54-72f6ab28b1e4"
+        },
+        "details": "OpenBao reports:\n\n> - Remote Code Execution via sys/storage/raft/snapshot-force Plugin\n>   Catalog Replacement in OpenBao (critical, GHSA-j6wc-jpvg-xfxq,\n>   CVE-2026-104090)\n> - OpenBao\\'s Transit allows import of key material at arbitrary paths\n>   (high, GHSA-5pmx-2p74-x478)\n> - ACL Bypass via Non-Canonical URL Access in OpenBao\\'s AppRole, Cert\n>   Auth, LDAP, and RADIUS plugins (high, GHSA-736f-82w7-hj22)\n> - ACL Bypass via Non-Canonical URL Access in OpenBao (high,\n>   GHSA-fg5x-7whg-6c28, CVE-2026-104093)\n> - Privilege Escalation via Case Sensitve Authentication Methods (high,\n>   GHSA-fgmw-h9wp-wc7g)\n> - OpenBao\\'s HA Request Forwarding Does Not Enforce Listener\n>   Configuration (high, GHSA-h8fh-pmch-cjww)\n> - OpenBao\\'s Policy Cache Allows Incorrect Authorization via Namespace\n>   Traversal (high, GHSA-mjch-vcw3-hhmf)\n> - OpenBao\\'s OIDC provider issues client credentials access tokens to\n>   unauthenticated callers for public clients (high,\n>   GHSA-q824-44ff-f5j5)\n> - OpenBao\\'s PKI ACME Issues Certificate With Unvalidated SANs (high,\n>   GHSA-x8fg-h69x-p28f, CVE-2026-104092)\n> - Open Redirect in OpenBao\\'s OIDC UI (medium, GHSA-2cjw-94fw-wqjx)\n> - OpenBao\\'s Request Parsing Allow Bypassing Role-Based Rate Limit\n>   Quotas (medium, GHSA-5v22-543h-wg96)\n> - OpenBao\\'s Kubernetes Auth Method Allows Renewal on Revoked Tokens\n>   (medium, GHSA-gf3j-hm38-jhh5, CVE-2026-115356)\n> - OpenBao SSH secrets engine allows wildcard \\'\\*\\' in host cert\n>   principals via identity templates (medium, GHSA-h76r-48x5-36hg)\n> - OpenBao\\'s Sanitized Configuration Discloses ACME EAB MAC Key (low,\n>   GHSA-3237-j65r-m5rp)\n> - OpenBao\\'s AppRole SecretID is Usable Past Expiration (low,\n>   GHSA-7m59-mp95-w6ph)\n> - OpenBao\\'s Agent/Proxy Allows Exiting Without Required Header (low,\n>   GHSA-8gmq-wv9h-fcwp)\n> - OpenBao Plugins May Leak Malformed TypeKVPair and TypeHeader\n>   Parameters in Audit Log (low, GHSA-8xxq-mq9m-xmhw)\n> - OpenBao\\'s Plugin Registration APIs Are Not Limited to the Root\n>   Namespace (low, GHSA-cg72-x35g-xfp8)\n> - Denied Wildcard Allows Limited ACL Bypass in OpenBao (low,\n>   GHSA-hr5j-3j78-4vh2)\n> - Improper Audit Logging of OpenBao\\'s Root Token Generation and\n>   Unauthenticated Rekey Operations (low, GHSA-q74w-hv5x-6hxf)\n",
+        "id": "FreeBSD-2026-0703",
+        "modified": "2026-12-01T00:00:00Z",
+        "published": "2026-12-01T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://github.com/openbao/openbao/security/advisories"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-104090"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-104093"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-104092"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-115356"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/openbao/openbao/security/advisories/GHSA-j6wc-jpvg-xfxq"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/openbao/openbao/security/advisories/GHSA-5pmx-2p74-x478"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/openbao/openbao/security/advisories/GHSA-736f-82w7-hj22"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/openbao/openbao/security/advisories/GHSA-fg5x-7whg-6c28"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/openbao/openbao/security/advisories/GHSA-fgmw-h9wp-wc7g"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/openbao/openbao/security/advisories/GHSA-h8fh-pmch-cjww"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/openbao/openbao/security/advisories/GHSA-mjch-vcw3-hhmf"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/openbao/openbao/security/advisories/GHSA-q824-44ff-f5j5"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/openbao/openbao/security/advisories/GHSA-x8fg-h69x-p28f"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/openbao/openbao/security/advisories/GHSA-2cjw-94fw-wqjx"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/openbao/openbao/security/advisories/GHSA-5v22-543h-wg96"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/openbao/openbao/security/advisories/GHSA-gf3j-hm38-jhh5"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/openbao/openbao/security/advisories/GHSA-h76r-48x5-36hg"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/openbao/openbao/security/advisories/GHSA-3237-j65r-m5rp"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/openbao/openbao/security/advisories/GHSA-7m59-mp95-w6ph"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/openbao/openbao/security/advisories/GHSA-8gmq-wv9h-fcwp"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/openbao/openbao/security/advisories/GHSA-8xxq-mq9m-xmhw"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/openbao/openbao/security/advisories/GHSA-cg72-x35g-xfp8"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/openbao/openbao/security/advisories/GHSA-hr5j-3j78-4vh2"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/openbao/openbao/security/advisories/GHSA-q74w-hv5x-6hxf"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "openbao -- multiple vulnerabilities"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "angie"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.12.6"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://en.angie.software/angie/docs/oss_changes/#angie-1-12-6"
+            ],
+            "discovery": "2026-11-23T00:00:00Z",
+            "references": {
+                "cvename": [
+                    "CVE-2026-132779"
+                ]
+            },
+            "vid": "620ee617-eda3-11f1-9b74-3497f65b111b"
+        },
+        "details": "The Angie Software Team reports:\n\n> When the ssl_early_data directive was used in the HTTP module, a\n> client might cause excessive CPU usage (CVE-2026-132779); the fix was\n> ported from nginx 1.31.10.\n",
+        "id": "FreeBSD-2026-0702",
+        "modified": "2026-12-01T00:00:00Z",
+        "published": "2026-12-01T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://en.angie.software/angie/docs/oss_changes/#angie-1-12-6"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132779"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "angie -- excessive CPU usage with ssl_early_data"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "nginx-module-vod"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.11.3"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://github.com/dio-az/nginx-vod-module/releases/tag/v1.11.3"
+            ],
+            "discovery": "2026-11-30T00:00:00Z",
+            "vid": "f7fd710e-ed73-11f1-9b74-3497f65b111b"
+        },
+        "details": "The nginx-vod-module developers report:\n\n> For multi-URI requests the path parts are merged without checking the\n> result for dot segments. In \\\"local\\\" mode an unauthenticated request\n> can read any file the worker process can reach, up to two directories\n> above the \\\"alias\\\" directory (GHSA-cqq6-p87v-vcg6).\n>\n> The size calculation of the HLS master playlist leaves out the URI\n> path of the I-frame variants. With the default settings of\n> \\\"vod_hls_absolute_master_urls\\\" and\n> \\\"vod_hls_output_iframes_playlist\\\", a single request with a long URI\n> overflows the playlist buffer, crashing the worker process or\n> corrupting its heap (GHSA-f854-m8mm-vf74).\n>\n> The thumbnail dimensions \\\"w\\\" and \\\"h\\\" are taken from the request\n> without an upper bound. One request can make a worker process allocate\n> about 1.5 GB and block its event loop while encoding the image\n> (GHSA-97hp-m5w6-hvj5).\n>\n> The track index of the \\\"/tracks/\\\" URI parameter is not checked\n> against the size of the track bitmask. A request to any \\\"vod\\\"\n> location writes a bit at an offset of the attacker\\'s choosing behind\n> the array, crashing the worker process or corrupting its heap\n> (GHSA-rrrv-xfph-3rmr).\n",
+        "id": "FreeBSD-2026-0701",
+        "modified": "2026-12-01T00:00:00Z",
+        "published": "2026-12-01T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://github.com/dio-az/nginx-vod-module/releases/tag/v1.11.3"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/dio-az/nginx-vod-module/security/advisories/GHSA-cqq6-p87v-vcg6"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/dio-az/nginx-vod-module/security/advisories/GHSA-f854-m8mm-vf74"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/dio-az/nginx-vod-module/security/advisories/GHSA-97hp-m5w6-hvj5"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/dio-az/nginx-vod-module/security/advisories/GHSA-rrrv-xfph-3rmr"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "nginx-module-vod -- multiple vulnerabilities"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py311-netutils"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.19.3"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py312-netutils"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.19.3"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py313-netutils"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.19.3"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py313t-netutils"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.19.3"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py314-netutils"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.19.3"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py314t-netutils"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.19.3"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py315-netutils"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.19.3"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://github.com/networktocode/netutils/security/advisories/GHSA-pmc7-66pj-9r9q"
+            ],
+            "discovery": "2026-11-30T00:00:00Z",
+            "vid": "0505c0f2-ed6d-11f1-aff8-901b0edee044"
+        },
+        "details": "Ken Celenza reports:\n\n> The \\\"ipaddress_address\\\", \\\"ipaddress_interface\\\" and\n> \\\"ipaddress_network\\\" Jinja2 filters resolve a template-supplied\n> attribute path (including dunder names) in plain Python, outside the\n> \\\"SandboxedEnvironment\\\" checks. A template author can use this to\n> reach classes such as \\\"subprocess.Popen\\\" and execute arbitrary code.\n",
+        "id": "FreeBSD-2026-0700",
+        "modified": "2026-12-01T00:00:00Z",
+        "published": "2026-12-01T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://github.com/networktocode/netutils/security/advisories/GHSA-pmc7-66pj-9r9q"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "py-netutils -- Sandbox escape leads to remote code execution"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "matrix-conduit"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "0.10.18"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://gitlab.com/famedly/conduit/-/tags/v0.10.18"
+            ],
+            "discovery": "2026-11-30T00:00:00Z",
+            "vid": "f63621e2-ed68-11f1-acbb-901b0e9408dc"
+        },
+        "details": "Conduit team reports:\n\n> Fixes a vulnerability where a local user could join a restricted room\n> without being in any of the rooms required to join.\n",
+        "id": "FreeBSD-2026-0699",
+        "modified": "2026-12-01T00:00:00Z",
+        "published": "2026-12-01T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://gitlab.com/famedly/conduit/-/tags/v0.10.18"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "conduit -- authorization vulnerability"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "ap24-mod_auth_mellon"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "0.19.2"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://github.com/latchset/mod_auth_mellon/releases/tag/v0.19.2"
+            ],
+            "discovery": "2026-12-01T00:00:00Z",
+            "references": {
+                "cvename": [
+                    "CVE-2026-133166"
+                ]
+            },
+            "vid": "ffd83e86-ed5e-11f1-b58b-8447094a420f"
+        },
+        "details": "The mod_auth_mellon project reports:\n\n> Reject redirect URLs with leading whitespace\n>\n> Improve redirect URL validation\n",
+        "id": "FreeBSD-2026-0698",
+        "modified": "2026-12-01T00:00:00Z",
+        "published": "2026-12-01T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://github.com/latchset/mod_auth_mellon/releases/tag/v0.19.2"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-133166"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "mod_auth_mellon -- Redirect URL validation vulnerability"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "shibboleth-sp"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "3.6.1"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "opensaml"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "3.3.2"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://shibboleth.net/community/advisories/secadv_20261130a.txt",
+                "https://shibboleth.net/community/advisories/secadv_20261130.txt"
+            ],
+            "discovery": "2026-11-30T00:00:00Z",
+            "vid": "04f3741d-ecbf-11f1-9824-6cc21735f730"
+        },
+        "details": "Shibboleth project reports:\n\n> SQL injection vulnerability in Service Provider ODBC plugin:\n> additional SQL injection vulnerabilities due to non-portable string\n> escaping were identified in the ODBC StorageService extension, and\n> this could be creatively exploited through specially crafted inputs to\n> exfiltrate information stored in the database used by the SP.\n\n> ECP and SOAP message processing vulnerable to request forgery: a\n> critical message processing vulnerability in the OpenSAML C++ library\n> allows an unauthenticated attacker to forge sessions containing any\n> information desired, defeating any access control measures in place.\n> The attack vector is the SAML 2 ECP endpoint, which is enabled by\n> default.\n",
+        "id": "FreeBSD-2026-0697",
+        "modified": "2026-11-30T00:00:00Z",
+        "published": "2026-11-30T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://shibboleth.net/community/advisories/secadv_20261130a.txt"
+            },
+            {
+                "type": "REPORT",
+                "url": "https://shibboleth.net/community/advisories/secadv_20261130.txt"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "Shibboleth Service Provider -- multiple vulnerabilities"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py311-svglib"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "2.5.0"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py312-svglib"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "2.5.0"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py313-svglib"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "2.5.0"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py313t-svglib"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "2.5.0"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py314-svglib"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "2.5.0"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py314t-svglib"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "2.5.0"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py315-svglib"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "2.5.0"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://github.com/deeplook/svglib/releases/tag/v2.5.0",
+                "https://github.com/deeplook/svglib/releases/tag/v2.5.0",
+                "https://github.com/deeplook/svglib/releases/tag/v2.5.0"
+            ],
+            "discovery": "2026-11-27T00:00:00Z",
+            "vid": "638c03f4-eb52-11f1-aff8-901b0edee044"
+        },
+        "details": "Dinu Gherman reports:\n\n> A long transform attribute could make \\\"convertTransform()\\\" take time\n> quadratic in its length: each pair of brackets rebuilt the whole\n> string, and the result was checked only afterwards, so 2 MB of\n> brackets, which a 3 KB .svgz file holds, kept svg2rlg() busy for\n> minutes (CWE-407, GHSA-43qg-v5jj-vw5c). It is read in one pass now,\n> with the same result. Thanks to \\@lanjianchun for the report.\n\n> An \\<image\\> that refers to a fragment of the document, with\n> href=\\\"#id\\\", was rendered again without the checks that \\<use\\> has\n> had since 2.3.1: a cycle, such as an \\<svg\\> that contains an\n> \\<image\\> that refers to it, ended in RecursionError, and a few\n> \\<image\\> elements that refer to each other, each level to the one\n> before it twice, took time that doubled with every level, so that 2 KB\n> took hours (CWE-400, CWE-674, GHSA-cmj4-5g24-pp37, reported again as\n> GHSA-4fr5-v6hm-mwjg). A cycle is now skipped and an error is logged,\n> and all \\<image\\> targets count against the same budgets as \\<use\\>\n> (MAX_USE_EXPANSIONS, MAX_USE_CLONED_ELEMENTS). An \\<image\\> that\n> refers to an element that is not defined yet is skipped too, and not\n> an AttributeError. Thanks to \\@GeniusKangaroo and \\@john-lawniczak for\n> the reports.\n\n> An image embedded as a data:image/png or data:image/jpeg URI was\n> opened by Pillow with the decoder chosen from its bytes, not from its\n> label, so a PostScript file made it run Ghostscript, where that is\n> installed, when the PDF was drawn (CWE-20, CWE-94,\n> GHSA-h5r7-mh88-vjm4). Such an image is now decoded as a PNG or a JPEG\n> only (DATA_URI_IMAGE_FORMATS), and anything else is refused with the\n> UnidentifiedImageError that data that is not an image already got.\n> Thanks to \\@superbot-helper for the report.\n",
+        "id": "FreeBSD-2026-0696",
+        "modified": "2026-11-28T00:00:00Z",
+        "published": "2026-11-28T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://github.com/deeplook/svglib/releases/tag/v2.5.0"
+            },
+            {
+                "type": "REPORT",
+                "url": "https://github.com/deeplook/svglib/releases/tag/v2.5.0"
+            },
+            {
+                "type": "REPORT",
+                "url": "https://github.com/deeplook/svglib/releases/tag/v2.5.0"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/deeplook/svglib/security/advisories/GHSA-43qg-v5jj-vw5c"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/deeplook/svglib/security/advisories/GHSA-cmj4-5g24-pp37"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/deeplook/svglib/security/advisories/GHSA-h5r7-mh88-vjm4"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "py-svglib -- Multiple security issues"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "powerdns"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "4.9.19"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    },
+                    {
+                        "events": [
+                            {
+                                "introduced": "5.0.0"
+                            },
+                            {
+                                "fixed": "5.0.9"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    },
+                    {
+                        "events": [
+                            {
+                                "introduced": "5.1.0"
+                            },
+                            {
+                                "fixed": "5.1.6"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://doc.powerdns.com/authoritative/security-advisories/powerdns-advisory-2026-14.html"
+            ],
+            "discovery": "2026-04-11T00:00:00Z",
+            "references": {
+                "cvename": [
+                    "CVE-2026-123756",
+                    "CVE-2026-123757",
+                    "CVE-2026-123758",
+                    "CVE-2026-123759",
+                    "CVE-2026-123760",
+                    "CVE-2026-123761",
+                    "CVE-2026-123762",
+                    "CVE-2026-123764",
+                    "CVE-2026-124727",
+                    "CVE-2026-124728"
+                ]
+            },
+            "vid": "2591b0d4-e9f1-11f1-a071-a0369ff35ee6"
+        },
+        "details": "PowerDNS reports (Security Advisory 2026-14):\n\n> Fixed in PowerDNS Authoritative Server 4.9.19, 5.0.9 and 5.1.6 (5.1.6\n> was not released publicly; 5.1.7 is identical).\n>\n> - CVE-2026-123756: Insufficient input validation of internal webserver\n>   (Low). Affects up to and including 4.9.18, 5.0.8 and 5.1.5.\n> - CVE-2026-123757: Incomplete domain name sanitization during Bind\n>   autosecondary zone transfer (Low). Affects up to and including\n>   4.9.18, 5.0.8 and 5.1.5.\n> - CVE-2026-123758: Race condition in forward notification handling\n>   (High). Affects up to and including 4.9.18, 5.0.8 and 5.1.5.\n> - CVE-2026-123759: Catalog zones incorrectly accept the root zone as a\n>   member (High). Affects 4.7.0 up to and including 4.9.18, 5.0.8 and\n>   5.1.5.\n> - CVE-2026-123760: Logic flaw in LMDB backend can lead to an\n>   unresponsive server (High). Affects 5.1.0 to 5.1.5.\n> - CVE-2026-123761: Multiple defects in Views processing (High).\n>   Affects 5.x up to and including 5.0.8 and 5.1.5.\n> - CVE-2026-123762: Catalog zone update operation may misbehave in\n>   multi-backend configurations (High). Affects 4.7.0 up to and\n>   including 4.9.18, 5.0.8 and 5.1.5.\n> - CVE-2026-123764: Injection vulnerabilities in Bind backend (High).\n>   Affects up to and including 4.9.18, 5.0.8 and 5.1.5.\n> - CVE-2026-124727: AXFR of obsolete record types can corrupt zones in\n>   the Bind backend (Medium). Affects up to and including 4.9.18, 5.0.8\n>   and 5.1.5.\n> - CVE-2026-124728: TSIG operation logic flaws (High). Affects up to\n>   and including 4.9.18, 5.0.8 and 5.1.5.\n",
+        "id": "FreeBSD-2026-0695",
+        "modified": "2026-11-28T00:00:00Z",
+        "published": "2026-11-28T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://doc.powerdns.com/authoritative/security-advisories/powerdns-advisory-2026-14.html"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123756"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123757"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123758"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123759"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123760"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123761"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123762"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123764"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-124727"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-124728"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://nvd.nist.gov/vuln/detail/cve-2026-123756"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://nvd.nist.gov/vuln/detail/cve-2026-123757"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://nvd.nist.gov/vuln/detail/cve-2026-123758"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://nvd.nist.gov/vuln/detail/cve-2026-123759"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://nvd.nist.gov/vuln/detail/cve-2026-123760"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://nvd.nist.gov/vuln/detail/cve-2026-123761"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://nvd.nist.gov/vuln/detail/cve-2026-123762"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://nvd.nist.gov/vuln/detail/cve-2026-123764"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://nvd.nist.gov/vuln/detail/cve-2026-124727"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://nvd.nist.gov/vuln/detail/cve-2026-124728"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "PowerDNS Authoritative Server -- multiple vulnerabilities"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "dnsdist"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "2.1.4"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://dnsdist.org/security-advisories/powerdns-advisory-for-dnsdist-2026-15.html"
+            ],
+            "discovery": "2026-09-04T00:00:00Z",
+            "references": {
+                "cvename": [
+                    "CVE-2026-85561",
+                    "CVE-2026-85562",
+                    "CVE-2026-85563",
+                    "CVE-2026-85564",
+                    "CVE-2026-85565",
+                    "CVE-2026-85566",
+                    "CVE-2026-85567",
+                    "CVE-2026-123755",
+                    "CVE-2026-123756"
+                ]
+            },
+            "vid": "dff8fa28-e9eb-11f1-a071-a0369ff35ee6"
+        },
+        "details": "PowerDNS Security Advisory 2026-15 reports for DNSdist:\n\n> Affects: PowerDNS DNSdist up to and including 2.1.3 and 2.0.11.\\\n> Not affected: PowerDNS DNSdist 2.1.4, 2.0.12.\n>\n> - CVE-2026-85561: Wrong remote DoH client IP passed to\n>   proxy-protocol-enabled backend (Low)\n> - CVE-2026-85562: Duplicate X-Forwarded-For DNS over HTTPS headers are\n>   not properly handled (Medium)\n> - CVE-2026-85563: HTTP body should not be processed on DNS over HTTPS\n>   GET queries (Low)\n> - CVE-2026-85564: Finished QUIC streams should not linger around (Low)\n> - CVE-2026-85565: Denial of service via oversized DoH query (Low)\n> - CVE-2026-85566: EDNS option or DNS record smuggling (Medium)\n> - CVE-2026-85567: Empty API key should disable the API (Low)\n> - CVE-2026-123755: Crafted zone transfer can freeze an outgoing TCP\n>   connection (Low)\n> - CVE-2026-123756: Insufficient input validation of internal webserver\n>   (Low)\n",
+        "id": "FreeBSD-2026-0694",
+        "modified": "2026-11-28T00:00:00Z",
+        "published": "2026-11-28T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://dnsdist.org/security-advisories/powerdns-advisory-for-dnsdist-2026-15.html"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-85561"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-85562"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-85563"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-85564"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-85565"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-85566"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-85567"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123755"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123756"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://nvd.nist.gov/vuln/detail/cve-2026-85561"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://nvd.nist.gov/vuln/detail/cve-2026-85562"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://nvd.nist.gov/vuln/detail/cve-2026-85563"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://nvd.nist.gov/vuln/detail/cve-2026-85564"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://nvd.nist.gov/vuln/detail/cve-2026-85565"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://nvd.nist.gov/vuln/detail/cve-2026-85566"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://nvd.nist.gov/vuln/detail/cve-2026-85567"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://nvd.nist.gov/vuln/detail/cve-2026-123755"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://nvd.nist.gov/vuln/detail/cve-2026-123756"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "DNSdist -- multiple vulnerabilities"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "librelp"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "1.2.18"
+                            },
+                            {
+                                "fixed": "1.14.0"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://github.com/rsyslog/librelp/security/advisories/GHSA-28c2-q5pf-2qm3"
+            ],
+            "discovery": "2026-11-26T00:00:00Z",
+            "references": {
+                "cvename": [
+                    "CVE-2026-132888"
+                ]
+            },
+            "vid": "2090e695-eb15-11f1-9e78-04421a04139e"
+        },
+        "details": "The librelp project reports:\n\n> When librelp is built with GnuTLS and a RELP connection uses TLS with\n> the authentication mode `certvalid`, the peer certificate is not\n> validated at all. Any certificate is accepted, including self-signed\n> certificates and certificates from an unrelated CA. On a RELP server\n> (e.g. rsyslog `imrelp`) any host that can reach the listener can\n> inject log messages that appear to come from a trusted sender. On a\n> RELP client (e.g. rsyslog `omrelp`) an attacker who can intercept the\n> connection can pose as the log server and receive the forwarded logs.\n>\n> Configurations using the `fingerprint` or `name` authentication modes,\n> no TLS, or the OpenSSL driver are not affected.\n",
+        "id": "FreeBSD-2026-0693",
+        "modified": "2026-11-28T00:00:00Z",
+        "published": "2026-11-28T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://github.com/rsyslog/librelp/security/advisories/GHSA-28c2-q5pf-2qm3"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132888"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/rsyslog/librelp/releases/tag/v1.14.0"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "librelp -- GnuTLS \"certvalid\" authentication mode accepts any certificate"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "stalwart"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.2.1"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://github.com/stalwartlabs/stalwart/blob/v1.2.1/CHANGELOG.md"
+            ],
+            "discovery": "2026-11-25T00:00:00Z",
+            "vid": "495b04ca-e96e-11f1-9ff2-6ab7a97fec4b"
+        },
+        "details": "Stalwart Labs reports:\n\n> - Mailbox names and other strings containing CR or LF are sent as\n>   literals, so a shared mailbox name can no longer inject response\n>   lines into another user\\'s session.\n> - `x:AppPassword/set` and `x:ApiKey/set` only update or delete\n>   credentials of their own type, so an app password or API key can no\n>   longer change the account password or remove its TOTP.\n> - S/MIME key harvesting limits the nesting of the signed content, so a\n>   crafted signed message can no longer crash the server with a stack\n>   overflow.\n> - `Mailbox/set` requires the share right for pointer patches into\n>   `shareWith`, so a sharee without `mayShare` can no longer change a\n>   mailbox\\'s permissions.\n",
+        "id": "FreeBSD-2026-0692",
+        "modified": "2026-11-26T00:00:00Z",
+        "published": "2026-11-26T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://github.com/stalwartlabs/stalwart/blob/v1.2.1/CHANGELOG.md"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "Stalwart -- multiple vulnerabilities"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "weechat"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "4.10.5"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://github.com/weechat/weechat/releases/tag/v4.10.5"
+            ],
+            "discovery": "2026-11-26T00:00:00Z",
+            "vid": "f031c396-ea45-11f1-b58b-8447094a420f"
+        },
+        "details": "The WeeChat project reports:\n\n> core: fix decoding of incomplete WeeChat color codes in functions\n> string_remove_color and string_color_code_size, which could remove the\n> sender of an IRC message received with a crafted message tag\n>\n> xfer: open the socket of a passive file receive (reverse DCC) only\n> when the transfer is accepted, to prevent a remote peer from\n> exhausting file descriptors with many DCC offers\n",
+        "id": "FreeBSD-2026-0691",
+        "modified": "2026-11-27T00:00:00Z",
+        "published": "2026-11-27T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://github.com/weechat/weechat/releases/tag/v4.10.5"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "WeeChat -- Multiple vulnerabilities"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "p5-CGI-PSGI"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "0.16"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://metacpan.org/dist/CGI-PSGI/changes"
+            ],
+            "discovery": "2026-11-04T00:00:00Z",
+            "references": {
+                "cvename": [
+                    "CVE-2026-120637",
+                    "CVE-2026-120638",
+                    "CVE-2026-120639",
+                    "CVE-2026-120647"
+                ]
+            },
+            "vid": "a22c60b3-e987-11f1-97dc-40b034429ecf"
+        },
+        "details": "CGI-PSGI project reports:\n\n> Multiple vulnerabilities:\n>\n> - Never read the process\\'s \\@ARGV as request parameters\n>   (CVE-2026-120637 on CGI.pm \\< 5.02, and envs with no REQUEST_METHOD)\n> - header and redirect values are no longer HTML unescaped, which\n>   allowed header injection via (CVE-2026-120639) and open redirects\n>   via /&#47evil.example/ (CVE-2026-120638)\n> - quotes and backslashes in the -attachment filename are escaped\n>   (CVE-2026-120647)\n",
+        "id": "FreeBSD-2026-0690",
+        "modified": "2026-11-26T00:00:00Z",
+        "published": "2026-11-26T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://metacpan.org/dist/CGI-PSGI/changes"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120637"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120638"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120639"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120647"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://nvd.nist.gov/vuln/detail/cve-2026-120637"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://nvd.nist.gov/vuln/detail/cve-2026-120638"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://nvd.nist.gov/vuln/detail/cve-2026-120639"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://nvd.nist.gov/vuln/detail/cve-2026-120647"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "p5-CGI-PSGI -- multiple vulnerabilities"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "mysql2610-client"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "26.10.0.1"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "mysql2610-server"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "26.10.0.1"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "mysql84-client"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "8.4.13.1"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "mysql84-server"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "8.4.13.1"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "mysql97-client"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "9.7.4.1"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "mysql97-server"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "9.7.4.1"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "mysql-shell"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "26.10.0.1"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://www.oracle.com/security-alerts/cspunov2026.html"
+            ],
+            "discovery": "2026-11-24T00:00:00Z",
+            "references": {
+                "cvename": [
+                    "CVE-2026-114949",
+                    "CVE-2026-114950",
+                    "CVE-2026-114951",
+                    "CVE-2026-114952",
+                    "CVE-2026-114953",
+                    "CVE-2026-115557",
+                    "CVE-2026-127428"
+                ]
+            },
+            "vid": "a454f42d-e904-11f1-9b74-3497f65b111b"
+        },
+        "details": "Oracle reports:\n\n> This Critical Security Patch Update contains 655 new security patches\n> across the product families listed below.\n>\n> MySQL Server, versions 8.4.0-8.4.13, 9.7.0-9.7.4, 26.10; MySQL Shell,\n> version 26.10.0.\n\nSix of the server issues apply to these ports, in the client programs,\nthe optimizer, the logging code, the GIS code and replication. The most\nsevere, in the client programs, scores 9.1 and can be exploited over a\nnetwork without authentication. The shell issue, in the Python core\nclient, scores 9.8 and is likewise remotely exploitable without\nauthentication; the 9.7 shell series has been discontinued upstream and\nreceives no fix, so the port moves to the current series.\n\nA seventh server issue in the advisory concerns the curl library bundled\nin the Oracle tarball. These ports build against the system curl and are\nnot affected by it.\n",
+        "id": "FreeBSD-2026-0689",
+        "modified": "2026-11-25T00:00:00Z",
+        "published": "2026-11-25T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://www.oracle.com/security-alerts/cspunov2026.html"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-114949"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-114950"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-114951"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-114952"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-114953"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-115557"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-127428"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "MySQL -- multiple vulnerabilities"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "gitlab-ce"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "19.6.0"
+                            },
+                            {
+                                "fixed": "19.6.2"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    },
+                    {
+                        "events": [
+                            {
+                                "introduced": "19.5.0"
+                            },
+                            {
+                                "fixed": "19.5.9"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    },
+                    {
+                        "events": [
+                            {
+                                "introduced": "11.7.0"
+                            },
+                            {
+                                "fixed": "19.4.11"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "gitlab-ee"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "19.6.0"
+                            },
+                            {
+                                "fixed": "19.6.2"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    },
+                    {
+                        "events": [
+                            {
+                                "introduced": "19.5.0"
+                            },
+                            {
+                                "fixed": "19.5.9"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    },
+                    {
+                        "events": [
+                            {
+                                "introduced": "11.7.0"
+                            },
+                            {
+                                "fixed": "19.4.11"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released/?nav=19.6.2"
+            ],
+            "discovery": "2026-11-25T00:00:00Z",
+            "references": {
+                "cvename": [
+                    "CVE-2026-119452",
+                    "CVE-2026-132156",
+                    "CVE-2026-132822",
+                    "CVE-2026-81336",
+                    "CVE-2026-131867",
+                    "CVE-2026-135221",
+                    "CVE-2026-17194",
+                    "CVE-2026-132102",
+                    "CVE-2026-16744",
+                    "CVE-2026-107633",
+                    "CVE-2026-132794",
+                    "CVE-2026-129982",
+                    "CVE-2026-135636"
+                ]
+            },
+            "vid": "aec2b759-e98b-11f1-b3a2-2cf05da270f3"
+        },
+        "details": "Gitlab reports:\n\n> Exposure of Sensitive Information issue in dependency proxy\n> authentication impacts GitLab CE/EE\n>\n> Improper Validation of Specified Quantity in Input issue in on-call\n> rotation length API impacts GitLab EE\n>\n> Allocation of Resources Without Limits or Throttling issue in Sentry\n> error tracking client impacts GitLab CE/EE\n>\n> Improper Neutralization of Special Elements issue in Service Desk\n> quick action redaction impacts GitLab CE/EE\n>\n> Exposure of Sensitive Information issue in Work Item REST API CI job\n> token scope validation impacts GitLab CE/EE\n>\n> Server-Side Request Forgery issue in MCP server OAuth token endpoint\n> handler impacts GitLab EE\n>\n> Use of Weak Hash issue in merge request approval reset mechanism\n> impacts GitLab CE/EE\n>\n> Inefficient Regular Expression Complexity issue in dependency proxy\n> route matching middleware impacts GitLab CE/EE\n>\n> Server-Side Request Forgery issue in cluster agent URL configuration\n> validator impacts GitLab EE\n>\n> Incorrect Authorization issue in merge request approval policy\n> enforcement impacts GitLab EE\n>\n> Incorrect Authorization issue in work items API impacts GitLab CE/EE\n>\n> Incorrect Authorization issue in batch suggestion apply API impacts\n> GitLab CE/EE\n>\n> Server-Side Request Forgery (SSRF) issue in remote Git endpoint\n> validation impacts GitLab CE/EE\n",
+        "id": "FreeBSD-2026-0688",
+        "modified": "2026-11-26T00:00:00Z",
+        "published": "2026-11-26T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released/?nav=19.6.2"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-119452"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132156"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132822"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81336"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-131867"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-135221"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-17194"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132102"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-16744"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-107633"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132794"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-129982"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-135636"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "Gitlab -- Vulnerabilities"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "prosody"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "13.0.8"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://prosody.im/security/advisory_2026_8112eaa9/"
+            ],
+            "discovery": "2026-11-25T00:00:00Z",
+            "vid": "d6298f47-e90c-11f1-90f4-589cfc0dc9a2"
+        },
+        "details": "The Prosody team reports:\n\n> - Cross-host confusion in stanza processing.\n> - Stream reset did not discard all pending data.\n> - Invitation reuse.\n> - Invitation username restrictions not enforced.\n> - Password-protected MUC exposure.\n> - Non-moderators may modify state and cause occupants to be kicked\n>   from MUCs.\n> - Insufficient filtering of muc-user namespace in MUC.\n> - Mixed-case HTTPS scheme results in unencrypted HTTP request.\n> - mod_http_file_share header injection\n> - Doubled responses to certain HTTP requests.\n> - Insufficient validation of archive query limits.\n> - Server-to-Server Policy Bypass.\n> - mod_auth_ldap does not reject empty password.\n> - OAuth role not applied via SASL authentication.\n> - Potential storage policy bypass.\n> - PEP broadcasts include explicit subscriptions after roster removal.\n> - MUC mediated invites and declines relay arbitrary message children.\n> - Memory Exhaustion via Aborted HTTP Requests.\n> - mod_http_file_share unrestricted upload size.\n> - Stanza child elements limit bypass.\n> - Completed stanzas bypass byte-size limit when they fit in a single\n>   feed.\n> - mod_bosh and mod_component don't apply child element limit.\n",
+        "id": "FreeBSD-2026-0687",
+        "modified": "2026-11-25T00:00:00Z",
+        "published": "2026-11-25T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://prosody.im/security/advisory_2026_8112eaa9/"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "Prosody XMPP server advisory 2026-11-25"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py310-pymysql"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.2.4"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py311-pymysql"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.2.4"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py312-pymysql"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.2.4"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py313-pymysql"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.2.4"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py313t-pymysql"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.2.4"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py314-pymysql"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.2.4"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py314t-pymysql"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.2.4"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://github.com/PyMySQL/PyMySQL/blob/main/CHANGELOG.md#v124-security-fix"
+            ],
+            "discovery": "2026-11-09T00:00:00Z",
+            "vid": "aa7e7798-a716-4e2f-807d-019f9c61af91"
+        },
+        "details": "The PyMySQL project reports:\n\n> Fixed a SQL injection vulnerability caused by incorrect escaping of\n> string values inside `tuple`, `list`, `set`, or `frozenset` query\n> parameters when the `NO_BACKSLASH_ESCAPES` SQL mode is enabled.\n",
+        "id": "FreeBSD-2026-0686",
+        "modified": "2026-11-25T00:00:00Z",
+        "published": "2026-11-25T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://github.com/PyMySQL/PyMySQL/blob/main/CHANGELOG.md#v124-security-fix"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "PyMySQL -- SQL injection via sequence parameters with NO_BACKSLASH_ESCAPES"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "freenginx"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.30.3"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://freenginx.org/en/CHANGES-1.30"
+            ],
+            "discovery": "2026-11-24T00:00:00Z",
+            "references": {
+                "cvename": [
+                    "CVE-2026-113425",
+                    "CVE-2026-121810",
+                    "CVE-2026-123007",
+                    "CVE-2026-123633"
+                ]
+            },
+            "vid": "5734413b-e8a5-11f1-9b74-3497f65b111b"
+        },
+        "details": "The freenginx project reports:\n\n> a flow control window overflow might cause memory corruption in a\n> worker process when using HTTP/2, potentially resulting in arbitrary\n> code execution (CVE-2026-123007).\n>\n> use-after-free might occur when using HTTP/2, potentially resulting in\n> arbitrary code execution (CVE-2026-123633).\n>\n> use-after-free might occur when using HTTP/3, potentially resulting in\n> arbitrary code execution (CVE-2026-121810).\n>\n> use-after-free might occur when using the mail proxy module,\n> potentially resulting in arbitrary code execution (CVE-2026-113425).\n",
+        "id": "FreeBSD-2026-0685",
+        "modified": "2026-11-25T00:00:00Z",
+        "published": "2026-11-25T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://freenginx.org/en/CHANGES-1.30"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-113425"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-121810"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123007"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123633"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "freenginx -- multiple vulnerabilities"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "openresty"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.31.9.1"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://openresty.org/en/changelog-1031009.html"
+            ],
+            "discovery": "2026-11-23T00:00:00Z",
+            "references": {
+                "cvename": [
+                    "CVE-2026-113425",
+                    "CVE-2026-118899",
+                    "CVE-2026-120967",
+                    "CVE-2026-120993",
+                    "CVE-2026-121810",
+                    "CVE-2026-123007",
+                    "CVE-2026-123633",
+                    "CVE-2026-123634",
+                    "CVE-2026-123640",
+                    "CVE-2026-125283"
+                ]
+            },
+            "vid": "573460ab-e8a5-11f1-9b74-3497f65b111b"
+        },
+        "details": "The OpenResty developers report:\n\n> The nginx core was upgraded from nginx 1.31.8 to 1.31.9, which\n> incorporates 10 CVE fixes: a buffer overflow involving try_files and\n> alias (CVE-2026-125283), a flow control window overflow and a\n> use-after-free when using HTTP/2 (CVE-2026-123007, CVE-2026-123633), a\n> use-after-free when using HTTP/3 (CVE-2026-121810), a use-after-free\n> in the resolver (CVE-2026-123634), a use-after-free in the mail proxy\n> server (CVE-2026-113425), client SSL certificate verification\n> performed using the configuration of the default server in the stream\n> module (CVE-2026-120967), a segmentation fault with PROXY protocol\n> version 2 and dynamic SSL certificate loading (CVE-2026-120993),\n> malformed ClientHello messages interpreted differently by the\n> ngx_stream_ssl_preread_module (CVE-2026-123640), and an endless loop\n> while reading the request body over SSL (CVE-2026-118899).\n",
+        "id": "FreeBSD-2026-0684",
+        "modified": "2026-11-25T00:00:00Z",
+        "published": "2026-11-25T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://openresty.org/en/changelog-1031009.html"
+            },
+            {
+                "type": "WEB",
+                "url": "https://nginx.org/en/security_advisories.html"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-113425"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-118899"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120967"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120993"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-121810"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123007"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123633"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123634"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123640"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-125283"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "OpenResty -- multiple vulnerabilities in the bundled nginx core"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "erlang"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "28.5.0.9,4"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "erlang-runtime27"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "27.3.4.20"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "erlang-runtime28"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "28.5.0.9"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "erlang-runtime29"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "29.1.3"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://github.com/erlang/otp/security/advisories"
+            ],
+            "discovery": "2026-11-24T00:00:00Z",
+            "references": {
+                "cvename": [
+                    "CVE-2026-115747",
+                    "CVE-2026-116225",
+                    "CVE-2026-116293",
+                    "CVE-2026-116295",
+                    "CVE-2026-116382",
+                    "CVE-2026-117642",
+                    "CVE-2026-119443",
+                    "CVE-2026-120961"
+                ]
+            },
+            "vid": "2014ba8f-e818-11f1-ae3c-4c526214c986"
+        },
+        "details": "The Erlang/OTP project reports:\n\n> OTP 29.1.3, 28.5.0.9 and 27.3.4.20 fix the following issues:\n>\n> - CVE-2026-116293: binary_to_term of a reference encoded with\n>   NEW_REFERENCE_EXT or NEWER_REFERENCE_EXT and a zero length field\n>   could abort the VM, or return data read past the end of the input\n>   buffer.\n> - CVE-2026-117642: binary_to_term of incorrectly encoded funs\n>   (NEW_FUN_EXT, EXPORT_EXT) could exhaust the runtime stack and abort\n>   the VM.\n> - CVE-2026-120961: binary_to_term of an old FLOAT_EXT without a\n>   terminating zero byte could overrun the heap and abort the VM.\n> - CVE-2026-115747: the AArch64 JIT misused a CPU register in some\n>   chained comparisons, so crafted input (for example an oversized\n>   numeric character reference passed to xmerl_sax_parser) could crash\n>   the runtime system. x86-64 and interpreter builds are not affected.\n> - CVE-2026-116382: an inets httpd server serving ESI scripts created a\n>   new atom from the name of each client request header, so an\n>   unauthenticated client could grow the atom table until the VM\n>   aborted.\n> - CVE-2026-116295: httpc did not neutralize CR, LF or NUL characters\n>   in request header names and values, allowing header injection and\n>   request splitting when header data comes from an untrusted source.\n> - CVE-2026-116225: the snmp BER decoder did not bound the length of\n>   OBJECT IDENTIFIER sub-identifiers, so an unauthenticated attacker\n>   could keep the agent or manager busy with quadratic decoding time.\n> - CVE-2026-119443: xmerl_scan fetched and parsed the external DTD\n>   named by an untrusted document by default, so a document pointing at\n>   a file such as /dev/zero could exhaust memory. External DTDs are no\n>   longer fetched unless the new fetch_external_DTD option is set.\n",
+        "id": "FreeBSD-2026-0683",
+        "modified": "2026-11-24T00:00:00Z",
+        "published": "2026-11-24T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://github.com/erlang/otp/security/advisories"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-115747"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116225"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116293"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116295"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116382"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-117642"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-119443"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120961"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/erlang/otp/security/advisories/GHSA-6qhv-446c-985v"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/erlang/otp/security/advisories/GHSA-8575-6vgw-5v3c"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/erlang/otp/security/advisories/GHSA-r7pf-rpq8-5pf4"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/erlang/otp/security/advisories/GHSA-7fjc-wcvc-vp96"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/erlang/otp/security/advisories/GHSA-84cc-vh37-jqpf"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/erlang/otp/security/advisories/GHSA-9p2q-5p4x-rhpq"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/erlang/otp/security/advisories/GHSA-j6vp-frc3-9g33"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/erlang/otp/releases/tag/OTP-29.1.3"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/erlang/otp/releases/tag/OTP-28.5.0.9"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/erlang/otp/releases/tag/OTP-27.3.4.20"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "Erlang/OTP -- multiple vulnerabilities in erts, inets, snmp and xmerl"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "erlang"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "28.5.0.9,4"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "erlang-runtime27"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "27.3.4.14"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "erlang-runtime28"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "28.5.0.9"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "erlang-runtime29"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "29.0.3"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://github.com/erlang/otp/security/advisories/GHSA-7mff-v332-665j"
+            ],
+            "discovery": "2026-11-24T00:00:00Z",
+            "references": {
+                "cvename": [
+                    "CVE-2026-124286"
+                ]
+            },
+            "vid": "2014dc89-e818-11f1-ae3c-4c526214c986"
+        },
+        "details": "https://github.com/erlang/otp/security/advisories/GHSA-7mff-v332-665j\nreports:\n\n> An Erlang/OTP TLS client configured with full server authentication\n> completes a TLS 1.2 handshake, for example for an ECDHE_RSA cipher\n> suite, when a malicious server sends no Certificate message and an\n> unsigned ServerKeyExchange. An attacker in a man-in-the-middle\n> position can therefore impersonate any TLS server to an affected\n> client, and read and modify all traffic, even when the client is\n> configured for full server authentication. TLS 1.3 connections and\n> servers are not affected.\n\nThe hardening that fixes this went into OTP 29.0.3 and 27.3.4.14 but was\nmissed on the OTP 28 track until 28.5.0.9.\n",
+        "id": "FreeBSD-2026-0682",
+        "modified": "2026-11-24T00:00:00Z",
+        "published": "2026-11-24T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://github.com/erlang/otp/security/advisories/GHSA-7mff-v332-665j"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-124286"
+            },
+            {
+                "type": "WEB",
+                "url": "https://github.com/erlang/otp/releases/tag/OTP-28.5.0.9"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "Erlang/OTP -- TLS 1.2 client completes handshake without a server certificate"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "zstd"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "1.5.1"
+                            },
+                            {
+                                "last_affected": "1.5.7_2"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "discovery": "2026-11-23T00:00:00Z",
+            "references": {
+                "cvename": [
+                    "CVE-2026-124851"
+                ]
+            },
+            "vid": "99846c9e-e81a-11f1-b58b-8447094a420f"
+        },
+        "details": "CVE-2026-124851: An information disclosure vulnerability in Zstandard\nversions 1.5.1 through 1.5.7 allows specially crafted compressed data to\nexpose the contents of an internal buffer through decompressed output.\nThe buffer is 64 KiB in the default configuration and may contain\nuninitialized memory or literals from earlier decompressions performed\nusing the same decompression context. An attacker who can submit\ncompressed data and observe the resulting output can recover the\nbuffer\\'s contents.\n",
+        "id": "FreeBSD-2026-0681",
+        "modified": "2026-11-24T00:00:00Z",
+        "published": "2026-11-24T00:00:00Z",
+        "references": [
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-124851"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124851"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "zstd -- Information disclosure vulnerability"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "openssl"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "3.5.10,1"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "openssl30"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "3.0.24"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "openssl36"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "3.6.6"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "openssl40"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "4.0.4"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "openssl41"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "4.1.1"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://openssl-library.org/news/secadv/20261124.txt"
+            ],
+            "discovery": "2026-11-24T00:00:00Z",
+            "references": {
+                "cvename": [
+                    "CVE-2026-84786",
+                    "CVE-2026-107494",
+                    "CVE-2026-121482",
+                    "CVE-2026-84785"
+                ]
+            },
+            "vid": "8ece53f2-e818-11f1-b58b-8447094a420f"
+        },
+        "details": "SO-AND-SO reports:\n\n> - Possible NULL Dereference in Non-SMTP DANE Clients (CVE-2026-84786)\n>   (low)\n> - Unbounded QUIC RETIRE_CONNECTION_ID Frame Sending Queue\n>   (CVE-2026-107494) (low)\n> - Relative CRL Distribution Point Names Rebuilt per CRL in X.509\n>   Verification (CVE-2026-121482) (low)\n> - Unbounded Out-of-Order Fragment Reassembly in QUIC Streams\n>   (CVE-2026-84785) (low)\n",
+        "id": "FreeBSD-2026-0680",
+        "modified": "2026-11-24T00:00:00Z",
+        "published": "2026-11-24T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://openssl-library.org/news/secadv/20261124.txt"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-84786"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-107494"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-121482"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-84785"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "OpenSSL -- Multiple vulnerabilities"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py311-py7zr"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.1.4"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py312-py7zr"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.1.4"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py313-py7zr"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.1.4"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py313t-py7zr"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.1.4"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py314-py7zr"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.1.4"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py314t-py7zr"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.1.4"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "py315-py7zr"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.1.4"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://py7zr.readthedocs.io/en/v1.1.4/Changelog.html"
+            ],
+            "discovery": "2026-10-13T00:00:00Z",
+            "references": {
+                "cvename": [
+                    "CVE-2026-23879",
+                    "CVE-2026-55206",
+                    "CVE-2026-55195"
+                ]
+            },
+            "vid": "8c970d0a-e7ef-11f1-b097-3c7c3fba4204"
+        },
+        "details": "Py7zr Project reports:\n\n> - CVE-2026-23879: Arbitrary File Write Vulnerability in py7zr (high\n>   severity).\n> - CVE-2026-55206: O(n\\^2) algorithmic complexity DoS in\n>   PackInfo.\\_read() in py7zr.\n> - CVE-2026-55195: Decompression bomb (zip bomb) denial of service via\n>   unchecked extraction size.\n",
+        "id": "FreeBSD-2026-0679",
+        "modified": "2026-11-24T00:00:00Z",
+        "published": "2026-11-24T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://py7zr.readthedocs.io/en/v1.1.4/Changelog.html"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-23879"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-55206"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-55195"
+            },
+            {
+                "type": "WEB",
+                "url": "https://www.cve.org/CVERecord?id=CVE-2026-23879"
+            },
+            {
+                "type": "WEB",
+                "url": "https://www.cve.org/CVERecord?id=CVE-2026-55206"
+            },
+            {
+                "type": "WEB",
+                "url": "https://www.cve.org/CVERecord?id=CVE-2026-55195"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "py-py7zr -- multiple vulnerabilities"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "ap24-mod_perl"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "2.0.14,3"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://lists.apache.org/thread.html/rlkm5t9fd8z81w9o4c4srn6mx3tsg3w9"
+            ],
+            "discovery": "2026-11-23T00:00:00Z",
+            "references": {
+                "cvename": [
+                    "CVE-2026-116799",
+                    "CVE-2026-116772",
+                    "CVE-2026-116043",
+                    "CVE-2026-116032",
+                    "CVE-2026-116005"
+                ]
+            },
+            "vid": "17f4929d-e7e8-11f1-b58b-8447094a420f"
+        },
+        "details": "The Apache mod_perl project reports:\n\n> - CVE-2026-116799: Apache Perl: OOB read\n> - CVE-2026-116772: Apache Perl: OOB read\n> - CVE-2026-116043: Apache Perl: NULL-pointer dereference\n> - CVE-2026-116032: Apache Perl: Stack buffer overflow\n> - CVE-2026-116005: Apache Perl: Fixed-size stack buffer overflow\n",
+        "id": "FreeBSD-2026-0678",
+        "modified": "2026-11-24T00:00:00Z",
+        "published": "2026-11-24T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://lists.apache.org/thread.html/rlkm5t9fd8z81w9o4c4srn6mx3tsg3w9"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116799"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116772"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116043"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116032"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116005"
+            },
+            {
+                "type": "WEB",
+                "url": "https://lists.apache.org/thread.html/3dwhhrhb2dgf0cv04kohkxbwrzdv7xf5"
+            },
+            {
+                "type": "WEB",
+                "url": "https://lists.apache.org/thread.html/vxwygm9hzt1hodz7pt73lvbmrwxl16z7"
+            },
+            {
+                "type": "WEB",
+                "url": "https://lists.apache.org/thread.html/zkbvtt0y3tz04qhrbdhdvn4jttptxsvj"
+            },
+            {
+                "type": "WEB",
+                "url": "https://lists.apache.org/thread.html/r4z6cylvypbv2tc4ty4h964poyfj14g8"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "mod_perl -- Multiple vulnerabilities"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "nginx"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.30.8,3"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "nginx-full"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.30.8,3"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "nginx-lite"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.30.8,3"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "nginx-naxsi"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.30.8,3"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "nginx-devel"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.31.10"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "freenginx"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.30.2_14"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            },
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
+                    "name": "openresty"
+                },
+                "ranges": [
+                    {
+                        "events": [
+                            {
+                                "introduced": "0"
+                            },
+                            {
+                                "fixed": "1.31.9.1"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    }
+                ]
+            }
+        ],
+        "database_specific": {
+            "cite": [
+                "https://nginx.org/en/security_advisories.html"
+            ],
+            "discovery": "2026-11-23T00:00:00Z",
+            "references": {
+                "cvename": [
+                    "CVE-2026-132779"
+                ]
+            },
+            "vid": "cee7773d-e7dd-11f1-9b74-3497f65b111b"
+        },
+        "details": "The nginx developers report:\n\n> When using the \\\"ssl_early_data\\\" directive, a client might cause\n> excessive CPU usage (CVE-2026-132779).\n\nfreenginx and OpenResty share the affected code; the ports carry the\nfix.\n",
+        "id": "FreeBSD-2026-0677",
+        "modified": "2026-11-24T00:00:00Z",
+        "published": "2026-11-24T00:00:00Z",
+        "references": [
+            {
+                "type": "REPORT",
+                "url": "https://nginx.org/en/security_advisories.html"
+            },
+            {
+                "type": "ADVISORY",
+                "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132779"
+            }
+        ],
+        "schema_version": "1.7.0",
+        "summary": "nginx -- excessive CPU usage with TLS 1.3 early data"
+    },
+    {
+        "affected": [
+            {
+                "package": {
+                    "ecosystem": "FreeBSD:ports",
                     "name": "openexr"
                 },
                 "ranges": [
@@ -21883,6 +25024,17 @@
                                 "introduced": "0"
                             },
                             {
+                                "fixed": "5.3.12"
+                            }
+                        ],
+                        "type": "ECOSYSTEM"
+                    },
+                    {
+                        "events": [
+                            {
+                                "introduced": "5.4.0"
+                            },
+                            {
                                 "fixed": "5.4.8"
                             }
                         ],
@@ -21895,7 +25047,7 @@
             "cite": [
                 "https://doc.powerdns.com/recursor/security-advisories/powerdns-advisory-2026-12.html"
             ],
-            "discovery": "2026-10-21T00:00:00Z",
+            "discovery": "2026-07-10T00:00:00Z",
             "references": {
                 "cvename": [
                     "CVE-2026-73206",
@@ -21911,7 +25063,7 @@
         },
         "details": "PowerDNS reports:\n\n> - CVE-2026-73206: A crafted DNS packet can cause a denial of service\n>   decompressing the DNS names in the packet\n> - CVE-2026-73205: A malicious client can cause too many TCP\n>   connections in TIME_WAIT state\n> - CVE-2026-85555: DNSSEC validation bypass and cache poisoning in\n>   PowerDNS Recursor via out-of-band NS resolution\n> - CVE-2026-85556: Missing OPT RR owner-name validation bypasses ECS\n>   hardening\n> - CVE-2026-85557: Single web client not doing TLS handshake\n>   monopolizes web access\n> - CVE-2026-85558: Recursor retains closed TCP client addresses until\n>   process exit\n> - CVE-2026-85559: Out-of-bounds read in Recursor findScopeZero\n",
         "id": "FreeBSD-2026-0538",
-        "modified": "2026-10-21T00:00:00Z",
+        "modified": "2026-11-28T00:00:00Z",
         "published": "2026-10-21T00:00:00Z",
         "references": [
             {

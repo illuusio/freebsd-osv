@@ -12,6 +12,17 @@
                             "introduced": "0"
                         },
                         {
+                            "fixed": "5.3.12"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "5.4.0"
+                        },
+                        {
                             "fixed": "5.4.8"
                         }
                     ],
@@ -24,7 +35,7 @@
         "cite": [
             "https://doc.powerdns.com/recursor/security-advisories/powerdns-advisory-2026-12.html"
         ],
-        "discovery": "2026-10-21T00:00:00Z",
+        "discovery": "2026-07-10T00:00:00Z",
         "references": {
             "cvename": [
                 "CVE-2026-73206",
@@ -40,7 +51,7 @@
     },
     "details": "PowerDNS reports:\n\n> - CVE-2026-73206: A crafted DNS packet can cause a denial of service\n>   decompressing the DNS names in the packet\n> - CVE-2026-73205: A malicious client can cause too many TCP\n>   connections in TIME_WAIT state\n> - CVE-2026-85555: DNSSEC validation bypass and cache poisoning in\n>   PowerDNS Recursor via out-of-band NS resolution\n> - CVE-2026-85556: Missing OPT RR owner-name validation bypasses ECS\n>   hardening\n> - CVE-2026-85557: Single web client not doing TLS handshake\n>   monopolizes web access\n> - CVE-2026-85558: Recursor retains closed TCP client addresses until\n>   process exit\n> - CVE-2026-85559: Out-of-bounds read in Recursor findScopeZero\n",
     "id": "FreeBSD-2026-0538",
-    "modified": "2026-10-21T00:00:00Z",
+    "modified": "2026-11-28T00:00:00Z",
     "published": "2026-10-21T00:00:00Z",
     "references": [
         {

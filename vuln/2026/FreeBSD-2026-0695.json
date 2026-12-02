@@ -1,0 +1,158 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "powerdns"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "4.9.19"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "5.0.0"
+                        },
+                        {
+                            "fixed": "5.0.9"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "5.1.0"
+                        },
+                        {
+                            "fixed": "5.1.6"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://doc.powerdns.com/authoritative/security-advisories/powerdns-advisory-2026-14.html"
+        ],
+        "discovery": "2026-04-11T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-123756",
+                "CVE-2026-123757",
+                "CVE-2026-123758",
+                "CVE-2026-123759",
+                "CVE-2026-123760",
+                "CVE-2026-123761",
+                "CVE-2026-123762",
+                "CVE-2026-123764",
+                "CVE-2026-124727",
+                "CVE-2026-124728"
+            ]
+        },
+        "vid": "2591b0d4-e9f1-11f1-a071-a0369ff35ee6"
+    },
+    "details": "PowerDNS reports (Security Advisory 2026-14):\n\n> Fixed in PowerDNS Authoritative Server 4.9.19, 5.0.9 and 5.1.6 (5.1.6\n> was not released publicly; 5.1.7 is identical).\n>\n> - CVE-2026-123756: Insufficient input validation of internal webserver\n>   (Low). Affects up to and including 4.9.18, 5.0.8 and 5.1.5.\n> - CVE-2026-123757: Incomplete domain name sanitization during Bind\n>   autosecondary zone transfer (Low). Affects up to and including\n>   4.9.18, 5.0.8 and 5.1.5.\n> - CVE-2026-123758: Race condition in forward notification handling\n>   (High). Affects up to and including 4.9.18, 5.0.8 and 5.1.5.\n> - CVE-2026-123759: Catalog zones incorrectly accept the root zone as a\n>   member (High). Affects 4.7.0 up to and including 4.9.18, 5.0.8 and\n>   5.1.5.\n> - CVE-2026-123760: Logic flaw in LMDB backend can lead to an\n>   unresponsive server (High). Affects 5.1.0 to 5.1.5.\n> - CVE-2026-123761: Multiple defects in Views processing (High).\n>   Affects 5.x up to and including 5.0.8 and 5.1.5.\n> - CVE-2026-123762: Catalog zone update operation may misbehave in\n>   multi-backend configurations (High). Affects 4.7.0 up to and\n>   including 4.9.18, 5.0.8 and 5.1.5.\n> - CVE-2026-123764: Injection vulnerabilities in Bind backend (High).\n>   Affects up to and including 4.9.18, 5.0.8 and 5.1.5.\n> - CVE-2026-124727: AXFR of obsolete record types can corrupt zones in\n>   the Bind backend (Medium). Affects up to and including 4.9.18, 5.0.8\n>   and 5.1.5.\n> - CVE-2026-124728: TSIG operation logic flaws (High). Affects up to\n>   and including 4.9.18, 5.0.8 and 5.1.5.\n",
+    "id": "FreeBSD-2026-0695",
+    "modified": "2026-11-28T00:00:00Z",
+    "published": "2026-11-28T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://doc.powerdns.com/authoritative/security-advisories/powerdns-advisory-2026-14.html"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123756"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123757"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123758"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123759"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123760"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123761"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123762"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123764"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-124727"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-124728"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-123756"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-123757"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-123758"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-123759"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-123760"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-123761"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-123762"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-123764"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-124727"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-124728"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "PowerDNS Authoritative Server -- multiple vulnerabilities"
+}
