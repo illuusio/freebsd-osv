@@ -1,0 +1,73 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:kernel",
+                "name": "FreeBSD-kernel"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "15.1"
+                        },
+                        {
+                            "fixed": "15.1_8"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.5"
+                        },
+                        {
+                            "fixed": "14.5_5"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.4"
+                        },
+                        {
+                            "fixed": "14.4_14"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "discovery": "2026-12-02T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-127760"
+            ],
+            "freebsdsa": [
+                "SA-26:101.setrlimit"
+            ]
+        },
+        "vid": "b4a5863b-f234-11f1-9efa-bc241121aa0a"
+    },
+    "details": "# Problem Description:\n\nWhen a process changed its own limits, the kernel switched the calling\nthread to the new limits immediately and released two references to the\nold ones: the process\\'s and the calling thread\\'s. The kernel did not\ncheck that the target was the calling thread\\'s own process, so this\npath could also be taken when changing another process\\'s limits. The\ntarget\\'s old limits could then be freed while one of its threads still\nreferenced them.\n\n# Impact:\n\nAn unprivileged local user may be able to exploit the resulting\nuse-after-free to escalate privileges.\n",
+    "id": "FreeBSD-2026-0723",
+    "modified": "2026-12-07T00:00:00Z",
+    "published": "2026-12-07T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-127760"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://www.freebsd.org/security/advisories/FreeBSD-SA-26:101.setrlimit.asc"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "FreeBSD -- Use-after-free when changing another process's limits"
+}

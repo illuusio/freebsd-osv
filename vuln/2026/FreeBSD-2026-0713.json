@@ -1,0 +1,58 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "opkssh"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "0.20.0"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/openpubkey/opkssh/releases/tag/v0.20.0"
+        ],
+        "discovery": "2026-10-30T00:00:00Z",
+        "vid": "d27e63a2-eef8-11f1-bda8-6ab7a97fec4b"
+    },
+    "details": "opkssh reports:\n\n> This fixes two security issues\n>\n> OpenPubkey not checking Refreshed ID Token signatures when the\n> OIDC_REFRESHED policy is set\n>\n> Policy enforcement not parsing group claims correctly in an edge case\n> where there are too many colons in the policy.\n\nWith the OIDC_REFRESHED expiration policy, which is not the default, the\nsignature of a refreshed ID Token was not verified. An attacker who\nholds a valid PK Token and the user\\'s signing key could thus extend the\nPK Token\\'s expiry indefinitely.\n\nThe policy loader removed the quotes around a group value that contains\na colon, so a rule for oidc:groups:\\\"org:admins\\\" matched the last\nsegment only, and a member of a group named \\\"admins\\\" was granted\naccess to the account.\n\nopkssh 0.20.0 also denies ID Tokens without an email claim if an email\ndenylist is configured. Before, an ID Token for a denied address could\nbypass the denylist by omitting the email claim.\n",
+    "id": "FreeBSD-2026-0713",
+    "modified": "2026-12-03T00:00:00Z",
+    "published": "2026-12-03T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/openpubkey/opkssh/releases/tag/v0.20.0"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/openpubkey/opkssh/pull/696"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/openpubkey/opkssh/pull/697"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/openpubkey/opkssh/pull/684"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/openpubkey/openpubkey/pull/407"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "opkssh -- multiple vulnerabilities"
+}

@@ -1,0 +1,42 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "anki"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "26.09.5"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/ankitects/anki/security/advisories/GHSA-3rcg-pf7w-gcx9"
+        ],
+        "discovery": "2026-12-02T00:00:00Z",
+        "vid": "2ef2b7c4-eee4-11f1-aff8-901b0edee044"
+    },
+    "details": "Anki developers reports:\n\n> An improper output encoding vulnerability allows an attacker to\n> execute arbitrary code on a victim\\'s system when they interact with a\n> malicious flashcard deck. This vulnerability is triggered when a user\n> clicks a link in a JavaScript \\\"alert\\\" or \\\"confirm\\\" dialog\n> displayed by a card; if the link\\'s \\\"href\\\" attribute contains a\n> dangerous path, the operating system may execute the file.\n",
+    "id": "FreeBSD-2026-0710",
+    "modified": "2026-12-03T00:00:00Z",
+    "published": "2026-12-03T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/ankitects/anki/security/advisories/GHSA-3rcg-pf7w-gcx9"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "anki -- Improper output encoding in JavaScript alert/confirm dialogs leads to arbitrary code execution"
+}

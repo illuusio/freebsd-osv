@@ -1,0 +1,54 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "nginx-module-naxsi"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.8"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/wargio/naxsi/releases/tag/1.8"
+        ],
+        "discovery": "2026-12-06T00:00:00Z",
+        "vid": "435a9661-f270-11f1-9b74-3497f65b111b"
+    },
+    "details": "The naxsi project reports:\n\n> JSON \\\\uXXXX escapes bypass BODY XSS rules when 1205 is whitelisted.\n>\n> \\$HEADERS_VAR_X whitelist ignores the header name, enabling a WAF\n> bypass.\n>\n> The multipart parser fails open on parse errors, which allows a WAF\n> body bypass.\n",
+    "id": "FreeBSD-2026-0734",
+    "modified": "2026-12-07T00:00:00Z",
+    "published": "2026-12-07T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/wargio/naxsi/releases/tag/1.8"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/wargio/naxsi/security/advisories/GHSA-qgfg-7cvq-7vh3"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/wargio/naxsi/security/advisories/GHSA-8pvp-wgv9-xx3q"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/wargio/naxsi/security/advisories/GHSA-7mf3-9gcr-72gv"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "naxsi -- multiple vulnerabilities"
+}

@@ -1,0 +1,73 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "FreeBSD"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "15.1"
+                        },
+                        {
+                            "fixed": "15.1_8"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.5"
+                        },
+                        {
+                            "fixed": "14.5_5"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.4"
+                        },
+                        {
+                            "fixed": "14.4_14"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "discovery": "2026-12-02T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-127761"
+            ],
+            "freebsdsa": [
+                "SA-26:97.pam_xdg"
+            ]
+        },
+        "vid": "dbd896a4-f233-11f1-9efa-bc241121aa0a"
+    },
+    "details": "# Problem Description:\n\npam_xdg(8) removed the runtime directory as root, taking each entry\\'s\ntype from readdir(3) and then opening subdirectories by name without\nO_NOFOLLOW. Since the directory is owned by the user, a process left\nrunning by the user could replace a subdirectory with a symbolic link\nbetween these steps, causing the module to delete the contents of the\nlink\\'s target.\n\n# Impact:\n\nAn unprivileged local user can delete arbitrary files and directories as\nroot, resulting in a Denial of Service (DoS) and, depending on the\nsystem configuration, possibly privilege escalation.\n",
+    "id": "FreeBSD-2026-0719",
+    "modified": "2026-12-07T00:00:00Z",
+    "published": "2026-12-07T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-127761"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://www.freebsd.org/security/advisories/FreeBSD-SA-26:97.pam_xdg.asc"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "FreeBSD -- Arbitrary file deletion via pam_xdg(8) symlink race"
+}

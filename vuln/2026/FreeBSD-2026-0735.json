@@ -1,0 +1,74 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "phpmailer7"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "7.4.0"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/PHPMailer/PHPMailer/releases/tag/v7.4.0"
+        ],
+        "discovery": "2026-12-04T00:00:00Z",
+        "vid": "435a7172-f270-11f1-9b74-3497f65b111b"
+    },
+    "details": "The PHPMailer project reports:\n\n> Backslashes in attachment filenames are now escaped in addition to\n> double quotes.\n>\n> Quoting of address names is now applied consistently to prevent\n> address injection when in SMTPUTF8 mode with non-SMTP mailers.\n>\n> Header injection through the Priority property, through DKIM\n> parameters, and MIME sub-part header injection through attachment\n> MIME-type values are no longer possible.\n>\n> html2text() no longer uses a regex vulnerable to quadratic-time\n> regular expression backtracking.\n>\n> Data left in the input buffer after STARTTLS would have been read as\n> if it had been inside the TLS tunnel; the connection is now aborted\n> instead.\n>\n> Punycoded addresses malformed due to using a mismatched CharSet could\n> allow attacker-provided addresses to be used for sending.\n",
+    "id": "FreeBSD-2026-0735",
+    "modified": "2026-12-07T00:00:00Z",
+    "published": "2026-12-07T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/PHPMailer/PHPMailer/releases/tag/v7.4.0"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/PHPMailer/PHPMailer/security/advisories/GHSA-jqw7-rprw-3x24"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/PHPMailer/PHPMailer/security/advisories/GHSA-wpxm-6j67-ccr4"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/PHPMailer/PHPMailer/security/advisories/GHSA-m63c-qqvj-57cp"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/PHPMailer/PHPMailer/security/advisories/GHSA-6p6c-7gc2-3mpg"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/PHPMailer/PHPMailer/security/advisories/GHSA-8pm4-gwh7-hq8h"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/PHPMailer/PHPMailer/security/advisories/GHSA-69mx-xjj2-3m35"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/PHPMailer/PHPMailer/security/advisories/GHSA-48ww-9fvv-776g"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/PHPMailer/PHPMailer/security/advisories/GHSA-jr68-w5cp-4rp7"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "phpmailer -- multiple vulnerabilities"
+}

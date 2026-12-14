@@ -1,0 +1,46 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "hitch"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "1.7.0"
+                        },
+                        {
+                            "fixed": "1.8.1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://docs.varnish-software.com/security/VV00003/"
+        ],
+        "discovery": "2026-12-01T00:00:00Z",
+        "vid": "1982aaa7-f194-11f1-a5ce-433449e1c958"
+    },
+    "details": "Varnish Software reports:\n\n> The PROXY header is built in a fixed-size buffer. A client certificate\n> whose PEM encoding did not fit in the remaining space of the buffer\n> caused OpenSSL to free memory it did not own, and the worker process\n> crashed.\n>\n> An attacker needs a client certificate signed by a CA that Hitch is\n> configured to trust with client-verify-ca, and the certificate must be\n> larger than about 32 KiB when PEM encoded. The attack vector only\n> exists if proxy-client-cert is enabled. It is disabled by default.\n",
+    "id": "FreeBSD-2026-0717",
+    "modified": "2026-12-06T00:00:00Z",
+    "published": "2026-12-06T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://docs.varnish-software.com/security/VV00003/"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/varnish/hitch/blob/1.8.1/CHANGES.rst"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "hitch -- DoS with client certificates forwarded over the PROXY protocol"
+}

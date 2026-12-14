@@ -1,0 +1,146 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py312-orjson"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "2.0.10"
+                        },
+                        {
+                            "last_affected": "3.13.0"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py313-orjson"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "2.0.10"
+                        },
+                        {
+                            "last_affected": "3.13.0"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py313t-orjson"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "2.0.10"
+                        },
+                        {
+                            "last_affected": "3.13.0"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py314-orjson"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "2.0.10"
+                        },
+                        {
+                            "last_affected": "3.13.0"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py314t-orjson"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "2.0.10"
+                        },
+                        {
+                            "last_affected": "3.13.0"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py315-orjson"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "2.0.10"
+                        },
+                        {
+                            "last_affected": "3.13.0"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "http://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+        ],
+        "discovery": "2026-12-10T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-111182"
+            ]
+        },
+        "vid": "1955b29f-f58a-11f1-bca9-74d4ddd549e7"
+    },
+    "details": "http://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/\nreports:\n\n> Affects orjson 2.0.10 through 3.13.0. orjson.loads() caches JSON\n> object keys by their 64-bit hashes. Releases beginning with 3.10.6 use\n> XXH3, while earlier releases use WyHash or AHash; none of these hash\n> functions are cryptographically secure. In all affected versions, the\n> decoder reuses a cached key on a hash match without comparing the key\n> strings. An attacker can supply a colliding key and thus poison the\n> cache, causing the decoder to assign a value to the wrong field within\n> the same document or in a later request handled by the same process.\n> This can overwrite or hide a field used for authorization, potentially\n> bypassing access controls even when the application first verifies a\n> signature over the byte-level contents as in a JWT. Unfixed in\n> upstream orjson as of 3.13.0. We are not aware of evidence of\n> exploitation in the wild.\n",
+    "id": "FreeBSD-2026-0752",
+    "modified": "2026-12-11T00:00:00Z",
+    "published": "2026-12-11T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "http://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-111182"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "orjson -- CWE-1025: Comparison Using Wrong Factors"
+}

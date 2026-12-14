@@ -1,0 +1,73 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "librelp"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.0.0"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/rsyslog/librelp/blob/v2.0.0/ChangeLog"
+        ],
+        "discovery": "2026-12-08T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-146709",
+                "CVE-2026-146710",
+                "CVE-2026-146711"
+            ]
+        },
+        "vid": "7151b390-f40f-11f1-98c4-04421a04139e"
+    },
+    "details": "The librelp project reports:\n\n> TLS: a permitted-peer list was ignored when no `tls.authmode` was set.\n> If permitted peers were configured but `tls.authmode` was left at its\n> default, librelp used anonymous TLS instead of checking the peer list\n> (always with OpenSSL, and with GnuTLS when no own certificate was\n> set). Any network peer could then connect to a listener and inject\n> messages, and a client accepted any server.\n>\n> OpenSSL: a memory leak per connection when `tls.tlscfgcmd` is set. An\n> `SSL_CONF_CTX` was allocated and never freed for every accepted\n> connection and every client connect. Any host that can reach a\n> listener can grow its memory use by opening connections, without\n> credentials and without completing the TLS handshake.\n>\n> Server: reverse DNS lookups blocked the event loop. With DNS lookups\n> enabled (the rsyslog `imrelp` default), the host name of each new\n> connection was resolved in the single event loop thread. A peer whose\n> PTR records do not answer could stall RELP reception for all senders\n> for about ten seconds per connection.\n",
+    "id": "FreeBSD-2026-0743",
+    "modified": "2026-12-09T00:00:00Z",
+    "published": "2026-12-09T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/rsyslog/librelp/blob/v2.0.0/ChangeLog"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-146709"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-146710"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-146711"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/rsyslog/librelp/security/advisories/GHSA-8pw7-jx9p-rrp7"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/rsyslog/librelp/security/advisories/GHSA-p489-3798-m6fx"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/rsyslog/librelp/security/advisories/GHSA-w3p8-4q7g-cj6v"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "librelp -- multiple vulnerabilities"
+}

@@ -1,0 +1,224 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "gstreamer1"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.28.10"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "gstreamer1-plugins"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.28.10"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "gstreamer1-plugins-bad"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.28.10"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "gstreamer1-plugins-good"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.28.10"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "gstreamer1-rtsp-server"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.28.10"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://gstreamer.freedesktop.org/security/"
+        ],
+        "discovery": "2026-12-10T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-125674",
+                "CVE-2026-135214",
+                "CVE-2026-135215",
+                "CVE-2026-135216",
+                "CVE-2026-135217",
+                "CVE-2026-145195",
+                "CVE-2026-145196",
+                "CVE-2026-145197",
+                "CVE-2026-145198",
+                "CVE-2026-145199"
+            ]
+        },
+        "vid": "aa923e16-b6a9-431e-af5c-aaa15a927c4b"
+    },
+    "details": "The GStreamer project reports:\n\n> Multiple security issues were identified and fixed in the GStreamer\n> framework.\n>\n> - GStreamer-SA-2026-0102: Use-after-free in the MPEG-TS parser when\n>   forwarding sections to program-filtered pads\n> - GStreamer-SA-2026-0103: Type confusion in the MOV/MP4 demuxer with\n>   crafted encryption metadata\n> - GStreamer-SA-2026-0104: Heap out-of-bounds write and out-of-bounds\n>   read in the libde265-based H.265 decoder\n> - GStreamer-SA-2026-0105: Denial of service and out-of-bounds reads in\n>   the robust MPEG audio RTP depayloading\n> - GStreamer-SA-2026-0106: Out-of-bounds read and write in the RTP JPEG\n>   2000 depayloader with crafted RTP packets\n> - GStreamer-SA-2026-0107: Local file disclosure via manifest\n>   references in legacy adaptive streaming (HLS/DASH/MSS) demuxers\n> - GStreamer-SA-2026-0108: Denial of service through crafted MIKEY\n>   security policy data in SDP key management attributes\n> - GStreamer-SA-2026-0109: Use-after-free in the RTSP server request\n>   handling when a session is torn down concurrently\n> - GStreamer-SA-2026-0110: Out-of-bounds read in H.264 NAL unit parser\n>   on undersized prefix and slice extension NAL units\n> - GStreamer-SA-2026-0111: NULL pointer dereference when parsing RTSP\n>   authentication challenges without parameters\n> - GStreamer-SA-2026-0112: Uncontrolled recursion in caps and metadata\n>   parsing leading to stack exhaustion\n> - GStreamer-SA-2026-0113: Out-of-bounds read in MXF demuxer\n>   descriptive metadata parsing\n> - GStreamer-SA-2026-0114: Integer overflow leading to an out-of-bounds\n>   write in the IIR equalizer plugins with very large channel counts\n",
+    "id": "FreeBSD-2026-0749",
+    "modified": "2026-12-11T00:00:00Z",
+    "published": "2026-12-11T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://gstreamer.freedesktop.org/security/"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-125674"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-135214"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-135215"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-135216"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-135217"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-145195"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-145196"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-145197"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-145198"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-145199"
+        },
+        {
+            "type": "WEB",
+            "url": "https://gstreamer.freedesktop.org/security/sa-2026-0102.html"
+        },
+        {
+            "type": "WEB",
+            "url": "https://gstreamer.freedesktop.org/security/sa-2026-0103.html"
+        },
+        {
+            "type": "WEB",
+            "url": "https://gstreamer.freedesktop.org/security/sa-2026-0104.html"
+        },
+        {
+            "type": "WEB",
+            "url": "https://gstreamer.freedesktop.org/security/sa-2026-0105.html"
+        },
+        {
+            "type": "WEB",
+            "url": "https://gstreamer.freedesktop.org/security/sa-2026-0106.html"
+        },
+        {
+            "type": "WEB",
+            "url": "https://gstreamer.freedesktop.org/security/sa-2026-0107.html"
+        },
+        {
+            "type": "WEB",
+            "url": "https://gstreamer.freedesktop.org/security/sa-2026-0108.html"
+        },
+        {
+            "type": "WEB",
+            "url": "https://gstreamer.freedesktop.org/security/sa-2026-0109.html"
+        },
+        {
+            "type": "WEB",
+            "url": "https://gstreamer.freedesktop.org/security/sa-2026-0110.html"
+        },
+        {
+            "type": "WEB",
+            "url": "https://gstreamer.freedesktop.org/security/sa-2026-0111.html"
+        },
+        {
+            "type": "WEB",
+            "url": "https://gstreamer.freedesktop.org/security/sa-2026-0112.html"
+        },
+        {
+            "type": "WEB",
+            "url": "https://gstreamer.freedesktop.org/security/sa-2026-0113.html"
+        },
+        {
+            "type": "WEB",
+            "url": "https://gstreamer.freedesktop.org/security/sa-2026-0114.html"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "gstreamer1 -- multiple vulnerabilities"
+}

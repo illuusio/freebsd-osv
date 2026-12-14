@@ -1,0 +1,51 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:kernel",
+                "name": "FreeBSD-kernel"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "15.1"
+                        },
+                        {
+                            "fixed": "15.1_8"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "discovery": "2026-12-02T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-127755"
+            ],
+            "freebsdsa": [
+                "SA-26:95.arm64"
+            ]
+        },
+        "vid": "0e094a0f-f232-11f1-9efa-bc241121aa0a"
+    },
+    "details": "# Problem Description:\n\nThe ARM64_GUARD_PAGE handler did not reject address ranges that\npartially overlapped a large page mapping. Such a request split the\nmapping into base pages, and a later page fault could restore the large\npage mapping without invalidating the Translation Lookaside Buffer (TLB)\nentries for those base pages. The stale entries survived destruction of\nthe large page object, leaving its freed memory accessible to the\nprocess.\n\n# Impact:\n\nAn unprivileged local user may be able to access freed physical memory,\npotentially disclosing sensitive data or escalating privileges.\n",
+    "id": "FreeBSD-2026-0718",
+    "modified": "2026-12-07T00:00:00Z",
+    "published": "2026-12-07T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-127755"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://www.freebsd.org/security/advisories/FreeBSD-SA-26:95.arm64.asc"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "FreeBSD -- Privilege escalation via stale arm64 large page mappings"
+}

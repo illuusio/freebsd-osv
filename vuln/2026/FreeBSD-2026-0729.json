@@ -1,0 +1,42 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "stalwart"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.2.4"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.4"
+        ],
+        "discovery": "2026-12-07T00:00:00Z",
+        "vid": "fe37172b-f255-11f1-b8c9-bd9a12a77f0f"
+    },
+    "details": "The Stalwart 1.2.4 changelog reports:\n\n> - The live delivery test no longer connects to loopback addresses, and\n>   both it and the queue also refuse IPv4-mapped loopback and\n>   unspecified addresses (Reported by Vinay Sharma).\n> - Inbound DMARC, TLS and ARF report analysis bounds report parts,\n>   index words, ARF entries, zip directories and logged values, and\n>   runs off the async runtime, so crafted reports can no longer exhaust\n>   memory or stall SMTP sessions (Reported by helixnebulatech).\n> - Invitation, RSVP and alarm emails describe only the first recurrence\n>   rule and list each valid recurrence time, day, month and position\n>   once, so rules with many repeated or out-of-range values can no\n>   longer exhaust memory or flood the queue.\n",
+    "id": "FreeBSD-2026-0729",
+    "modified": "2026-12-07T00:00:00Z",
+    "published": "2026-12-07T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.4"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "Stalwart -- multiple vulnerabilities"
+}

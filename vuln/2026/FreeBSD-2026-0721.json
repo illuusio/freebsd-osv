@@ -1,0 +1,73 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:kernel",
+                "name": "FreeBSD-kernel"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "15.1"
+                        },
+                        {
+                            "fixed": "15.1_8"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.5"
+                        },
+                        {
+                            "fixed": "14.5_5"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.4"
+                        },
+                        {
+                            "fixed": "14.4_14"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "discovery": "2026-12-02T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-127757"
+            ],
+            "freebsdsa": [
+                "SA-26:99.linux"
+            ]
+        },
+        "vid": "4d8912df-f234-11f1-9efa-bc241121aa0a"
+    },
+    "details": "# Problem Description:\n\nDuring execve(2) of a multithreaded process, FreeBSD suspended sibling\nthreads before replacing the process image but did not terminate them\nuntil after the new address space was installed. The Linuxulator then\nperformed thread-exit cleanup using clear_child_tid and robust futex\npointers registered by the old image.\n\nConsequently, an address selected by an unprivileged process could be\ndereferenced in the address space of the newly executed program. For a\nset-user-ID or set-group-ID Linux executable, this cleanup occurred\nafter the privileged image was installed and before it received\nuser-mode control.\n\n# Impact:\n\nAn unprivileged local user can cause chosen four-byte words at writable\naddresses in a set-user-ID or set-group-ID Linux process to be set to\nzero. This can corrupt or terminate a privileged program and may permit\nprivilege escalation.\n",
+    "id": "FreeBSD-2026-0721",
+    "modified": "2026-12-07T00:00:00Z",
+    "published": "2026-12-07T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-127757"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://www.freebsd.org/security/advisories/FreeBSD-SA-26:99.linux.asc"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "FreeBSD -- Memory corruption of set-ID Linux programs via execve(2)"
+}

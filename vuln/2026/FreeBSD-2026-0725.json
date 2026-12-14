@@ -1,0 +1,73 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:kernel",
+                "name": "FreeBSD-kernel"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "15.1"
+                        },
+                        {
+                            "fixed": "15.1_8"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.5"
+                        },
+                        {
+                            "fixed": "14.5_5"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.4"
+                        },
+                        {
+                            "fixed": "14.4_14"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "discovery": "2026-12-02T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-127758"
+            ],
+            "freebsdsa": [
+                "SA-26:103.ptrace"
+            ]
+        },
+        "vid": "025966e8-f235-11f1-9efa-bc241121aa0a"
+    },
+    "details": "# Problem Description:\n\nWhile a traced process was stopped to report a signal, the debugger\ncould use PT_SC_REMOTE to make it call execve(2), which may replace the\nprocess\\'s signal handling state and allow the old state to be freed.\nThe kernel\\'s signal processing code did not account for this and\ncontinued to use the old state once the process resumed.\n\n# Impact:\n\nAn unprivileged local user may be able to exploit the resulting\nuse-after-free to escalate privileges.\n",
+    "id": "FreeBSD-2026-0725",
+    "modified": "2026-12-07T00:00:00Z",
+    "published": "2026-12-07T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-127758"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://www.freebsd.org/security/advisories/FreeBSD-SA-26:103.ptrace.asc"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "FreeBSD -- Use-after-free via ptrace(PT_SC_REMOTE) and execve(2)"
+}

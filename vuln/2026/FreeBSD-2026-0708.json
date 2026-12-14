@@ -1,0 +1,64 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "libmikmod"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "3.3.16"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://mikmod.sourceforge.net/#news"
+        ],
+        "discovery": "2026-10-28T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-111165",
+                "CVE-2026-111166"
+            ]
+        },
+        "vid": "d4abad13-eea0-11f1-a4f7-3c7c3fba4204"
+    },
+    "details": "MikMod reports:\n\n> CVE-2026-111165: libmikmod through 3.3.15 contains a global\n> out-of-bounds read vulnerability in the MultiTracker loader MTM_Load()\n> because the module channel count is never clamped. Attackers can\n> supply a crafted .mtm file with a channel count above 32 to read past\n> the static pat array, corrupting track indices and crashing the\n> loading application.\n>\n> CVE-2026-111166: libmikmod through 3.3.15 contains a heap\n> out-of-bounds read vulnerability in the IMF_Load() loader that allows\n> attackers to read beyond allocated memory by supplying a crafted IMF\n> module. Attackers can enable the linear-period header flag and map\n> notes to out-of-range samples, causing noteindex indexing far past the\n> heap allocation and crashing applications that load the file.\n",
+    "id": "FreeBSD-2026-0708",
+    "modified": "2026-12-02T00:00:00Z",
+    "published": "2026-12-02T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://mikmod.sourceforge.net/#news"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-111165"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-111166"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-111165"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-111166"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "libmikmod -- Fix out-of-bounds reads in MTM and IMF loaders"
+}

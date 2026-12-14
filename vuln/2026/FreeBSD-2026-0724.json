@@ -1,0 +1,73 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:kernel",
+                "name": "FreeBSD-kernel"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "15.1"
+                        },
+                        {
+                            "fixed": "15.1_8"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.5"
+                        },
+                        {
+                            "fixed": "14.5_5"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                },
+                {
+                    "events": [
+                        {
+                            "introduced": "14.4"
+                        },
+                        {
+                            "fixed": "14.4_14"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "discovery": "2026-12-02T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-127762"
+            ],
+            "freebsdsa": [
+                "SA-26:102.socket"
+            ]
+        },
+        "vid": "db68a5fa-f234-11f1-9efa-bc241121aa0a"
+    },
+    "details": "# Problem Description:\n\nlisten(2) permitted a socket to become a listening socket after it had\nbeen disconnected. However, TCP may continue to operate on a socket\\'s\ndata buffers for some time after marking it disconnected, for example\nwhile handling shutdown(2). A concurrent call to listen(2) could thus\ncause TCP to operate on the connection queue as if it were a data\nbuffer.\n\n# Impact:\n\nAn unprivileged local user may be able to exploit the resulting memory\ncorruption to escalate privileges.\n",
+    "id": "FreeBSD-2026-0724",
+    "modified": "2026-12-07T00:00:00Z",
+    "published": "2026-12-07T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-127762"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://www.freebsd.org/security/advisories/FreeBSD-SA-26:102.socket.asc"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "FreeBSD -- Privilege escalation via listen(2) race on TCP sockets"
+}

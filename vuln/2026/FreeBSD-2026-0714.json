@@ -1,0 +1,62 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "stalwart"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.2.3"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/stalwartlabs/stalwart/security/advisories"
+        ],
+        "discovery": "2026-12-03T00:00:00Z",
+        "vid": "cfb1f804-efad-11f1-9715-3e8a5be4839f"
+    },
+    "details": "Stalwart Labs reports:\n\n> - Unauthenticated memory exhaustion through inbound DMARC and TLS\n>   report analysis (GHSA-7hw7-gq2q-796x): the report parsers placed no\n>   limit on the number of entries, so a small compressed report sent to\n>   a report address could expand to hundreds of megabytes of memory.\n> - Unauthenticated memory exhaustion through PDF attachment text\n>   extraction (GHSA-3v65-6jq9-v3hw): a small crafted PDF attachment\n>   made search indexing allocate gigabytes of memory, and the message\n>   stayed in the index queue, so the server was killed again after\n>   every restart.\n> - SMTP command injection through CR/LF in a Sieve redirect address\n>   (GHSA-ggp6-9qpj-58hf): a user allowed to upload Sieve scripts could\n>   add SMTP commands to an outbound delivery.\n> - Authenticated memory exhaustion through repeated hrefs in\n>   CalDAV/CardDAV multiget reports (GHSA-hf56-fq2g-v9r2): one small\n>   request could make the server build a response of hundreds of\n>   megabytes.\n\nStalwart 1.2.3 also enforces the permissions of app passwords, API keys\nand roles over EWS, ActiveSync and MAPI, the hideAttendees setting over\nCalDAV, EWS and MAPI, and ends open sessions when their OAuth grant is\nrevoked or their app password or API key expires.\n",
+    "id": "FreeBSD-2026-0714",
+    "modified": "2026-12-04T00:00:00Z",
+    "published": "2026-12-04T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/stalwartlabs/stalwart/security/advisories"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/stalwartlabs/stalwart/security/advisories/GHSA-7hw7-gq2q-796x"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/stalwartlabs/stalwart/security/advisories/GHSA-3v65-6jq9-v3hw"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/stalwartlabs/stalwart/security/advisories/GHSA-ggp6-9qpj-58hf"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/stalwartlabs/stalwart/security/advisories/GHSA-hf56-fq2g-v9r2"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/stalwartlabs/stalwart/blob/v1.2.3/CHANGELOG.md"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "stalwart -- multiple vulnerabilities"
+}

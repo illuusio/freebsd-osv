@@ -1,0 +1,51 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "freeswitch"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.11.1_5"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/signalwire/freeswitch/security/advisories/GHSA-mg63-h38w-8p9p"
+        ],
+        "discovery": "2026-10-28T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-116779"
+            ]
+        },
+        "vid": "8d3ccabf-5b87-4672-921e-567152186708"
+    },
+    "details": "The FreeSWITCH project reports:\n\n> Inbound SIP MESSAGE can select the api chat proto and run FreeSWITCH\n> API commands.\n",
+    "id": "FreeBSD-2026-0707",
+    "modified": "2026-11-26T00:00:00Z",
+    "published": "2026-11-26T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/signalwire/freeswitch/security/advisories/GHSA-mg63-h38w-8p9p"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-116779"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "freeswitch -- API command execution through SIP MESSAGE"
+}

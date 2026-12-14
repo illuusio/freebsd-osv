@@ -1,0 +1,1229 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "chromium"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "158.0.8127.107"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "ungoogled-chromium"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "158.0.8127.107"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "linux-chrome"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "158.0.8127.107"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+        ],
+        "discovery": "2026-12-01T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-141751",
+                "CVE-2026-141729",
+                "CVE-2026-141885",
+                "CVE-2026-141809",
+                "CVE-2026-141857",
+                "CVE-2026-141692",
+                "CVE-2026-141691",
+                "CVE-2026-141690",
+                "CVE-2026-141887",
+                "CVE-2026-141687",
+                "CVE-2026-141877",
+                "CVE-2026-141728",
+                "CVE-2026-141840",
+                "CVE-2026-141839",
+                "CVE-2026-141683",
+                "CVE-2026-141847",
+                "CVE-2026-141896",
+                "CVE-2026-141903",
+                "CVE-2026-141764",
+                "CVE-2026-141711",
+                "CVE-2026-141722",
+                "CVE-2026-141848",
+                "CVE-2026-141872",
+                "CVE-2026-141900",
+                "CVE-2026-141810",
+                "CVE-2026-141762",
+                "CVE-2026-141805",
+                "CVE-2026-141787",
+                "CVE-2026-141763",
+                "CVE-2026-141831",
+                "CVE-2026-141733",
+                "CVE-2026-141686",
+                "CVE-2026-141718",
+                "CVE-2026-141811",
+                "CVE-2026-141707",
+                "CVE-2026-141725",
+                "CVE-2026-141819",
+                "CVE-2026-141875",
+                "CVE-2026-141743",
+                "CVE-2026-141856",
+                "CVE-2026-141841",
+                "CVE-2026-141826",
+                "CVE-2026-141808",
+                "CVE-2026-141698",
+                "CVE-2026-141851",
+                "CVE-2026-141782",
+                "CVE-2026-141859",
+                "CVE-2026-141732",
+                "CVE-2026-141807",
+                "CVE-2026-141871",
+                "CVE-2026-141799",
+                "CVE-2026-141835",
+                "CVE-2026-141771",
+                "CVE-2026-141775",
+                "CVE-2026-141760",
+                "CVE-2026-141849",
+                "CVE-2026-141884",
+                "CVE-2026-141715",
+                "CVE-2026-141783",
+                "CVE-2026-141714",
+                "CVE-2026-141827",
+                "CVE-2026-141769",
+                "CVE-2026-141726",
+                "CVE-2026-141766",
+                "CVE-2026-141836",
+                "CVE-2026-141883",
+                "CVE-2026-141858",
+                "CVE-2026-141781",
+                "CVE-2026-141855",
+                "CVE-2026-141829",
+                "CVE-2026-141738",
+                "CVE-2026-141834",
+                "CVE-2026-141794",
+                "CVE-2026-141785",
+                "CVE-2026-141866",
+                "CVE-2026-141716",
+                "CVE-2026-141818",
+                "CVE-2026-141815",
+                "CVE-2026-141853",
+                "CVE-2026-141713",
+                "CVE-2026-141880",
+                "CVE-2026-141704",
+                "CVE-2026-141844",
+                "CVE-2026-141754",
+                "CVE-2026-141899",
+                "CVE-2026-141720",
+                "CVE-2026-141814",
+                "CVE-2026-141739",
+                "CVE-2026-141888",
+                "CVE-2026-141740",
+                "CVE-2026-141893",
+                "CVE-2026-141721",
+                "CVE-2026-141727",
+                "CVE-2026-141879",
+                "CVE-2026-141724",
+                "CVE-2026-141797",
+                "CVE-2026-141892",
+                "CVE-2026-141736",
+                "CVE-2026-141864",
+                "CVE-2026-141881",
+                "CVE-2026-141822",
+                "CVE-2026-141749",
+                "CVE-2026-141796",
+                "CVE-2026-141752",
+                "CVE-2026-141717",
+                "CVE-2026-141753",
+                "CVE-2026-141755",
+                "CVE-2026-141816",
+                "CVE-2026-141906",
+                "CVE-2026-141802",
+                "CVE-2026-141788",
+                "CVE-2026-141895",
+                "CVE-2026-141776",
+                "CVE-2026-141889",
+                "CVE-2026-141801",
+                "CVE-2026-141833",
+                "CVE-2026-141741",
+                "CVE-2026-141745",
+                "CVE-2026-141803",
+                "CVE-2026-141746",
+                "CVE-2026-141747",
+                "CVE-2026-141731",
+                "CVE-2026-141734",
+                "CVE-2026-141843",
+                "CVE-2026-141861",
+                "CVE-2026-141712",
+                "CVE-2026-141882",
+                "CVE-2026-141902",
+                "CVE-2026-141772",
+                "CVE-2026-141786",
+                "CVE-2026-141904",
+                "CVE-2026-141701",
+                "CVE-2026-141688",
+                "CVE-2026-141780",
+                "CVE-2026-141689",
+                "CVE-2026-141837",
+                "CVE-2026-141823",
+                "CVE-2026-141908",
+                "CVE-2026-141779",
+                "CVE-2026-141681",
+                "CVE-2026-141784",
+                "CVE-2026-141684",
+                "CVE-2026-141868",
+                "CVE-2026-141860",
+                "CVE-2026-141817",
+                "CVE-2026-141845",
+                "CVE-2026-141723",
+                "CVE-2026-141756",
+                "CVE-2026-141757",
+                "CVE-2026-141870",
+                "CVE-2026-141774",
+                "CVE-2026-141894",
+                "CVE-2026-141778",
+                "CVE-2026-141758",
+                "CVE-2026-141748",
+                "CVE-2026-141832",
+                "CVE-2026-141789",
+                "CVE-2026-141791",
+                "CVE-2026-141792",
+                "CVE-2026-141793",
+                "CVE-2026-141795",
+                "CVE-2026-141798",
+                "CVE-2026-141693",
+                "CVE-2026-141695",
+                "CVE-2026-141697",
+                "CVE-2026-141873",
+                "CVE-2026-141700",
+                "CVE-2026-141706",
+                "CVE-2026-141699",
+                "CVE-2026-141680",
+                "CVE-2026-141750",
+                "CVE-2026-141874",
+                "CVE-2026-141777",
+                "CVE-2026-141765",
+                "CVE-2026-141710",
+                "CVE-2026-141898",
+                "CVE-2026-141744",
+                "CVE-2026-141901",
+                "CVE-2026-141890",
+                "CVE-2026-141863",
+                "CVE-2026-141804",
+                "CVE-2026-141825",
+                "CVE-2026-141682",
+                "CVE-2026-141867",
+                "CVE-2026-141702",
+                "CVE-2026-141854",
+                "CVE-2026-141737",
+                "CVE-2026-141869",
+                "CVE-2026-141838",
+                "CVE-2026-141813",
+                "CVE-2026-141708",
+                "CVE-2026-141709",
+                "CVE-2026-141719",
+                "CVE-2026-141705",
+                "CVE-2026-141897",
+                "CVE-2026-141790",
+                "CVE-2026-141685",
+                "CVE-2026-141742",
+                "CVE-2026-141694",
+                "CVE-2026-141850",
+                "CVE-2026-141830",
+                "CVE-2026-141862",
+                "CVE-2026-141907",
+                "CVE-2026-141820",
+                "CVE-2026-141759",
+                "CVE-2026-141703",
+                "CVE-2026-141761",
+                "CVE-2026-141876",
+                "CVE-2026-141767",
+                "CVE-2026-141821",
+                "CVE-2026-141768",
+                "CVE-2026-141905",
+                "CVE-2026-141730",
+                "CVE-2026-141828",
+                "CVE-2026-141846",
+                "CVE-2026-141865",
+                "CVE-2026-141812",
+                "CVE-2026-141886",
+                "CVE-2026-141852",
+                "CVE-2026-141735",
+                "CVE-2026-141891",
+                "CVE-2026-141773",
+                "CVE-2026-141696",
+                "CVE-2026-141770",
+                "CVE-2026-141806",
+                "CVE-2026-141800",
+                "CVE-2026-141842",
+                "CVE-2026-141824",
+                "CVE-2026-141878"
+            ]
+        },
+        "vid": "e11e436c-9a8d-491f-ae2a-3893ad415a4e"
+    },
+    "details": "Chrome Releases reports:\n\n> This update includes 229 security fixes:\n>\n> - Critical CVE-2026-141751: Use after free in Writing Assistance.\n> - Critical CVE-2026-141729: Buffer overflow in ANGLE.\n> - Critical CVE-2026-141885: Buffer overflow in ANGLE.\n> - Critical CVE-2026-141809: Improper input validation in GPU.\n> - Critical CVE-2026-141857: Use after free in Web Authentication\n>   (Passkeys & Security Keys).\n> - Critical CVE-2026-141692: Out of bounds write in ANGLE.\n> - Critical CVE-2026-141691: Use after free in ANGLE.\n> - Critical CVE-2026-141690: Use after free in Editing.\n> - Critical CVE-2026-141887: Improper state validation in ANGLE.\n> - Critical CVE-2026-141687: Use after free in SVG.\n> - Critical CVE-2026-141877: Integer overflow in Skia.\n> - Critical CVE-2026-141728: Use after free in Animation.\n> - Critical CVE-2026-141840: Use after free in Auth.\n> - Critical CVE-2026-141839: Use after free in IndexedDB.\n> - Critical CVE-2026-141683: Use after free in Canvas.\n> - Critical CVE-2026-141847: Use after free in Skia.\n> - Critical CVE-2026-141896: Use after free in Fonts.\n> - Critical CVE-2026-141903: Use after free in Layout.\n> - Critical CVE-2026-141764: Out of bounds read in Blink.\n> - Critical CVE-2026-141711: Use after free in Navigation.\n> - Critical CVE-2026-141722: Use after free in Preload.\n> - High CVE-2026-141848: Use after free in WebXR.\n> - High CVE-2026-141872: Buffer overflow in V8.\n> - High CVE-2026-141900: Out of bounds read in Network.\n> - High CVE-2026-141810: Incorrect reference resolution in FileSystem.\n> - High CVE-2026-141762: Incorrect authorization in Input.\n> - High CVE-2026-141805: Use after free in Selection.\n> - High CVE-2026-141787: Out of bounds read in WebGL.\n> - High CVE-2026-141763: Uninitialized resource in WebGL.\n> - High CVE-2026-141831: Type confusion in Accessibility.\n> - High CVE-2026-141733: Buffer overflow in V8.\n> - High CVE-2026-141686: Buffer overflow in Chromecast.\n> - High CVE-2026-141718: Use after free in ServiceWorker.\n> - High CVE-2026-141811: Missing authorization in Notifications.\n> - High CVE-2026-141707: Use after free in Blink AI.\n> - High CVE-2026-141725: Use after free in Browser.\n> - High CVE-2026-141819: Use after free in ServiceWorker.\n> - High CVE-2026-141875: Use after free in Layout.\n> - High CVE-2026-141743: Use after free in WebGPU.\n> - High CVE-2026-141856: Use after free in XR.\n> - High CVE-2026-141841: Out of bounds write in ANGLE.\n> - High CVE-2026-141826: Race condition in Actor.\n> - High CVE-2026-141808: Use after free in WebXR.\n> - High CVE-2026-141698: Use after free in Track.\n> - High CVE-2026-141851: Information leak in Core.\n> - High CVE-2026-141782: Use after free in Bluetooth.\n> - High CVE-2026-141859: Use after free in FedCM.\n> - High CVE-2026-141732: Use after free in Skia.\n> - High CVE-2026-141807: Uninitialized resource in ANGLE.\n> - High CVE-2026-141871: Uninitialized resource in Skia.\n> - High CVE-2026-141799: Uninitialized resource in GPU.\n> - High CVE-2026-141835: Buffer overflow in Skia.\n> - High CVE-2026-141771: Out of bounds read in Skia.\n> - High CVE-2026-141775: Buffer overflow in Skia.\n> - High CVE-2026-141760: Out of bounds write in Loader.\n> - High CVE-2026-141849: Uninitialized resource in GPU.\n> - High CVE-2026-141884: Use after free in FedCM.\n> - High CVE-2026-141715: Type confusion in Bindings.\n> - High CVE-2026-141783: Use after free in Extensions.\n> - High CVE-2026-141714: Use after free in FedCM.\n> - High CVE-2026-141827: Uninitialized resource in Viz.\n> - High CVE-2026-141769: Race condition in FileSystem.\n> - High CVE-2026-141726: Out of bounds read in FileSystem.\n> - High CVE-2026-141766: Use after free in Network.\n> - High CVE-2026-141836: Use after free in Object.\n> - High CVE-2026-141883: Use after free in Extensions.\n> - High CVE-2026-141858: Use after free in WebRTC.\n> - High CVE-2026-141781: Out of bounds write in V8.\n> - High CVE-2026-141855: Integer overflow in WebAudio.\n> - High CVE-2026-141829: Use after free in Compositing.\n> - High CVE-2026-141738: Use after free in ANGLE.\n> - High CVE-2026-141834: Buffer overflow in Skia.\n> - High CVE-2026-141794: Use after free in DOM.\n> - High CVE-2026-141785: Use after free in ANGLE.\n> - High CVE-2026-141866: Security issue in V8.\n> - High CVE-2026-141716: Memory corruption in V8.\n> - High CVE-2026-141818: Missing authorization in V8.\n> - High CVE-2026-141815: Out of bounds read in Compositing.\n> - High CVE-2026-141853: Uninitialized resource in Dawn.\n> - High CVE-2026-141713: Improper resource exposure in Focus.\n> - High CVE-2026-141880: Uninitialized resource in Skia.\n> - High CVE-2026-141704: Out of bounds read in Skia.\n> - High CVE-2026-141844: Use after free in QUIC.\n> - High CVE-2026-141754: Type confusion in V8.\n> - High CVE-2026-141899: Buffer overflow in Autofill.\n> - High CVE-2026-141720: Use after free in Media.\n> - High CVE-2026-141814: Buffer overflow in V8.\n> - High CVE-2026-141739: Missing authorization in ServiceWorker.\n> - High CVE-2026-141888: Use after free in ServiceWorker.\n> - High CVE-2026-141740: Incorrect reference resolution in Cache.\n> - High CVE-2026-141893: Race condition in Dawn.\n> - High CVE-2026-141721: Use after free in Loader.\n> - High CVE-2026-141727: Use after free in Paint.\n> - High CVE-2026-141879: Use after free in GarbageCollection.\n> - High CVE-2026-141724: Use after free in DOM.\n> - High CVE-2026-141797: Use after free in Editing.\n> - High CVE-2026-141892: Uninitialized resource in ANGLE.\n> - High CVE-2026-141736: Buffer overflow in ANGLE.\n> - High CVE-2026-141864: Origin validation error in Media.\n> - High CVE-2026-141881: Use after free in Animation.\n> - High CVE-2026-141822: Out of bounds read in Cache.\n> - High CVE-2026-141749: Type confusion in V8.\n> - High CVE-2026-141796: Use after free in Skia.\n> - High CVE-2026-141752: Use after free in Forms.\n> - High CVE-2026-141717: Use after free in Forms.\n> - High CVE-2026-141753: Out of bounds write in Dawn.\n> - High CVE-2026-141755: Type confusion in ANGLE.\n> - High CVE-2026-141816: Race condition in Loader.\n> - High CVE-2026-141906: Out of bounds read in FileSystem.\n> - High CVE-2026-141802: Missing authorization in Workers.\n> - High CVE-2026-141788: Out of bounds read in Storage.\n> - High CVE-2026-141895: Code injection in V8.\n> - High CVE-2026-141776: Type confusion in V8.\n> - High CVE-2026-141889: Use after free in Plugins.\n> - High CVE-2026-141801: Use after free in Media.\n> - High CVE-2026-141833: Uninitialized resource in ANGLE.\n> - High CVE-2026-141741: Out of bounds write in Tint.\n> - High CVE-2026-141745: Incorrect authorization in StreamsAPI.\n> - High CVE-2026-141803: Out of bounds write in Dawn.\n> - High CVE-2026-141746: Use after free in DOM.\n> - High CVE-2026-141747: Use after free in Input.\n> - High CVE-2026-141731: Inappropriate implementation in Network.\n> - High CVE-2026-141734: Incomplete cleanup in CacheStorage.\n> - High CVE-2026-141843: Use after free in PDF.\n> - High CVE-2026-141861: Use after free in Browser.\n> - High CVE-2026-141712: Use after free in Accessibility.\n> - High CVE-2026-141882: Use after free in Input.\n> - High CVE-2026-141902: Use after free in V8.\n> - High CVE-2026-141772: Use after free in Prerender.\n> - High CVE-2026-141786: Use after free in ServiceWorker.\n> - High CVE-2026-141904: Improper input validation in Navigation.\n> - High CVE-2026-141701: Use after free in Chromoting.\n> - High CVE-2026-141688: Out of bounds read in Dawn.\n> - High CVE-2026-141780: Type confusion in V8.\n> - High CVE-2026-141689: Buffer overflow in IndexedDB.\n> - High CVE-2026-141837: Use after free in PictureInPicture.\n> - High CVE-2026-141823: Use after free in Accessibility.\n> - High CVE-2026-141908: Use after free in FedCM.\n> - High CVE-2026-141779: Uninitialized resource in Skia.\n> - High CVE-2026-141681: Concurrent execution using shared resource\n>   with improper synchronization in Loader.\n> - High CVE-2026-141784: Integer overflow in Skia.\n> - High CVE-2026-141684: Use after free in DOM.\n> - High CVE-2026-141868: Use after free in History.\n> - High CVE-2026-141860: Use after free in DOM.\n> - High CVE-2026-141817: Use after free in Paint.\n> - High CVE-2026-141845: Race condition in Editing.\n> - High CVE-2026-141723: Improper state validation in Script.\n> - High CVE-2026-141756: Privilege elevation in Bindings.\n> - High CVE-2026-141757: Use after free in Blink.\n> - High CVE-2026-141870: Use after free in Cast.\n> - High CVE-2026-141774: Use after free in Safebrowsing.\n> - High CVE-2026-141894: Missing authorization in Workers.\n> - High CVE-2026-141778: Use after free in Skia.\n> - High CVE-2026-141758: Use after free in Blink.\n> - High CVE-2026-141748: Type confusion in V8.\n> - High CVE-2026-141832: Uninitialized resource in Paint.\n> - High CVE-2026-141789: Out of bounds write in V8.\n> - High CVE-2026-141791: Type confusion in V8.\n> - High CVE-2026-141792: Out of bounds read in V8.\n> - High CVE-2026-141793: Type confusion in V8.\n> - High CVE-2026-141795: Type confusion in V8.\n> - High CVE-2026-141798: Buffer overflow in V8.\n> - High CVE-2026-141693: Type confusion in V8.\n> - High CVE-2026-141695: Out of bounds read in V8.\n> - High CVE-2026-141697: Type confusion in V8.\n> - High CVE-2026-141873: Use after free in Blink.\n> - High CVE-2026-141700: Use after free in Linux Toolkit Theming.\n> - High CVE-2026-141706: Information leak in Skia.\n> - High CVE-2026-141699: Uninitialized resource in Skia.\n> - High CVE-2026-141680: Incorrect authorization in SiteIsolation.\n> - High CVE-2026-141750: Use after free in Services.\n> - High CVE-2026-141874: Use after free in Views.\n> - High CVE-2026-141777: Out of bounds write in Dawn.\n> - High CVE-2026-141765: Use after free in Forms.\n> - High CVE-2026-141710: Use after free in SurfaceCapture.\n> - High CVE-2026-141898: Use after free in FileSystem.\n> - High CVE-2026-141744: Out of bounds read in Video.\n> - High CVE-2026-141901: Improper state validation in V8.\n> - High CVE-2026-141890: Integer overflow in GPU.\n> - High CVE-2026-141863: Concurrent execution using shared resource\n>   with improper synchronization in CSS.\n> - High CVE-2026-141804: Use after free in Mobile.\n> - High CVE-2026-141825: Out of bounds write in Tint.\n> - High CVE-2026-141682: Type confusion in Sources.\n> - High CVE-2026-141867: Type confusion in Turbolev.\n> - High CVE-2026-141702: Use after free in PageInfo.\n> - High CVE-2026-141854: Incorrect authorization in V8.\n> - High CVE-2026-141737: Out of bounds read in Skia.\n> - High CVE-2026-141869: Use after free in Ozone.\n> - High CVE-2026-141838: Type confusion in Sources.\n> - High CVE-2026-141813: Type confusion in V8.\n> - High CVE-2026-141708: Use after free in Encrypted.\n> - High CVE-2026-141709: Use after free in Inline.\n> - High CVE-2026-141719: Use after free in Browser.\n> - High CVE-2026-141705: Use after free in Selection.\n> - High CVE-2026-141897: Use after free in Encrypted.\n> - High CVE-2026-141790: Use after free in History.\n> - High CVE-2026-141685: Use after free in Input.\n> - High CVE-2026-141742: Use after free in Autofill.\n> - High CVE-2026-141694: Incorrect authorization in WebUI.\n> - High CVE-2026-141850: Use after free in V8.\n> - High CVE-2026-141830: Use after free in Payments.\n> - High CVE-2026-141862: Type confusion in V8.\n> - High CVE-2026-141907: Out of bounds read in Internationalization.\n> - Medium CVE-2026-141820: Use after free in WebCodecs.\n> - Medium CVE-2026-141759: Buffer overflow in Skia.\n> - Medium CVE-2026-141703: Use after free in V8.\n> - Medium CVE-2026-141761: Buffer overflow in WebCodecs.\n> - Medium CVE-2026-141876: Type confusion in V8.\n> - Medium CVE-2026-141767: Out of bounds write in V8.\n> - Medium CVE-2026-141821: Race condition in V8.\n> - Medium CVE-2026-141768: Use after free in V8.\n> - Medium CVE-2026-141905: Concurrent execution using shared resource\n>   with improper synchronization in V8.\n> - Medium CVE-2026-141730: Race condition in V8.\n> - Medium CVE-2026-141828: Out of bounds read in V8.\n> - Medium CVE-2026-141846: Use after free in V8.\n> - Medium CVE-2026-141865: Out of bounds write in V8.\n> - Medium CVE-2026-141812: Use after free in V8.\n> - Medium CVE-2026-141886: Type confusion in V8.\n> - Medium CVE-2026-141852: Integer overflow in V8.\n> - Medium CVE-2026-141735: Use after free in V8.\n> - Medium CVE-2026-141891: Information leak in Input.\n> - Medium CVE-2026-141773: Out of bounds write in V8.\n> - Medium CVE-2026-141696: Missing authorization in V8.\n> - Medium CVE-2026-141770: Concurrent execution using shared resource\n>   with improper synchronization in V8.\n> - Low CVE-2026-141806: Incorrect authorization in FileSystem.\n> - Low CVE-2026-141800: Incorrect authorization in FileSystem.\n> - Low CVE-2026-141842: Incorrect authorization in FileSystem.\n> - Low CVE-2026-141824: Uninitialized resource in V8.\n> - Low CVE-2026-141878: Incomplete cleanup in Build.\n",
+    "id": "FreeBSD-2026-0709",
+    "modified": "2026-12-02T00:00:00Z",
+    "published": "2026-12-02T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141751"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141729"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141885"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141809"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141857"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141692"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141691"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141690"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141887"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141687"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141877"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141728"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141840"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141839"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141683"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141847"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141896"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141903"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141764"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141711"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141722"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141848"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141872"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141900"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141810"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141762"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141805"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141787"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141763"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141831"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141733"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141686"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141718"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141811"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141707"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141725"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141819"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141875"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141743"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141856"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141841"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141826"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141808"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141698"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141851"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141782"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141859"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141732"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141807"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141871"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141799"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141835"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141771"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141775"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141760"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141849"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141884"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141715"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141783"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141714"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141827"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141769"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141726"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141766"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141836"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141883"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141858"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141781"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141855"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141829"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141738"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141834"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141794"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141785"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141866"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141716"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141818"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141815"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141853"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141713"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141880"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141704"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141844"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141754"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141899"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141720"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141814"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141739"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141888"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141740"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141893"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141721"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141727"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141879"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141724"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141797"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141892"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141736"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141864"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141881"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141822"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141749"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141796"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141752"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141717"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141753"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141755"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141816"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141906"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141802"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141788"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141895"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141776"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141889"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141801"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141833"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141741"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141745"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141803"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141746"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141747"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141731"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141734"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141843"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141861"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141712"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141882"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141902"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141772"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141786"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141904"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141701"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141688"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141780"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141689"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141837"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141823"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141908"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141779"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141681"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141784"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141684"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141868"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141860"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141817"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141845"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141723"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141756"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141757"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141870"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141774"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141894"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141778"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141758"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141748"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141832"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141789"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141791"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141792"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141793"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141795"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141798"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141693"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141695"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141697"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141873"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141700"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141706"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141699"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141680"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141750"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141874"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141777"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141765"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141710"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141898"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141744"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141901"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141890"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141863"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141804"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141825"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141682"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141867"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141702"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141854"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141737"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141869"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141838"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141813"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141708"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141709"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141719"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141705"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141897"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141790"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141685"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141742"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141694"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141850"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141830"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141862"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141907"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141820"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141759"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141703"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141761"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141876"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141767"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141821"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141768"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141905"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141730"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141828"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141846"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141865"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141812"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141886"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141852"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141735"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141891"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141773"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141696"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141770"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141806"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141800"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141842"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141824"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141878"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "chromium -- security fixes"
+}

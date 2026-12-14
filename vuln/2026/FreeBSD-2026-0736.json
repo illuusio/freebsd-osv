@@ -1,0 +1,82 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "rebar3"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "3.28.1,1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/erlang/rebar3/security/advisories/GHSA-6ggr-r7mh-2mv8"
+        ],
+        "discovery": "2026-10-12T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-103060",
+                "CVE-2026-105274",
+                "CVE-2026-141137",
+                "CVE-2026-141265"
+            ]
+        },
+        "vid": "9a5f4537-f31b-11f1-a1b3-4c526214c986"
+    },
+    "details": "The rebar3 and hex_core security advisories report:\n\n> - CVE-2026-103060: rebar3 uses the publisher-controlled Hex `app` name\n>   of a dependency as its directory under `_build/` without validating\n>   it, so a published package, even a transitive dependency, can make\n>   `rebar3 get-deps` delete and overwrite a directory outside the build\n>   tree.\n> - CVE-2026-105274: the vendored hex_core decompresses registry and\n>   Erlang term API responses without size limits, so an untrusted\n>   mirror or API server can exhaust the memory of the Erlang VM.\n> - CVE-2026-141265: the vendored hex_core sends the user\\'s Hex.pm\n>   OAuth token, or a CI job\\'s OIDC token, to the API of any configured\n>   repository that has no API key of its own.\n> - CVE-2026-141137: on Windows, the vendored hex_core runs commands\n>   embedded in the device authorization verification URL when opening\n>   the browser.\n",
+    "id": "FreeBSD-2026-0736",
+    "modified": "2026-12-08T00:00:00Z",
+    "published": "2026-12-08T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/erlang/rebar3/security/advisories/GHSA-6ggr-r7mh-2mv8"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-103060"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-105274"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141137"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141265"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/hexpm/hex_core/security/advisories/GHSA-7c4r-cgf9-9jmq"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/hexpm/hex_core/security/advisories/GHSA-f4x4-qhcf-rrwh"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/hexpm/hex_core/security/advisories/GHSA-jpr7-62cv-j99c"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/erlang/rebar3/releases/tag/3.28.1"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "rebar3 -- multiple vulnerabilities"
+}

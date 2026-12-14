@@ -1,0 +1,172 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py311-pyppmd"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.3.2"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py312-pyppmd"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.3.2"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py313-pyppmd"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.3.2"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py313t-pyppmd"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.3.2"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py314-pyppmd"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.3.2"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py314t-pyppmd"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.3.2"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "py315-pyppmd"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.3.2"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/miurahr/pyppmd/blob/v1.3.3/Changelog.rst"
+        ],
+        "discovery": "2026-12-05T00:00:00Z",
+        "vid": "847a475d-f266-11f1-92ea-3c7c3fba4204"
+    },
+    "details": "Hiroshi Miura reports:\n\n> - GHSA-292h-wr4f-7p88: Out-of-bounds read in Ppmd_thread_Reader when\n>   decode() receives empty input while the decoder thread is waiting.\n> - GHSA-8pqq-65h4-fmhg: Double free in Ppmd7Decoder error path.\n> - GHSA-56q7-p87j-g8vc: Heap use-after-free in Ppmd7Decoder /\n>   Ppmd8Decoder when requesting more output than the stream contains.\n> - GHSA-rhhf-rggw-xcx8: Process crash when decoding after end of PPMd\n>   stream in Ppmd7Decoder / Ppmd8Decoder\n",
+    "id": "FreeBSD-2026-0728",
+    "modified": "2026-12-07T00:00:00Z",
+    "published": "2026-12-07T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/miurahr/pyppmd/blob/v1.3.3/Changelog.rst"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/miurahr/pyppmd/security/advisories/GHSA-292h-wr4f-7p88"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/miurahr/pyppmd/security/advisories/GHSA-8pqq-65h4-fmhg"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/miurahr/pyppmd/security/advisories/GHSA-56q7-p87j-g8vc"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/miurahr/pyppmd/security/advisories/GHSA-rhhf-rggw-xcx8"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "py-pyppmd -- multiple vulnerabilities"
+}

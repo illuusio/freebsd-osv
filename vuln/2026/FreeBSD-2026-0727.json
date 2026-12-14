@@ -1,0 +1,100 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "strongswan"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "6.2.0"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://www.strongswan.org/blog/2026/12/07/strongswan-6.2.0-released.html"
+        ],
+        "discovery": "2026-12-07T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-132811",
+                "CVE-2026-132812",
+                "CVE-2026-132813",
+                "CVE-2026-132815",
+                "CVE-2026-132816",
+                "CVE-2026-132817",
+                "CVE-2026-132818",
+                "CVE-2026-132819",
+                "CVE-2026-132820",
+                "CVE-2026-132821"
+            ]
+        },
+        "vid": "101bcc98-f248-11f1-96a4-f1830faf1187"
+    },
+    "details": "The strongSwan project reports:\n\n> strongSwan 6.2.0 fixes ten vulnerabilities:\n>\n> - CVE-2026-132811: A flaw in libcharon in the handling of IKE_AUTH\n>   responses without an AUTH payload in EAP scenarios can result in the\n>   disclosure of the client\\'s password or password hash to an\n>   unauthenticated server. Affects 4.3.6 and newer.\n> - CVE-2026-132812: A flaw in libcharon, libstrongswan and the\n>   revocation plugin in the handling of CRLs received in CERT payloads\n>   can prevent a revoked peer certificate from being rejected. Affects\n>   4.4.1 and newer.\n> - CVE-2026-132813: A flaw in libpttls in the handling of PT-TLS\n>   messages can result in a denial of service through resource\n>   exhaustion or a crash. Affects 5.0.3 and newer.\n> - CVE-2026-132815: A flaw in libstrongswan in the handling of\n>   hash-and-URL encoded certificate payloads can result in server-side\n>   request forgery or a denial of service. Affects 4.2.1 and newer.\n> - CVE-2026-132816: A flaw in libcharon in the handling of fragmented\n>   initial IKEv1 messages can result in resource exhaustion through\n>   unlimited creation of IKE SA objects. Affects 5.0.2 and newer.\n> - CVE-2026-132817: A flaw in libcharon in the handling of an\n>   INFORMATIONAL request with an AUTH_LIFETIME notify on an\n>   unestablished IKE SA can result in a crash. Affects 4.1.9 and newer.\n> - CVE-2026-132818: A flaw in the gmp and botan plugins in the handling\n>   of very large RSA public keys can result in a denial of service.\n>   Affects 4.0.0 and newer.\n> - CVE-2026-132819: A flaw in the ha plugin in the encoding of long IKE\n>   and EAP identities can result in a deadlock or potential state\n>   manipulation. Affects 4.4.0 and newer.\n> - CVE-2026-132820: A flaw in libstrongswan in the parsing of OIDs for\n>   X.509 extensions can result in a potential authentication bypass.\n>   Affects 4.0.0 and newer.\n> - CVE-2026-132821: A flaw in libcharon in the handling of unprotected\n>   IKEv1 INFORMATIONAL messages can result in a crash on a responder or\n>   redirect a client. Affects 5.0.0 and newer.\n",
+    "id": "FreeBSD-2026-0727",
+    "modified": "2026-12-07T00:00:00Z",
+    "published": "2026-12-07T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://www.strongswan.org/blog/2026/12/07/strongswan-6.2.0-released.html"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132811"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132812"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132813"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132815"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132816"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132817"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132818"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132819"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132820"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132821"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/strongswan/strongswan/releases/tag/6.2.0"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "strongSwan -- multiple vulnerabilities"
+}

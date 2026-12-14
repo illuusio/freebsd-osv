@@ -50,7 +50,26 @@
                             "introduced": "0"
                         },
                         {
-                            "fixed": "2026-11-05"
+                            "fixed": "1.23.2026.11.05"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "FreeBSD"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "15.1"
+                        },
+                        {
+                            "fixed": "15.1_8"
                         }
                     ],
                     "type": "ECOSYSTEM"
@@ -85,13 +104,16 @@
                 "CVE-2026-112322",
                 "CVE-2026-112323",
                 "CVE-2026-119079"
+            ],
+            "freebsdsa": [
+                "SA-26:96.krb5"
             ]
         },
         "vid": "8dc02503-dd51-11f1-a654-f8b46a88f42c"
     },
     "details": "The MIT KRB5 Project reports:\n\n> An authenticated attacker can bypass authentication indicator\n> enforcement by requesting a service ticket with fake CAMMAC\n> authorization data. Updating to the 1.22.3 release on the KDC is\n> sufficient to prevent this attack.\n>\n> An authenticated attacker can bypass an application server\\'s PAC\n> authorization data checks by requesting a service ticket with a fake\n> PAC. Updating to the 1.22.3 release on either the KDC or the affected\n> application server will prevent this attack.\n>\n> An authenticated attacker with administrative privileges can bypass\n> the lockdown_keys attribute by using the password change protocol\n> instead of the kadmin protocol to modify a principal\\'s keys.\n>\n> The KDC, kadmind, and GSS-API application servers are all vulnerable\n> to denial of service attacks by unauthenticated attackers.\n",
     "id": "FreeBSD-2026-0617",
-    "modified": "2026-11-10T00:00:00Z",
+    "modified": "2026-12-07T00:00:00Z",
     "published": "2026-11-10T00:00:00Z",
     "references": [
         {
@@ -177,6 +199,10 @@
         {
             "type": "ADVISORY",
             "url": "https://cveawg.mitre.org/api/cve/CVE-2026-119079"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://www.freebsd.org/security/advisories/FreeBSD-SA-26:96.krb5.asc"
         }
     ],
     "schema_version": "1.7.0",

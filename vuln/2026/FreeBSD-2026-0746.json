@@ -1,0 +1,70 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "transmission"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "4.1.5"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/transmission/transmission/releases/tag/4.1.5"
+        ],
+        "discovery": "2026-12-08T00:00:00Z",
+        "vid": "3b103546-f4ac-11f1-b486-3c7c3fba4204"
+    },
+    "details": "Charles Kerr reports:\n\n> This is Transmission 4.1.5, a security and bugfix release. It fixes\n> several security vulnerabilities, the most serious of which affects\n> 32-bit builds. We are not aware of any of them being exploited, but we\n> recommend that all users upgrade promptly, especially on 32-bit\n> systems such as 32-bit Raspberry Pi OS and some NAS devices and\n> routers. This release also fixes UI freezes in the macOS app and other\n> bugs.\n>\n> - GHSA-g78f-m68j-jpcj: Heap buffer overflow in magnet metadata\n>   exchange on 32-bit builds.\n> - GHSA-qf4r-2hpj-q78p: Remote crash via malformed data from a peer or\n>   web seed.\n> - GHSA-mg49-3ff7-v2jx: Denial of service in magnet metadata exchange.\n> - GHSA-mqww-q6jr-6r8w: Remote crash via DHT on 32-bit builds.\n> - GHSA-64w6-85q6-37g8: Remote memory exhaustion during magnet metadata\n>   download.\n> - GHSA-87jf-vg7p-vwjc: Crash from a malformed RPC request in builds\n>   with assertions enabled.\n",
+    "id": "FreeBSD-2026-0746",
+    "modified": "2026-12-10T00:00:00Z",
+    "published": "2026-12-10T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/transmission/transmission/releases/tag/4.1.5"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/transmission/transmission/security/advisories"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/transmission/transmission/security/advisories/GHSA-g78f-m68j-jpcj"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/transmission/transmission/security/advisories/GHSA-qf4r-2hpj-q78p"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/transmission/transmission/security/advisories/GHSA-mg49-3ff7-v2jx"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/transmission/transmission/security/advisories/GHSA-mqww-q6jr-6r8w"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/transmission/transmission/security/advisories/GHSA-64w6-85q6-37g8"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/transmission/transmission/security/advisories/GHSA-87jf-vg7p-vwjc"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "Transmission BitTorrent client -- multiple vulnerabilities"
+}

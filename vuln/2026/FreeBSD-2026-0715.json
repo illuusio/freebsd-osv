@@ -1,0 +1,46 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "lua-resty-session"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "4.0.0"
+                        },
+                        {
+                            "fixed": "4.4.0"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/bungle/lua-resty-session/blob/v4.4.0/Changes.md"
+        ],
+        "discovery": "2026-12-02T00:00:00Z",
+        "vid": "84c51edb-f167-11f1-82d5-13fed3253b1c"
+    },
+    "details": "The lua-resty-session changelog for 4.4.0 reports:\n\n> with several audiences, session metadata stored the subjects as they\n> are, without encoding or hashing them, which allowed SQL injection\n> with the mysql and postgres storages (and broke saves with subjects\n> that have quotes) when store_metadata was enabled\n",
+    "id": "FreeBSD-2026-0715",
+    "modified": "2026-12-06T00:00:00Z",
+    "published": "2026-12-06T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/bungle/lua-resty-session/blob/v4.4.0/Changes.md"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/bungle/lua-resty-session/releases/tag/v4.4.0"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "lua-resty-session -- SQL injection in the mysql and postgres storages"
+}

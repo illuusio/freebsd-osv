@@ -1,0 +1,42 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "freediameter"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.0.0"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/freeDiameter/freeDiameter/releases/tag/2.0.0"
+        ],
+        "discovery": "2026-12-01T00:00:00Z",
+        "vid": "c0134083-f264-11f1-ba45-2d9967e03312"
+    },
+    "details": "The freeDiameter 2.0.0 release notes report:\n\n> - Grouped AVP parsing now limits nesting depth to prevent stack\n>   exhaustion.\n> - Fix SQL injection and a heap overflow in DiamEAP user lookup, and a\n>   SIP-AOR authorization bypass in app_sip.\n> - Fix buffer overflows and malformed input handling in the RADIUS\n>   gateway, app_sip, and DiamEAP, including EAP-TLS and EAP-MD5\n>   responses.\n> - Fix use-after-free bugs, memory leaks, TLS shutdown races, peer\n>   event queue teardown, and transient server accept error handling.\n",
+    "id": "FreeBSD-2026-0732",
+    "modified": "2026-12-07T00:00:00Z",
+    "published": "2026-12-07T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/freeDiameter/freeDiameter/releases/tag/2.0.0"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "freeDiameter -- multiple vulnerabilities"
+}

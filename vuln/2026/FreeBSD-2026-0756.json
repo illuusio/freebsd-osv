@@ -1,0 +1,42 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "mailpit"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "1.8.3"
+                        },
+                        {
+                            "fixed": "1.35.1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/axllent/mailpit/security/advisories/GHSA-9m8h-fcwh-x67p"
+        ],
+        "discovery": "2026-12-13T00:00:00Z",
+        "vid": "01ed9906-f6f3-11f1-9eec-58d812477294"
+    },
+    "details": "Mailpit author reports:\n\n> ProxyHandler in server/handlers/proxy.go enforces maxProxyCSSSize (2\n> MiB), maxCSSAssets (1000 unique assets), and maxConcurrentCSSRewrites\n> (4) to prevent out-of-memory (OOM) crashes when rewriting proxied\n> stylesheets. However, rewriteCSS imposes no upper bound on rewritten\n> output size, recordAsset does not count duplicate URLs against\n> maxCSSAssets, and neither buildAssets nor CheckRedirect bounds\n> stylesheet or redirect URL length. As a result, a single email\n> referencing an external stylesheet (or redirecting via HTTP 302 to a\n> long URL) that serves a small CSS body (\\<= 2 MiB) filled with\n> repeated short url(x) tokens amplifies memory usage by 1,000x+ in a\n> single /proxy request.\n",
+    "id": "FreeBSD-2026-0756",
+    "modified": "2026-12-13T00:00:00Z",
+    "published": "2026-12-13T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/axllent/mailpit/security/advisories/GHSA-9m8h-fcwh-x67p"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "mailpit --Unbounded memory amplification in `/proxy` CSS rewriting via long stylesheet URLs enables single-request OOM DoS"
+}

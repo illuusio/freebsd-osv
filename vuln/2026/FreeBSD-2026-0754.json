@@ -1,0 +1,67 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "fluidsynth"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.6.3"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-111123"
+        ],
+        "discovery": "2026-10-15T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-111123"
+            ]
+        },
+        "vid": "86dbbfc1-f6c2-11f1-8ead-93299b7f89e8"
+    },
+    "details": "VulnCheck reports:\n\n> FluidSynth contains an out-of-bounds write vulnerability that allows\n> attackers to corrupt heap and stack memory by supplying unvalidated\n> SoundFont modulator destination values. Attackers can craft an SF2\n> file with PMOD/IMOD destinations of 63 to 255 that, when loaded and\n> played, write past the voice generator array and updated_gen_bit,\n> causing memory corruption and crashes.\n",
+    "id": "FreeBSD-2026-0754",
+    "modified": "2026-12-13T00:00:00Z",
+    "published": "2026-12-13T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-111123"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-111123"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/FluidSynth/fluidsynth/security/advisories/GHSA-xx3f-mq9p-5prg"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/FluidSynth/fluidsynth/releases/tag/v2.6.3"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/FluidSynth/fluidsynth/pull/1900"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/FluidSynth/fluidsynth/pull/1901"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "fluidsynth -- out-of-bounds write via SoundFont modulator destination"
+}

@@ -1,0 +1,64 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "p5-TimeDate"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.37"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://metacpan.org/release/ATOOMIC/TimeDate-2.37/source/Changes"
+        ],
+        "discovery": "2026-12-13T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-124547",
+                "CVE-2026-124548"
+            ]
+        },
+        "vid": "06be5345-f7a8-11f1-9cbe-3c7c3fba4204"
+    },
+    "details": "TimeDate Project reports:\n\n> - CVE-2026-124547 / GHSA-g2g8-x385-9cv3: str2time() and strptime()\n>   strip parenthesised comments in one linear pass (nested parens were\n>   quadratic) and return empty for input longer than 1024 characters.\n> - CVE-2026-124548 / GHSA-7m4f-44h5-c839: str2time() and strptime() no\n>   longer take quadratic time on a number followed by a long whitespace\n>   run and no month name (day-then-month regex backtracked over every\n>   split of the run).\\\n>   str2time() and strptime() no longer take quadratic time on a long\n>   run of repeated month or day name prefixes (such as\n>   \\\"janjanjan\\...\\\").\n",
+    "id": "FreeBSD-2026-0758",
+    "modified": "2026-12-14T00:00:00Z",
+    "published": "2026-12-14T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://metacpan.org/release/ATOOMIC/TimeDate-2.37/source/Changes"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-124547"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-124548"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-124547"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://nvd.nist.gov/vuln/detail/cve-2026-124548"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "p5-TimeDate -- Inefficient Algorithmic/Regular Expression Complexity"
+}

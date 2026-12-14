@@ -1,0 +1,152 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "nginx"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.30.9,3"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "nginx-full"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.30.9,3"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "nginx-lite"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.30.9,3"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "nginx-naxsi"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.30.9,3"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "nginx-devel"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.31.11"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://nginx.org/en/security_advisories.html"
+        ],
+        "discovery": "2026-12-09T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-137663",
+                "CVE-2026-141128",
+                "CVE-2026-141132",
+                "CVE-2026-141133",
+                "CVE-2026-141135",
+                "CVE-2026-141138"
+            ]
+        },
+        "vid": "0209e966-f57d-11f1-ba22-a0369f7f7be0"
+    },
+    "details": "The nginx developers report:\n\n> use-after-free might occur in a worker process if a subrequest was\n> created while discarding the request body (CVE-2026-137663).\n>\n> A segmentation fault might occur in a worker process when using\n> TLSv1.3 if a connection switched to the keepalive state with a pending\n> write operation (CVE-2026-141128).\n>\n> A buffer overflow might occur in a worker process when using the\n> \\\"underscores_in_headers\\\" directive while proxying a specially\n> crafted request to FastCGI, SCGI, or uwsgi backends (CVE-2026-141132).\n>\n> Uninitialized memory of a worker process might be disclosed to a\n> client via the \\$document_root variable if the \\\"root\\\" or \\\"alias\\\"\n> directives used variables that might contain null characters\n> (CVE-2026-141133).\n>\n> use-after-free might occur in a worker process when using HTTP/3 with\n> OCSP stapling or the \\\"ssl_ocsp\\\" directive (CVE-2026-141135).\n>\n> A buffer overflow might occur in a worker process while processing a\n> specially crafted mp4 file with the ngx_http_mp4_module\n> (CVE-2026-141138).\n",
+    "id": "FreeBSD-2026-0753",
+    "modified": "2026-12-11T00:00:00Z",
+    "published": "2026-12-11T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://nginx.org/en/security_advisories.html"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-137663"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141128"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141132"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141133"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141135"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141138"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "nginx -- multiple vulnerabilities"
+}

@@ -1,0 +1,116 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "apache24"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.4.72"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://httpd.apache.org/security/vulnerabilities_24.html#2.4.72"
+        ],
+        "discovery": "2026-12-09T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-58577",
+                "CVE-2026-106165",
+                "CVE-2026-121991",
+                "CVE-2026-128881",
+                "CVE-2026-130807",
+                "CVE-2026-130902",
+                "CVE-2026-135118",
+                "CVE-2026-136280",
+                "CVE-2026-137827",
+                "CVE-2026-137884",
+                "CVE-2026-138782",
+                "CVE-2026-138785",
+                "CVE-2026-140065",
+                "CVE-2026-141404"
+            ]
+        },
+        "vid": "d7df3f2e-f456-11f1-8d35-618324248633"
+    },
+    "details": "The Apache httpd project reports:\n\n> Fixed in Apache HTTP Server 2.4.72:\n>\n> - CVE-2026-137827 (critical): mod_http2 RCE via host name lookups\n> - CVE-2026-121991 (important): mod_ssl: use after free affecting\n>   ssl_callback_SSLVerify with per-directory SSLVerifyClient\n> - CVE-2026-130807 (important): mod_ssl UAF in connection shutdown with\n>   HTTP/2\n> - CVE-2026-138782 (important): mod_http2 method pseudo-header NULL\n>   pointer dereference\n> - CVE-2026-141404 (important): mod_http2 assertion in stream setup\n> - CVE-2026-106165 (moderate): mod_ssl HTTP/2 per-location\n>   authentication bypass\n> - CVE-2026-128881 (moderate): mod_authn_socache race conditions\n> - CVE-2026-136280 (moderate): event MPM defer_linger_chain UAF\n> - CVE-2026-137884 (moderate): mod_http2 mmap() use-after-free\n> - CVE-2026-58577 (low): mod_http2 Use-After-Free in nghttp2 user_data\n> - CVE-2026-130902 (low): htcacheclean escalation of privileges\n> - CVE-2026-135118 (low): mod_authnz_ldap incorrect authorization with\n>   \\\"AuthLDAPCompareDNOnServer ON\\\" and \\\"Require ldap-dn\\\"\n> - CVE-2026-138785 (low): mod_http2 race condition in allocator\n> - CVE-2026-140065 (low): mod_ssl per-directory SSLVerifyDepth bypass\n",
+    "id": "FreeBSD-2026-0745",
+    "modified": "2026-12-10T00:00:00Z",
+    "published": "2026-12-10T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://httpd.apache.org/security/vulnerabilities_24.html#2.4.72"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-58577"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-106165"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-121991"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-128881"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-130807"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-130902"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-135118"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-136280"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-137827"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-137884"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138782"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138785"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-140065"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141404"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "www/apache24 -- Multiple vulnerabilities"
+}

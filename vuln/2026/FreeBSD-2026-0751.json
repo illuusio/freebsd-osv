@@ -1,0 +1,42 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "traefik"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "3.7.21"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/traefik/traefik/releases/tag/v3.7.21"
+        ],
+        "discovery": "2026-12-07T00:00:00Z",
+        "vid": "c8bedf95-f553-11f1-8c09-5404a68ad561"
+    },
+    "details": "The traefik project releases a new version addressing multiple\nvulnerabilities:\n\n> - GHSA-h422-c34x-hh7w (Erroneously shared entrypoint TLS options)\n> - GHSA-m3gr-xf9r-m4pm (File provider silently disables\n>   client-certificate authentication)\n> - GHSA-mr26-95m4-7g93 (Symbolic links and give the guest access to the\n>   host filesystem)\n> - GHSA-wggr-xpvg-397w (Kubernetes deny-all namespace config still\n>   allows cross-provider reference\n",
+    "id": "FreeBSD-2026-0751",
+    "modified": "2026-12-11T00:00:00Z",
+    "published": "2026-12-11T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/traefik/traefik/releases/tag/v3.7.21"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "traefik -- Multiple vulnerabilities"
+}

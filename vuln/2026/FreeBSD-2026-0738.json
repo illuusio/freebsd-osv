@@ -1,0 +1,51 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "p5-TimeDate"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.36"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://metacpan.org/release/ATOOMIC/TimeDate-2.36/source/Changes"
+        ],
+        "discovery": "2026-12-08T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-123098"
+            ]
+        },
+        "vid": "d0f36a56-f3b8-11f1-8477-3c7c3fba4204"
+    },
+    "details": "TimeDate project reports:\n\n> - GHSA-978p-9q5g-2633 / CVE-2026-123098 - tz_offset(), tz2zone() and\n>   str2time() no longer pass a zone to tzset() when it is an absolute\n>   path (\\\"/x\\\" or \\\":/x\\\"), holds a \\\"..\\\" component or a control\n>   character; they return undef for it, so a path such as a FIFO no\n>   longer blocks the process. IANA names and POSIX TZ strings still\n>   work, and tz2zone() still trusts \\$ENV{TZ}.\n> - security: Date::Language-\\>new() and time2str() load a language only\n>   from Date::Language::; any other class must already be a loaded\n>   subclass (a subclass outside Date::Language:: that is not yet loaded\n>   now croaks \\\"Bad language\\\": load it first).\n> - security: time2str() and strftime() label an unknown zone as UTC in\n>   %Z instead of echoing the caller\\'s string (CR/LF included).\n",
+    "id": "FreeBSD-2026-0738",
+    "modified": "2026-12-09T00:00:00Z",
+    "published": "2026-12-09T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://metacpan.org/release/ATOOMIC/TimeDate-2.36/source/Changes"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123098"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "p5-TimeDate -- Denial of Service via crafted timezone string"
+}

@@ -1,0 +1,42 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "weechat"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "4.10.6"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/weechat/weechat/releases/tag/v4.10.6"
+        ],
+        "discovery": "2026-12-13T00:00:00Z",
+        "vid": "d36fde7e-f6d7-11f1-abde-8447094a420f"
+    },
+    "details": "The WeeChat project reports:\n\n> out-of-bounds read and write when displaying a WeeChat color code with\n> an invalid background color, which could be received from a remote\n> relay\n",
+    "id": "FreeBSD-2026-0755",
+    "modified": "2026-12-13T00:00:00Z",
+    "published": "2026-12-13T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/weechat/weechat/releases/tag/v4.10.6"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "WeeChat -- Out of bounds read"
+}

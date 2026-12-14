@@ -1,0 +1,174 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "rsyslog"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "8.2612.1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "rsyslog-mysql"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "8.2612.1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "rsyslog-pgsql"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "8.2612.1"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://github.com/rsyslog/rsyslog/blob/v8.2612.1/ChangeLog"
+        ],
+        "discovery": "2026-11-17T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-129829",
+                "CVE-2026-129830",
+                "CVE-2026-129836",
+                "CVE-2026-129837",
+                "CVE-2026-129839",
+                "CVE-2026-132145",
+                "CVE-2026-146717",
+                "CVE-2026-146718",
+                "CVE-2026-146723",
+                "CVE-2026-146724"
+            ]
+        },
+        "vid": "9793212f-f41d-11f1-98c4-04421a04139e"
+    },
+    "details": "The rsyslog project reports:\n\n> - omdtls: `tls.authmode=\"name\"` and `\"fingerprint\"` validate the\n>   receiver certificate chain but do not bind the certificate to the\n>   expected name or fingerprint. An attacker who can redirect DTLS\n>   traffic to a receiver with any certificate accepted by the\n>   configured CA may receive forwarded logs.\n> - imdtls: a remote client can stall the listener thread by leaving a\n>   DTLS handshake incomplete or a session idle, preventing other\n>   clients from being served. A CA-signed client that is not a\n>   permitted peer can also bypass the `tls.permittedpeer` check by\n>   pacing the final handshake flight.\n> - imuxsock: with the special parser and `UseSysTimeStamp` enabled, a\n>   local sender can trigger an out-of-bounds write in the\n>   system-timestamp rewrite, and a separate one-byte out-of-bounds read\n>   in TAG parsing.\n> - A template that formats a crafted low-year RFC5424 timestamp as a\n>   weekday name reads outside a 7-element array, allowing a remote,\n>   unauthenticated sender to crash rsyslogd.\n> - String and list templates with `option.json=\"on\"` emit malformed\n>   JSON for field values consisting only of double quotes and\n>   backslashes.\n> - gtls driver: the `x509/name` check could take the text after a `CN=`\n>   sequence anywhere in the certificate subject, so a peer with a\n>   certificate from a trusted CA could be authenticated as any\n>   permitted peer name.\n> - Messages marked as discarded (for example by a UDP allowed-sender\n>   list with hostname or wildcard entries, or by parser errors) were\n>   still processed and written, allowing forged log entries and an\n>   out-of-bounds access that can crash rsyslogd.\n> - imklog: a second `<PRI>` inside kernel log text (e.g. in a process\n>   name) is trusted, letting a local user choose the facility and\n>   severity of kernel-tagged messages or have them dropped. Control\n>   characters from kernel log text are also passed through unescaped,\n>   allowing terminal escape sequences to reach log files and terminals.\n",
+    "id": "FreeBSD-2026-0744",
+    "modified": "2026-12-09T00:00:00Z",
+    "published": "2026-12-09T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://github.com/rsyslog/rsyslog/blob/v8.2612.1/ChangeLog"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-129829"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-129830"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-129836"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-129837"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-129839"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132145"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-146717"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-146718"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-146723"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-146724"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-xrxr-7942-54fr"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-jcrj-xmp8-8hqf"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-4chq-f2r9-5jp8"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-5pc2-f2v7-5w5p"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-cg8j-rwxh-vrg3"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-85fj-w7cw-38fv"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-gp9m-f4cv-wxvg"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2j6x-gq6h-q426"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-vj8g-x55g-mp3x"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-pw82-9r22-hjqg"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "rsyslog -- multiple vulnerabilities"
+}

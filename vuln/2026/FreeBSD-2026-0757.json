@@ -1,0 +1,59 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "FreeBSD:ports",
+                "name": "ssldump"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.0"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "database_specific": {
+        "cite": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-150727"
+        ],
+        "discovery": "2026-12-12T00:00:00Z",
+        "references": {
+            "cvename": [
+                "CVE-2026-150727"
+            ]
+        },
+        "vid": "9386dfe0-f73b-11f1-84ab-74563cf85f9d"
+    },
+    "details": "CIRCL reports:\n\n> When ssldump is used to decrypt traffic protected by an encrypted\n> private key, the key\\'s passphrase can be supplied on the command line\n> with the -p option. Command-line arguments are readable by other local\n> users through ordinary process-inspection interfaces such as ps and\n> /proc/\\<pid\\>/cmdline on many systems. Consequently, a local attacker\n> who can observe the process table may read the passphrase while\n> ssldump runs, exposing a sensitive credential. This could allow an\n> unauthorized local user to decrypt captured traffic or otherwise\n> misuse the protected private key.\n",
+    "id": "FreeBSD-2026-0757",
+    "modified": "2026-12-13T00:00:00Z",
+    "published": "2026-12-13T00:00:00Z",
+    "references": [
+        {
+            "type": "REPORT",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-150727"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://cveawg.mitre.org/api/cve/CVE-2026-150727"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/adulau/ssldump/commit/3cabcb7c393fad0ebe5b81884dc590083e598d4c"
+        },
+        {
+            "type": "WEB",
+            "url": "https://github.com/adulau/ssldump/releases/tag/v2.0"
+        }
+    ],
+    "schema_version": "1.7.0",
+    "summary": "ssldump -- Private key passphrase visible in process arguments"
+}
